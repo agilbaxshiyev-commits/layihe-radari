@@ -3,7 +3,7 @@
   "home_country": "Azerbaijan",
   "ai_enabled": true,
   "profile_set": true,
-  "updated_at": "2026-11-29T13:11:35Z"
+  "updated_at": "2026-11-29T19:03:45Z"
  },
  "projects": [
   {
@@ -793,7 +793,7 @@
    "start_date": "2027-01-09",
    "end_date": "2027-02-07",
    "duration_days": 30,
-   "deadline": "2026-12-01",
+   "deadline": "2026-12-15",
    "eligible_countries": [
     "Austria",
     "Azerbaijan",
@@ -23105,6 +23105,68 @@
    "status": "open"
   },
   {
+   "id": "7b5732c03ab0",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/power-of-connection-el-bailadero-tenerife",
+   "title": "The Power of Connecti(on)",
+   "type": "youth_exchange",
+   "type_label": "Youth Exchange",
+   "host_country": "Spain",
+   "city": "El Bailadero, Tenerife",
+   "start_date": "2027-03-09",
+   "end_date": "2027-03-17",
+   "duration_days": 9,
+   "deadline": "2026-12-13",
+   "eligible_countries": [
+    "Spain",
+    "Italy",
+    "Greece",
+    "Lithuania",
+    "Poland",
+    "Germany"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Mental Health & Wellbeing",
+    "Inclusion & Diversity",
+    "Communication & Storytelling"
+   ],
+   "description": "A youth exchange in El Bailadero, in Tenerife's Anaga mountains, about emotional well-being, personal growth, empathy and human connection. Over nine days participants explore emotional intelligence through creative…",
+   "detail": false,
+   "first_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
    "id": "0b6996dcc97e",
    "source": "opportunitiesforyouth",
    "url": "https://opportunitiesforyouth.org/2026/11/17/shaping-futures-academy-2027-in-germany-and-belgium-fully-funded-african-european-sustainability-programme-for-mid-career-professionals-apply-by-december-14-2026/",
@@ -37368,68 +37430,6 @@
    "status": "open"
   },
   {
-   "id": "7b5732c03ab0",
-   "source": "finderasmus",
-   "url": "https://finderasmus.eu/projects/power-of-connection-el-bailadero-tenerife",
-   "title": "The Power of Connecti(on)",
-   "type": "youth_exchange",
-   "type_label": "Youth Exchange",
-   "host_country": "Spain",
-   "city": "El Bailadero, Tenerife",
-   "start_date": "2027-03-09",
-   "end_date": "2027-03-17",
-   "duration_days": 9,
-   "deadline": null,
-   "eligible_countries": [
-    "Spain",
-    "Italy",
-    "Greece",
-    "Lithuania",
-    "Poland",
-    "Germany"
-   ],
-   "eligible_note": null,
-   "az_eligible": "no",
-   "age_min": null,
-   "age_max": null,
-   "costs": {
-    "accommodation_food": "unknown",
-    "travel": "unknown",
-    "travel_limit_eur": null,
-    "fee_eur": null,
-    "fee_note": null
-   },
-   "spots_per_country": null,
-   "spots_total": null,
-   "organizer": null,
-   "topics": [
-    "Mental Health & Wellbeing",
-    "Inclusion & Diversity",
-    "Communication & Storytelling"
-   ],
-   "description": "A youth exchange in El Bailadero, in Tenerife's Anaga mountains, about emotional well-being, personal growth, empathy and human connection. Over nine days participants explore emotional intelligence through creative…",
-   "detail": false,
-   "first_seen": "2026-11-28",
-   "last_seen": "2026-11-29",
-   "notified_at": null,
-   "reminded": false,
-   "score": {
-    "total": 0,
-    "chance": 0,
-    "fit": 0,
-    "label": "Uyğun deyil",
-    "eligible": false,
-    "factors": [
-     {
-      "k": "gate",
-      "d": 0,
-      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
-     }
-    ]
-   },
-   "status": "open"
-  },
-  {
    "id": "8e3aa470af8d",
    "source": "finderasmus",
    "url": "https://finderasmus.eu/projects/solidarites-jeunesses-le-rev-pont-de-montvert",
@@ -37746,6 +37746,84 @@
    "description": "A European Solidarity Corps volunteering team in summer 2027 across three districts of Sicily, bringing young Europeans, local youth and older residents together to fight loneliness and build intergenerational solidarity. Accommodation and full board are provided; an extra Google form linked from…",
    "detail": true,
    "first_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "fb1397501134",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/share-your-culture-koceni-primary-school",
+   "title": "Share Your Culture at Kocēni Primary School",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Latvia",
+   "city": "Kocēni",
+   "start_date": "2026-12-28",
+   "end_date": "2027-12-23",
+   "duration_days": 361,
+   "deadline": null,
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bosnia and Herzegovina",
+    "Croatia",
+    "Czechia",
+    "Denmark",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Italy",
+    "Liechtenstein",
+    "Montenegro",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Serbia",
+    "Spain",
+    "Sweden",
+    "Ukraine"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "Kocēni Primary School (via Valmieras novada fonds)",
+   "topics": [
+    "Youth Work & Learning",
+    "Culture & Heritage"
+   ],
+   "description": "A year of European Solidarity Corps volunteering at Kocēni Primary School in northern Latvia, a school of about 320 pupils in a historic manor surrounded by a park. The volunteer helps children discover other cultures through games, conversations and activities planned together with teachers.…",
+   "detail": true,
+   "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
    "notified_at": null,
    "reminded": false,
