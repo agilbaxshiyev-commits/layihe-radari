@@ -3,7 +3,7 @@
   "home_country": "Azerbaijan",
   "ai_enabled": true,
   "profile_set": true,
-  "updated_at": "2026-12-01T14:16:27Z"
+  "updated_at": "2026-12-01T20:12:16Z"
  },
  "projects": [
   {
@@ -4321,6 +4321,113 @@
     "model": "gemini-3.6-flash",
     "analyzed_at": "2026-11-14"
    }
+  },
+  {
+   "id": "a4ff8e7cfadd",
+   "source": "opportunitiesforyouth",
+   "url": "https://opportunitiesforyouth.org/2026/12/01/network-rail-2027-degree-apprenticeships-in-the-uk-earn-24500-a-year-while-studying-for-a-university-degree/",
+   "title": "Network Rail 2027 Degree Apprenticeships in the UK: Earn £24,500 a Year While Studying for a University Degree",
+   "type": "other",
+   "type_label": null,
+   "host_country": "United Kingdom",
+   "city": null,
+   "start_date": "2027-09-01",
+   "end_date": null,
+   "duration_days": null,
+   "deadline": "2026-12-21",
+   "eligible_countries": [],
+   "eligible_note": null,
+   "az_eligible": "unknown",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": 0,
+    "fee_note": "Təhsil haqqı tam qarşılanır, iştirakçılardan heç bir təhsil haqqı tələb olunmur."
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [],
+   "description": "Network Rail is now recruiting for its 2027 Degree Apprenticeship Programme, offering an opportunity for aspiring engineers, project managers, and technology professionals to earn a salary while studying toward a fully funded university degree. The programme combines academic learning with…",
+   "detail": false,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "notified_at": null,
+   "reminded": false,
+   "ai": {
+    "summary_az": "Network Rail şirkəti Böyük Britaniyada 2027-ci il üçün tam maliyyələşdirilən bakalavr təcrübə proqramına (Degree Apprenticeship) qəbul elan edir. İştirakçılar mühəndislik, layihə idarəetməsi və ya rəqəmsal texnologiyalar sahələrində təhsil alaraq illik 24,500 funt-sterlinq maaş qazanacaqlar. Proqram 1 sentyabr 2027-ci ildə başlayır və müraciət üçün son tarix 21 dekabr 2026-cı ildir.",
+    "documents": [],
+    "requirements": [],
+    "selection_process": null,
+    "competition": "high",
+    "competition_reason": "Böyük Britaniyada tam təqaüdlü bakalavr dərəcəsi və illik 24,500 funt-sterlinq maaş təklif edildiyi üçün müraciət edənlərin sayı çox yüksək olur.",
+    "required_english": null,
+    "experience_required": false,
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-01"
+   },
+   "flashcards": [
+    {
+     "q": "Network Rail təcrübə proqramı nə təklif edir?",
+     "a": "Ödənişsiz bakalavr dərəcəsi təhsili və illik 24,500 funt-sterlinq maaşlı iş imkanı."
+    },
+    {
+     "q": "Müraciət üçün son tarix nə vaxtdır?",
+     "a": "21 dekabr 2026-cı il."
+    },
+    {
+     "q": "Proqram nə vaxt başlayır?",
+     "a": "1 sentyabr 2027-ci ildə."
+    },
+    {
+     "q": "Hansı ixtisas istiqamətləri mövcuddur?",
+     "a": "Dəmir yolu mühəndisliyi, Layihə idarəetməsi, və Rəqəmsal və Texnologiya həlləri."
+    }
+   ],
+   "analysis": "ai",
+   "score": {
+    "total": 19,
+    "chance": 3,
+    "fit": 50,
+    "label": "Çox aşağı",
+    "eligible": true,
+    "factors": [
+     {
+      "k": "chance",
+      "d": 0,
+      "t": "Başlanğıc bal: Digər proqram (22)"
+     },
+     {
+      "k": "chance",
+      "d": -15,
+      "t": "Azerbaijan üçün açıq olub-olmadığı dəqiq deyil"
+     },
+     {
+      "k": "chance",
+      "d": -15,
+      "t": "AI qiymətləndirməsi — rəqabət yüksəkdir: Böyük Britaniyada tam təqaüdlü bakalavr dərəcəsi və illik 24,500 funt-sterlinq maaş təklif edildiyi üçün müraciət edənlərin sayı çox yüksək olur."
+     },
+     {
+      "k": "chance",
+      "d": 5,
+      "t": "Maraq sahənə uyğundur: technology"
+     },
+     {
+      "k": "fit",
+      "d": -5,
+      "t": "Müddət məlum deyil"
+     },
+     {
+      "k": "fit",
+      "d": 5,
+      "t": "İştirak haqqı yoxdur"
+     }
+    ]
+   },
+   "status": "open"
   },
   {
    "id": "c85e171a75a7",
