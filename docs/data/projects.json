@@ -3,7 +3,7 @@
   "home_country": "Azerbaijan",
   "ai_enabled": true,
   "profile_set": true,
-  "updated_at": "2026-12-02T08:36:37Z"
+  "updated_at": "2026-12-02T14:22:34Z"
  },
  "projects": [
   {
@@ -4093,6 +4093,151 @@
       "k": "chance",
       "d": 5,
       "t": "Maraq sahənə uyğundur: career"
+     },
+     {
+      "k": "fit",
+      "d": -5,
+      "t": "Müddət məlum deyil"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "b6f31a96dadd",
+   "source": "opportunitiesforyouth",
+   "url": "https://opportunitiesforyouth.org/2026/12/02/young-leaders-summer-academy-2027-in-germany-fully-funded-opportunity-for-early-career-researchers-diplomats-journalists-and-professionals/",
+   "title": "Young Leaders Summer Academy 2027 in Germany: Fully Funded Opportunity for Early-Career Researchers, Diplomats, Journalists and Professionals",
+   "type": "other",
+   "type_label": null,
+   "host_country": null,
+   "city": null,
+   "start_date": null,
+   "end_date": null,
+   "duration_days": null,
+   "deadline": null,
+   "eligible_countries": [],
+   "eligible_note": null,
+   "az_eligible": "unknown",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [],
+   "description": "The Young Leaders Summer Academy (YLSA) 2027 is inviting applications from emerging leaders, early-career researchers, diplomats, journalists and professionals from the Middle East and Europe for an international summer academy focusing on Climate Change and Security. The programme will take place…",
+   "detail": false,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "notified_at": null,
+   "reminded": false,
+   "analysis": "rules",
+   "flashcards": [
+    {
+     "q": "Adətən nə hazırlamaq lazımdır?",
+     "a": "Müraciət forması, qısa motivasiya mətni və etibarlı pasport. Dəqiq siyahı üçün layihənin infopack-ini oxu."
+    }
+   ],
+   "score": {
+    "total": 24,
+    "chance": 12,
+    "fit": 45,
+    "label": "Çox aşağı",
+    "eligible": true,
+    "factors": [
+     {
+      "k": "chance",
+      "d": 0,
+      "t": "Başlanğıc bal: Digər proqram (22)"
+     },
+     {
+      "k": "chance",
+      "d": -15,
+      "t": "Azerbaijan üçün açıq olub-olmadığı dəqiq deyil"
+     },
+     {
+      "k": "chance",
+      "d": 5,
+      "t": "Maraq sahənə uyğundur: career, climate"
+     },
+     {
+      "k": "fit",
+      "d": -5,
+      "t": "Müddət məlum deyil"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "5bd75c185ba3",
+   "source": "euneighbours",
+   "url": "https://euneighbourseast.eu/opportunities/creative-skills-academy-closing-event-on-4-december-attend-for-free/",
+   "title": "Creative Skills Academy closing event on 4 December – attend for free",
+   "type": "other",
+   "type_label": null,
+   "host_country": null,
+   "city": null,
+   "start_date": null,
+   "end_date": null,
+   "duration_days": null,
+   "deadline": "2026-12-04",
+   "eligible_countries": [],
+   "eligible_note": null,
+   "az_eligible": "unknown",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [],
+   "description": "The EU Delegation to Georgia invites all willing to attend the Creative Skills Academy’s closing event on 4 December, in Tbilisi. The Creative Skills Academy is an educational initiative of the C…",
+   "detail": false,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "notified_at": null,
+   "reminded": false,
+   "analysis": "rules",
+   "flashcards": [
+    {
+     "q": "Son müraciət tarixi nə vaxtdır?",
+     "a": "4 Dek 2026"
+    },
+    {
+     "q": "Adətən nə hazırlamaq lazımdır?",
+     "a": "Müraciət forması, qısa motivasiya mətni və etibarlı pasport. Dəqiq siyahı üçün layihənin infopack-ini oxu."
+    }
+   ],
+   "score": {
+    "total": 20,
+    "chance": 7,
+    "fit": 45,
+    "label": "Çox aşağı",
+    "eligible": true,
+    "factors": [
+     {
+      "k": "chance",
+      "d": 0,
+      "t": "Başlanğıc bal: Digər proqram (22)"
+     },
+     {
+      "k": "chance",
+      "d": -15,
+      "t": "Azerbaijan üçün açıq olub-olmadığı dəqiq deyil"
      },
      {
       "k": "fit",
