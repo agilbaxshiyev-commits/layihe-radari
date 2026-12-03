@@ -3,7 +3,7 @@
   "home_country": "Azerbaijan",
   "ai_enabled": true,
   "profile_set": true,
-  "updated_at": "2026-12-03T02:33:20Z"
+  "updated_at": "2026-12-03T08:43:12Z"
  },
  "projects": [
   {
@@ -38054,6 +38054,100 @@
    "last_seen": "2026-12-03",
    "notified_at": null,
    "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "e3cb98533e66",
+   "source": "opportunitiesforyouth",
+   "url": "https://opportunitiesforyouth.org/2026/12/02/wiis-poland-northrop-grumman-young-leaders-in-security-mentoring-programme-2026-2027-fully-funded-opportunity-for-women-in-international-security/",
+   "title": "WIIS Poland – Northrop Grumman Young Leaders in Security Mentoring Programme 2026–2027: Fully Funded Opportunity for Women in International Security",
+   "type": "other",
+   "type_label": null,
+   "host_country": "Poland",
+   "city": "Warsaw",
+   "start_date": null,
+   "end_date": null,
+   "duration_days": null,
+   "deadline": null,
+   "eligible_countries": [],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": 0,
+    "fee_note": "Proqram tam maliyyələşdirilir, iştirak haqqı yoxdur."
+   },
+   "spots_per_country": 15,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [],
+   "description": "Women interested in building careers in international security, defence, peace studies, cybersecurity and related fields have an opportunity to develop their professional skills, expand their networks and gain practical industry insights through the WIIS Poland – Northrop Grumman Young Leaders in…",
+   "detail": false,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "ai": {
+    "summary_az": "WIIS Poland və Northrop Grumman tərəfindən təşkil olunan bu 10 aylıq mentorluq proqramı beynəlxalq təhlükəsizlik və müdafiə sahəsində karyera qurmaq istəyən gənc qadınlar üçün nəzərdə tutulub. Təşəbbüs fərdi mentorluq, peşəkar bacarıq təlimləri, səfərlər və Varşava Təhlükəsizlik Forumunda iştirak imkanı təqdim edir. Lakin proqram yalnız Polşada yaşayan namizədlər üçün açıqdır.",
+    "documents": [
+     "CV",
+     "Motivasiya məktubu"
+    ],
+    "requirements": [
+     "Polşada yaşamaq",
+     "Beynəlxalq təhlükəsizlik, müdafiə və əlaqədar sahələrdə karyera qurmaq istəmək",
+     "Tələbə, məzun və ya gənc mütəxəssis olmaq",
+     "İngilis dilində sərbəst ünsiyyət qurmaq"
+    ],
+    "selection_process": "15 seçilmiş iştirakçı təcrübəli mentorlarla uyğunlaşdırılacaq və proqramda iştirak edəcək.",
+    "competition": "high",
+    "competition_reason": "Proqram yalnız Polşada yaşayan qadınlar üçün nəzərdə tutulub və məhdud sayda yer (15 nəfər) təklif edir.",
+    "required_english": null,
+    "experience_required": true,
+    "model": "gemini-3.5-flash-lite",
+    "analyzed_at": "2026-12-03"
+   },
+   "flashcards": [
+    {
+     "q": "Proqrama müraciət etmək üçün hansı sənədlər tələb olunur?",
+     "a": "CV və motivasiya məktubu."
+    },
+    {
+     "q": "Azərbaycan vətəndaşları bu proqrama müraciət edə bilərmi?",
+     "a": "Xeyr, müraciət edənlər yalnız Polşada yaşayan qadınlar olmalıdır."
+    },
+    {
+     "q": "Proqramın müddəti nə qədərdir?",
+     "a": "Proqram 10 ay davam edir."
+    },
+    {
+     "q": "Proqramın maliyyə şərtləri necədir?",
+     "a": "Proqram tam maliyyələşdirilir və heç bir iştirak haqqı tələb olunmur."
+    },
+    {
+     "q": "Proqramın əsas məqsədi nədən ibarətdir?",
+     "a": "Beynəlxalq təhlükəsizlik və müdafiə sahəsində gənc qadınların peşəkar bacarıqlarını və mentorluq imkanlarını inkişaf etdirmək."
+    }
+   ],
+   "analysis": "ai",
    "score": {
     "total": 0,
     "chance": 0,
