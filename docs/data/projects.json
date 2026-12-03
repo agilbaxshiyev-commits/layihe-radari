@@ -3,7 +3,7 @@
   "home_country": "Azerbaijan",
   "ai_enabled": true,
   "profile_set": true,
-  "updated_at": "2026-12-03T08:43:12Z"
+  "updated_at": "2026-12-03T14:28:43Z"
  },
  "projects": [
   {
@@ -2466,6 +2466,360 @@
    }
   },
   {
+   "id": "17f20c035d85",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/spring-teams-angsbacka-molkom",
+   "title": "Spring Teams at Ängsbacka – Growing Together",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Sweden",
+   "city": "Molkom",
+   "start_date": "2027-03-23",
+   "end_date": "2027-04-27",
+   "duration_days": 36,
+   "deadline": "2027-01-07",
+   "eligible_countries": [
+    "Albania",
+    "Algeria",
+    "Armenia",
+    "Austria",
+    "Azerbaijan",
+    "Portugal",
+    "Belgium",
+    "Bosnia and Herzegovina",
+    "Bulgaria",
+    "Spain",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Egypt",
+    "Estonia",
+    "Finland",
+    "France",
+    "Georgia",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Israel",
+    "Italy",
+    "Jordan",
+    "Kosovo",
+    "Latvia",
+    "Lebanon",
+    "Libya",
+    "Liechtenstein",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Moldova",
+    "Montenegro",
+    "Morocco",
+    "Netherlands",
+    "North Macedonia",
+    "Norway",
+    "Palestine",
+    "Poland",
+    "Romania",
+    "Serbia",
+    "Slovakia",
+    "Slovenia",
+    "Sweden",
+    "Syria",
+    "Tunisia",
+    "Türkiye",
+    "Ukraine"
+   ],
+   "eligible_note": null,
+   "az_eligible": "yes",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": 0,
+    "fee_note": "İştirak ödənişsizdir, yaşayış və yemək qarşılanır, yol xərcləri kompensasiya edilir."
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "Ängsbacka Kursgård",
+   "topics": [
+    "Environment & Climate",
+    "Solidarity & Community"
+   ],
+   "description": "A five-week European Solidarity Corps volunteering team at Ängsbacka, a community and course centre in Molkom, Sweden. Volunteers live with an international community of around 60 people and help with permaculture, gardening and daily community life. Team volunteers sleep in shared dorms.",
+   "detail": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "ai": {
+    "summary_az": "İsveçin Molkom şəhərindəki Ängsbacka icma mərkəzində 5 həftəlik Avropa Həmrəylik Korpusu (ESC) könüllülük layihəsidir. İştirakçılar permakultura, bağçılıq və günlük icma həyatında yardım edəcəklər. Yaşayış, qida və yol xərcləri təmin olunur.",
+    "documents": [
+     "Onlayn müraciət forması"
+    ],
+    "requirements": [
+     "18-30 yaş arasında olmaq",
+     "Göstərilən 52 uyğun ölkədən birində yaşamaq"
+    ],
+    "selection_process": "Müraciətlər onlayn forma vasitəsilə qəbul edilir və iştirakçıları ev sahibi təşkilat (Ängsbacka Kursgård) seçir.",
+    "competition": "medium",
+    "competition_reason": "Müraciət 52 ölkə üçün açıqdır və seçimlər birbaşa ev sahibi təşkilat tərəfindən aparılır.",
+    "required_english": null,
+    "experience_required": false,
+    "model": "gemini-3.5-flash",
+    "analyzed_at": "2026-12-03"
+   },
+   "flashcards": [
+    {
+     "q": "Kimlər müraciət edə bilər?",
+     "a": "Siyahıdakı 52 ölkədən (o cümlədən Azərbaycandan) olan 18-30 yaş arası gənclər."
+    },
+    {
+     "q": "Son müraciət tarixi nə vaxtdır?",
+     "a": "7 yanvar 2027-ci il."
+    },
+    {
+     "q": "Hansı xərclər qarşılanır?",
+     "a": "Yaşayış və yemək qarşılanır, nəqliyyat xərcləri isə geri ödənilir."
+    },
+    {
+     "q": "Haraya və necə müraciət etmək lazımdır?",
+     "a": "Səhifədəki onlayn müraciət formasını (Google Form) doldurmaqla."
+    },
+    {
+     "q": "Seçim necə həyata keçirilir?",
+     "a": "İştirakçıları doldurulmuş müraciət formaları əsasında ev sahibi təşkilat seçir."
+    }
+   ],
+   "analysis": "ai",
+   "score": {
+    "total": 47,
+    "chance": 47,
+    "fit": 48,
+    "label": "Aşağı",
+    "eligible": true,
+    "factors": [
+     {
+      "k": "chance",
+      "d": 0,
+      "t": "Başlanğıc bal: ESC könüllülük (50)"
+     },
+     {
+      "k": "chance",
+      "d": -8,
+      "t": "52 ölkədən müraciət qəbul olunur"
+     },
+     {
+      "k": "chance",
+      "d": 5,
+      "t": "Maraq sahənə uyğundur: environment, climate, solidarity"
+     },
+     {
+      "k": "fit",
+      "d": -25,
+      "t": "Müddət uzundur: 36 gün"
+     },
+     {
+      "k": "fit",
+      "d": 10,
+      "t": "Yaşayış və yemək ödənilir"
+     },
+     {
+      "k": "fit",
+      "d": 8,
+      "t": "Yol xərci sonradan qaytarılır"
+     },
+     {
+      "k": "fit",
+      "d": 5,
+      "t": "İştirak haqqı yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "eea02d6ef867",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/ecoconstruction-teams-angsbacka-forest-village-molkom",
+   "title": "Ecoconstruction Teams at Ängsbacka – Build the Forest Village",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Sweden",
+   "city": "Molkom",
+   "start_date": "2027-04-29",
+   "end_date": "2027-06-29",
+   "duration_days": 62,
+   "deadline": "2027-01-15",
+   "eligible_countries": [
+    "Albania",
+    "Algeria",
+    "Armenia",
+    "Austria",
+    "Azerbaijan",
+    "Portugal",
+    "Belgium",
+    "Bosnia and Herzegovina",
+    "Bulgaria",
+    "Spain",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Egypt",
+    "Estonia",
+    "Finland",
+    "France",
+    "Georgia",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Israel",
+    "Italy",
+    "Jordan",
+    "Kosovo",
+    "Latvia",
+    "Lebanon",
+    "Libya",
+    "Liechtenstein",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Moldova",
+    "Montenegro",
+    "Morocco",
+    "Netherlands",
+    "North Macedonia",
+    "Norway",
+    "Palestine",
+    "Poland",
+    "Romania",
+    "Serbia",
+    "Slovakia",
+    "Slovenia",
+    "Sweden",
+    "Syria",
+    "Tunisia",
+    "Türkiye",
+    "Ukraine"
+   ],
+   "eligible_note": null,
+   "az_eligible": "yes",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": 0,
+    "fee_note": "Proqramda iştirak etmək tamamilə pulsuzdur."
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "Ängsbacka Kursgård",
+   "topics": [
+    "Environment & Climate",
+    "Solidarity & Community"
+   ],
+   "description": "A two-month European Solidarity Corps volunteering team at Ängsbacka in Molkom, Sweden, focused on ecological building. Volunteers help build the Forest Village with natural materials and take part in the life of an international community of around 60 people. Team volunteers sleep in shared dorms.",
+   "detail": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "ai": {
+    "summary_az": "İsveçdə yerləşən Ängsbacka mərkəzində iki aylıq Avropa Həmrəyliyi Korpusu (ESC) könüllülük layihəsidir. Könüllülər təbii materiallardan istifadə edərək Meşə Kəndinin tikintisində kömək edəcək və beynəlxalq icmanın həyatında iştirak edəcəklər.",
+    "documents": [
+     "Onlayn ərizə forması"
+    ],
+    "requirements": [
+     "18-30 yaş arasında olmaq",
+     "Siyahıdakı uyğun ölkələrdən birində yaşamaq"
+    ],
+    "selection_process": "İştirakçılar ev sahibi təşkilat tərəfindən onlayn ərizə formasının əsasında seçilir.",
+    "competition": "medium",
+    "competition_reason": "Layihə 52 ölkəni əhatə edir və beynəlxalq miqyasdadır, lakin konkret qrup üçün nəzərdə tutulub.",
+    "required_english": null,
+    "experience_required": false,
+    "model": "gemini-flash-lite-latest",
+    "analyzed_at": "2026-12-03"
+   },
+   "flashcards": [
+    {
+     "q": "Son müraciət tarixi nə zamandır?",
+     "a": "15 yanvar 2027-ci il."
+    },
+    {
+     "q": "Kimlər müraciət edə bilər?",
+     "a": "Azərbaycan da daxil olmaqla 52 uyğun ölkədən 18-30 yaş arası gənclər."
+    },
+    {
+     "q": "Xərclər qarşılanırbı?",
+     "a": "Bəli, yaşayış və yemək xərcləri qarşılanır, səyahət xərcləri isə ödənilir."
+    },
+    {
+     "q": "Hansı sənədləri təqdim etmək lazımdır?",
+     "a": "Onlayn ərizə formasını doldurmaq tələb olunur."
+    },
+    {
+     "q": "Seçim necə aparılır?",
+     "a": "Seçimi ev sahibi təşkilat onlayn ərizələr əsasında həyata keçirir."
+    }
+   ],
+   "analysis": "ai",
+   "score": {
+    "total": 47,
+    "chance": 47,
+    "fit": 48,
+    "label": "Aşağı",
+    "eligible": true,
+    "factors": [
+     {
+      "k": "chance",
+      "d": 0,
+      "t": "Başlanğıc bal: ESC könüllülük (50)"
+     },
+     {
+      "k": "chance",
+      "d": -8,
+      "t": "52 ölkədən müraciət qəbul olunur"
+     },
+     {
+      "k": "chance",
+      "d": 5,
+      "t": "Maraq sahənə uyğundur: environment, climate, solidarity"
+     },
+     {
+      "k": "fit",
+      "d": -25,
+      "t": "Müddət uzundur: 62 gün"
+     },
+     {
+      "k": "fit",
+      "d": 10,
+      "t": "Yaşayış və yemək ödənilir"
+     },
+     {
+      "k": "fit",
+      "d": 8,
+      "t": "Yol xərci sonradan qaytarılır"
+     },
+     {
+      "k": "fit",
+      "d": 5,
+      "t": "İştirak haqqı yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
    "id": "ce3bb66d8928",
    "source": "finderasmus",
    "url": "https://finderasmus.eu/projects/sustainable-lifestyle-at-ecocentre-divocina-malesov",
@@ -3157,6 +3511,157 @@
     "model": "gemini-3.1-flash-lite",
     "analyzed_at": "2026-11-18"
    }
+  },
+  {
+   "id": "5038a9ad7002",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/bioart-village-animal-care-and-green-work-in-eindhoven",
+   "title": "BioArt Village – Animal Care and Green Work in Eindhoven",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Netherlands",
+   "city": "Eindhoven",
+   "start_date": "2027-02-02",
+   "end_date": "2027-04-01",
+   "duration_days": 59,
+   "deadline": null,
+   "eligible_countries": [
+    "Azerbaijan",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Georgia",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Italy",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden"
+   ],
+   "eligible_note": null,
+   "az_eligible": "yes",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": 0,
+    "fee_note": "Proqram tamamilə ödənişsizdir, yaşayış və yemək qarşılanır, yol xərcləri isə kompensasiya olunur."
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "Stichting BioArt Laboratories",
+   "topics": [
+    "Environment & Climate",
+    "Solidarity & Community"
+   ],
+   "description": "Two months of European Solidarity Corps volunteering at BioArt Village, an off-grid site in a forest inside Eindhoven. Volunteers care for cows, ponies, sheep, pigs and poultry, and help with renovation and green maintenance. The work is physically demanding and suits people who like practical…",
+   "detail": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "ai": {
+    "summary_az": "Niderlandın Eydhoven şəhərində yerləşən BioArt Kəndində 2 aylıq Avropa Həmrəylik Korpusu könüllülük layihəsidir. Könüllülər heyvanların qulluğu, təmir və yaşıllaşdırma işləri ilə məşğul olacaqlar.",
+    "documents": [
+     "Onlayn ərizə forması"
+    ],
+    "requirements": [
+     "18-30 yaş arasında olmaq",
+     "Siyahıdakı 25 ölkədən birində yaşamaq",
+     "Fiziki və açıq havada praktiki işlərə hazır olmaq"
+    ],
+    "selection_process": "İştirakçılar qəbuledici təşkilat tərəfindən onlayn ərizə forması əsasında seçilir.",
+    "competition": "medium",
+    "competition_reason": "Müraciət edən ölkələrin dairəsi genişdir və yerlər məhduddur.",
+    "required_english": null,
+    "experience_required": false,
+    "model": "gemini-flash-lite-latest",
+    "analyzed_at": "2026-12-03"
+   },
+   "flashcards": [
+    {
+     "q": "Layihəyə kimlər müraciət edə bilər?",
+     "a": "18-30 yaş arası gənclər və Azərbaycan da daxil olmaqla 25 uyğun ölkənin sakinləri."
+    },
+    {
+     "q": "Müraciət üçün son tarix nə vaxtdır?",
+     "a": "Dəqiq son tarix yoxdur, erkən müraciət etmək tövsiyə olunur."
+    },
+    {
+     "q": "Hansı xərclər qarşılanır?",
+     "a": "Yaşayış və yemək xərcləri qarşılanır, yol xərcləri isə geri ödənilir."
+    },
+    {
+     "q": "Necə müraciət etmək lazımdır?",
+     "a": "Onlayn ərizə forması vasitəsilə müraciət edilir."
+    },
+    {
+     "q": "Seçim prosesi necə həyata keçirilir?",
+     "a": "İştirakçılar ev sahibi təşkilat tərəfindən seçilir."
+    }
+   ],
+   "analysis": "ai",
+   "score": {
+    "total": 47,
+    "chance": 47,
+    "fit": 48,
+    "label": "Aşağı",
+    "eligible": true,
+    "factors": [
+     {
+      "k": "chance",
+      "d": 0,
+      "t": "Başlanğıc bal: ESC könüllülük (50)"
+     },
+     {
+      "k": "chance",
+      "d": -8,
+      "t": "25 ölkədən müraciət qəbul olunur"
+     },
+     {
+      "k": "chance",
+      "d": 5,
+      "t": "Maraq sahənə uyğundur: environment, climate, solidarity"
+     },
+     {
+      "k": "fit",
+      "d": -25,
+      "t": "Müddət uzundur: 59 gün"
+     },
+     {
+      "k": "fit",
+      "d": 10,
+      "t": "Yaşayış və yemək ödənilir"
+     },
+     {
+      "k": "fit",
+      "d": 8,
+      "t": "Yol xərci sonradan qaytarılır"
+     },
+     {
+      "k": "fit",
+      "d": 5,
+      "t": "İştirak haqqı yoxdur"
+     }
+    ]
+   },
+   "status": "open"
   },
   {
    "id": "6ace03b0bd49",
@@ -3881,6 +4386,168 @@
    "status": "open"
   },
   {
+   "id": "6eeaeafb4c68",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/epvp-youth-campaigns-bucharest",
+   "title": "EPVP 7.1 – Youth Campaigns and Erasmus+",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Romania",
+   "city": "Bucharest",
+   "start_date": "2027-01-11",
+   "end_date": "2027-07-31",
+   "duration_days": 202,
+   "deadline": "2026-12-06",
+   "eligible_countries": [
+    "Albania",
+    "Armenia",
+    "Austria",
+    "Azerbaijan",
+    "Belgium",
+    "Bosnia and Herzegovina",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Georgia",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Kosovo",
+    "Latvia",
+    "Liechtenstein",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Moldova",
+    "Montenegro",
+    "Netherlands",
+    "North Macedonia",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Serbia",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "Ukraine"
+   ],
+   "eligible_note": null,
+   "az_eligible": "yes",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": 4,
+   "organizer": null,
+   "topics": [
+    "Inclusion & Diversity",
+    "Democracy & Citizenship",
+    "Communication & Storytelling"
+   ],
+   "description": "A long-term ESC volunteering project in Bucharest for four young people who are not in employment, education or training. Volunteers plan and run monthly awareness campaigns on discrimination, youth opportunities and active citizenship.",
+   "detail": true,
+   "first_seen": "2026-11-14",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "analysis": "ai",
+   "flashcards": [
+    {
+     "q": "Kimlər müraciət edə bilər?",
+     "a": "Azərbaycan da daxil olmaqla 41 ölkədən birində yaşayan, hazırda işləməyən və təhsil almayan (NEET) gənclər."
+    },
+    {
+     "q": "Müraciət üçün son tarix nə vaxtdır?",
+     "a": "15 noyabr 2026-cı il."
+    },
+    {
+     "q": "Müraciət etmək üçün hansı sənəd lazımdır?",
+     "a": "Saytdakı onlayn müraciət formasını (Google Form) doldurmaq kifayətdir."
+    },
+    {
+     "q": "Könüllülərin əsas öhdəlikləri nə olacaq?",
+     "a": "İnklüzivlik, demokratiya və kommunikasiya mövzularında aylıq maarifləndirmə kampaniyaları təşkil etmək."
+    },
+    {
+     "q": "Seçim prosesi necə aparılır?",
+     "a": "Ev sahibi təşkilat daxil olan onlayn müraciət formalarını qiymətləndirərək 4 iştirakçı seçir."
+    }
+   ],
+   "score": {
+    "total": 32,
+    "chance": 32,
+    "fit": 33,
+    "label": "Aşağı",
+    "eligible": true,
+    "factors": [
+     {
+      "k": "chance",
+      "d": 0,
+      "t": "Başlanğıc bal: ESC könüllülük (50)"
+     },
+     {
+      "k": "chance",
+      "d": -8,
+      "t": "41 ölkədən müraciət qəbul olunur"
+     },
+     {
+      "k": "chance",
+      "d": -15,
+      "t": "AI qiymətləndirməsi — rəqabət yüksəkdir: 41 ölkədən cəmi 4 iştirakçı yeri ayrıldığı üçün müraciət edənlər arasında rəqabət yüksəkdir."
+     },
+     {
+      "k": "chance",
+      "d": 5,
+      "t": "Maraq sahənə uyğundur: employ, inclusion"
+     },
+     {
+      "k": "fit",
+      "d": -25,
+      "t": "Müddət uzundur: 202 gün"
+     },
+     {
+      "k": "fit",
+      "d": 8,
+      "t": "Erasmus+/ESC qaydalarına görə əsas xərclər adətən qarşılanır — infopack-də yoxla"
+     }
+    ]
+   },
+   "status": "open",
+   "ai": {
+    "summary_az": "Bu layihə Buxarestdə keçirilən uzunmüddətli Avropa Həmrəylik Korpusu (ESC) könüllülük layihəsidir. Layihə çərçivəsində 4 nəfər NEET (işləməyən və təhsil almayan) gənc diskriminasiya, fəal vətəndaşlıq və gənclər üçün imkanlar mövzusunda aylıq maarifləndirmə kampaniyaları planlaşdırıb həyata keçirəcəkdir.",
+    "documents": [
+     "Onlayn müraciət forması"
+    ],
+    "requirements": [
+     "41 uyğun ölkədən birində (o cümlədən Azərbaycanda) yaşamaq",
+     "Hazırda məşğulluqda, təhsildə və ya təlimdə olmamaq (NEET statusu)"
+    ],
+    "selection_process": "Müraciət edənlər arasından iştirakçıları birbaşa qəbul edən ev sahibi təşkilat seçir.",
+    "competition": "high",
+    "competition_reason": "41 ölkədən cəmi 4 iştirakçı yeri ayrıldığı üçün müraciət edənlər arasında rəqabət yüksəkdir.",
+    "required_english": null,
+    "experience_required": false,
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-11-14"
+   }
+  },
+  {
    "id": "1e391c58401a",
    "source": "opportunitiesforyouth",
    "url": "https://opportunitiesforyouth.org/2026/11/20/asia-house-fellowship-2027-2028-apply-for-a-fully-funded-12-month-research-fellowship-with-a-24000-stipend/",
@@ -4104,6 +4771,193 @@
    "status": "open"
   },
   {
+   "id": "f35222385363",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/youth-digital-leaders-rome",
+   "title": "Youth Digital Leaders: Empowering Youth Workers for a Safer Digital World",
+   "type": "training_course",
+   "type_label": "Training Course",
+   "host_country": "Italy",
+   "city": "Rome",
+   "start_date": "2027-06-21",
+   "end_date": "2027-06-24",
+   "duration_days": 4,
+   "deadline": "2027-05-07",
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "Iceland",
+    "Liechtenstein",
+    "Norway",
+    "North Macedonia",
+    "Serbia",
+    "Türkiye",
+    "Albania",
+    "Bosnia and Herzegovina",
+    "Kosovo",
+    "Montenegro",
+    "Ukraine",
+    "Moldova",
+    "Georgia",
+    "Armenia",
+    "Azerbaijan",
+    "Algeria",
+    "Egypt",
+    "Israel",
+    "Jordan",
+    "Lebanon",
+    "Libya",
+    "Morocco",
+    "Palestine",
+    "Syria",
+    "Tunisia"
+   ],
+   "eligible_note": null,
+   "az_eligible": "yes",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "not_covered",
+    "travel_limit_eur": null,
+    "fee_eur": 320,
+    "fee_note": "İştirakçi 320 EUR məbləğində iştirak haqqı ödəməlidir."
+   },
+   "spots_per_country": null,
+   "spots_total": 10,
+   "organizer": "The Apartment APS",
+   "topics": [
+    "Digital & Media",
+    "Youth Work & Learning"
+   ],
+   "description": "A 4-day, 20-hour course in Rome for youth workers and educators on digital literacy, online safety, resilience and responsible online participation. Participation fee: The Apartment APS charges 320 EUR per participant (80 EUR per day), and accommodation, meals and travel are not included.…",
+   "detail": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "ai": {
+    "summary_az": "İtaliyanın Roma şəhərində gənclər işçiləri və təhsil işçiləri üçün rəqəmsal savadlılıq, onlayn təhlükəsizlik və dayanıqlılıq mövzusunda 4 günlük təlim kursu keçirilir. Proqram rəqəmsal dünya mövzusunda gənclərin gücləndirilməsinə və cavabdeh onlayn iştiraka həsr olunub. İştirak haqqı 320 EUR təşkil edir, yerləşmə, yemək və səyahət xərcləri isə qarşılanmır.",
+    "documents": [
+     "Onlayn ərizə forması"
+    ],
+    "requirements": [
+     "Gənclər işçisi və ya təhsil işçisi olmaq",
+     "Rəqəmsal savadlılıq və onlayn təhlükəsizlik mövzuları ilə maraqlanmaq"
+    ],
+    "selection_process": "Ev sahibi təşkilat təqdim edilən onlayn ərizələr əsasında iştirakçıları seçir.",
+    "competition": "high",
+    "competition_reason": "Bütün dünyadan 52 uyğun ölkənin iştirak etməsi və cəmi 10 yerin olması rəqabəti yüksək edir.",
+    "required_english": null,
+    "experience_required": true,
+    "model": "gemini-flash-lite-latest",
+    "analyzed_at": "2026-12-03"
+   },
+   "flashcards": [
+    {
+     "q": "Bu layihəyə müraciət üçün son tarix nə vaxtdır?",
+     "a": "7 may 2027-ci il."
+    },
+    {
+     "q": "Azərbaycan vətəndaşları bu təlimə müraciət edə bilərmi?",
+     "a": "Bəli, Azərbaycan uyğun ölkələr siyahısındadır."
+    },
+    {
+     "q": "Hansı sənədlərin təqdim olunması tələb olunur?",
+     "a": "Onlayn ərizə forması."
+    },
+    {
+     "q": "İştirak haqqı və ya xərclər necə tənzimlənir?",
+     "a": "İştirak haqqı 320 EUR-dur; yerləşmə, yemək və səyahət xərcləri qarşılanmır."
+    },
+    {
+     "q": "Seçim prosesi necə həyata keçirilir?",
+     "a": "Ev sahibi təşkilat tərəfindən onlayn ərizə forması əsasında seçilir."
+    }
+   ],
+   "analysis": "ai",
+   "score": {
+    "total": 26,
+    "chance": 35,
+    "fit": 10,
+    "label": "Çox aşağı",
+    "eligible": true,
+    "factors": [
+     {
+      "k": "chance",
+      "d": 0,
+      "t": "Başlanğıc bal: Təlim kursu (45)"
+     },
+     {
+      "k": "chance",
+      "d": -8,
+      "t": "52 ölkədən müraciət qəbul olunur"
+     },
+     {
+      "k": "chance",
+      "d": -15,
+      "t": "AI qiymətləndirməsi — rəqabət yüksəkdir: Bütün dünyadan 52 uyğun ölkənin iştirak etməsi və cəmi 10 yerin olması rəqabəti yüksək edir."
+     },
+     {
+      "k": "chance",
+      "d": 8,
+      "t": "Tələb olunan gənclərlə iş təcrübən var"
+     },
+     {
+      "k": "chance",
+      "d": 5,
+      "t": "Maraq sahənə uyğundur: digital, media"
+     },
+     {
+      "k": "fit",
+      "d": 5,
+      "t": "Müddət qısadır: 4 gün"
+     },
+     {
+      "k": "fit",
+      "d": 10,
+      "t": "Yaşayış və yemək ödənilir"
+     },
+     {
+      "k": "fit",
+      "d": -25,
+      "t": "Yol xərci ödənilmir"
+     },
+     {
+      "k": "fit",
+      "d": -30,
+      "t": "İştirak haqqı €320 — limitindən (€50) çoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
    "id": "5bd75c185ba3",
    "source": "euneighbours",
    "url": "https://euneighbourseast.eu/opportunities/creative-skills-academy-closing-event-on-4-december-attend-for-free/",
@@ -4209,6 +5063,117 @@
     "model": "gemini-3.5-flash-lite",
     "analyzed_at": "2026-12-02"
    }
+  },
+  {
+   "id": "43b2eeede965",
+   "source": "euneighbours",
+   "url": "https://euneighbourseast.eu/opportunities/film-screening-at-media-initiatives-centre-in-yerevan-theres-still-tomorrow/",
+   "title": "Film screening at Media Initiatives Centre in Yerevan: ‘There’s Still Tomorrow’",
+   "type": "other",
+   "type_label": null,
+   "host_country": "Armenia",
+   "city": "Yerevan",
+   "start_date": "2026-12-09",
+   "end_date": "2026-12-09",
+   "duration_days": 1,
+   "deadline": "2026-12-09",
+   "eligible_countries": [],
+   "eligible_note": null,
+   "az_eligible": "unknown",
+   "age_min": 16,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": 0,
+    "fee_note": "Giriş ödənişsizdir, lakin əvvəlcədən qeydiyyat tələb olunur."
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [],
+   "description": "Reserve a seat at the Media Initiatives Centre (MIC) in Yerevan for a screening of There’s Still Tomorrow (C’è ancora domani), directed by Paola Cortellesi, one of the most talked-about Italian film…",
+   "detail": false,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "ai": {
+    "summary_az": "İrəvanda yerləşən Media Təşəbbüsləri Mərkəzində Paola Kortellesinin 'There’s Still Tomorrow' filminin nümayişi keçiriləcək. Tədbir gender əsaslı zorakılığa qarşı 16 günlük fəalllıq kampaniyası çərçivəsində təşkil olunur.",
+    "documents": [
+     "Qeydiyyat forması"
+    ],
+    "requirements": [
+     "16 yaş və ya daha yuxarı olmaq"
+    ],
+    "selection_process": "Yerlər əvvəlcədən qeydiyyat əsasında ayrılır.",
+    "competition": "medium",
+    "competition_reason": "Tədbir açıq formatdadır və yerlər məhdud ola bilər.",
+    "required_english": null,
+    "experience_required": false,
+    "model": "gemini-flash-lite-latest",
+    "analyzed_at": "2026-12-03"
+   },
+   "flashcards": [
+    {
+     "q": "Tədbir harada keçirilir?",
+     "a": "İrəvanda, Media Təşəbbüsləri Mərkəzində."
+    },
+    {
+     "q": "Son müraciət tarixi nə vaxtdır?",
+     "a": "9 dekabr 2026."
+    },
+    {
+     "q": "İştirak haqqı tələb olunurmu?",
+     "a": "Xeyr, giriş ödənişsizdir."
+    },
+    {
+     "q": "Yaş məhdudiyyəti varmı?",
+     "a": "Bəli, auditoriya 16 yaş və yuxarı şəxslər üçün nəzərdə tutulub."
+    }
+   ],
+   "analysis": "ai",
+   "score": {
+    "total": 23,
+    "chance": 3,
+    "fit": 60,
+    "label": "Çox aşağı",
+    "eligible": true,
+    "factors": [
+     {
+      "k": "chance",
+      "d": 0,
+      "t": "Başlanğıc bal: Digər proqram (22)"
+     },
+     {
+      "k": "chance",
+      "d": -15,
+      "t": "Azerbaijan üçün açıq olub-olmadığı dəqiq deyil"
+     },
+     {
+      "k": "chance",
+      "d": -12,
+      "t": "Son tarixlə başlama arasında viza üçün vaxt azdır"
+     },
+     {
+      "k": "chance",
+      "d": 5,
+      "t": "Maraq sahənə uyğundur: media"
+     },
+     {
+      "k": "fit",
+      "d": 5,
+      "t": "Müddət qısadır: 1 gün"
+     },
+     {
+      "k": "fit",
+      "d": 5,
+      "t": "İştirak haqqı yoxdur"
+     }
+    ]
+   },
+   "status": "open"
   },
   {
    "id": "da29427f0b7b",
@@ -9450,91 +10415,6 @@
    "status": "expired"
   },
   {
-   "id": "42aaf441197b",
-   "source": "finderasmus",
-   "url": "https://finderasmus.eu/projects/youth-shelter-and-community-centres-in-monza",
-   "title": "Youth Shelter and Community Centres in Monza",
-   "type": "esc_volunteering",
-   "type_label": "Volunteering",
-   "host_country": "Italy",
-   "city": "Monza",
-   "start_date": "2027-01-08",
-   "end_date": "2027-05-31",
-   "duration_days": 144,
-   "deadline": "2026-11-20",
-   "eligible_countries": [
-    "Austria",
-    "Belgium",
-    "Bulgaria",
-    "Croatia",
-    "Cyprus",
-    "Czechia",
-    "Denmark",
-    "Estonia",
-    "Finland",
-    "France",
-    "Germany",
-    "Greece",
-    "Hungary",
-    "Iceland",
-    "Ireland",
-    "Latvia",
-    "Liechtenstein",
-    "Lithuania",
-    "Luxembourg",
-    "Malta",
-    "Netherlands",
-    "Norway",
-    "Poland",
-    "Portugal",
-    "Romania",
-    "Slovakia",
-    "Slovenia",
-    "Spain",
-    "Sweden"
-   ],
-   "eligible_note": null,
-   "az_eligible": "no",
-   "age_min": 18,
-   "age_max": 30,
-   "costs": {
-    "accommodation_food": "covered",
-    "travel": "reimbursed",
-    "travel_limit_eur": null,
-    "fee_eur": null,
-    "fee_note": null
-   },
-   "spots_per_country": null,
-   "spots_total": null,
-   "organizer": "Diapason Cooperative (via NO BORDERS)",
-   "topics": [
-    "Arts & Creativity",
-    "Sport & Outdoor",
-    "Inclusion & Diversity"
-   ],
-   "description": "A placement with Diapason Cooperative supporting a shelter for about ten young people aged 8–18 who have been removed from their families, plus community centres for minors. Accommodation, meals, travel, insurance and pocket money are covered by the European Solidarity Corps.",
-   "detail": true,
-   "first_seen": "2026-11-18",
-   "last_seen": "2026-12-03",
-   "notified_at": null,
-   "reminded": false,
-   "score": {
-    "total": 0,
-    "chance": 0,
-    "fit": 0,
-    "label": "Uyğun deyil",
-    "eligible": false,
-    "factors": [
-     {
-      "k": "gate",
-      "d": 0,
-      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
-     }
-    ]
-   },
-   "status": "expired"
-  },
-  {
    "id": "021824e6bcda",
    "source": "finderasmus",
    "url": "https://finderasmus.eu/projects/youth-centre-irda-in-milan",
@@ -14050,92 +14930,6 @@
    "status": "expired"
   },
   {
-   "id": "79a716cad169",
-   "source": "finderasmus",
-   "url": "https://finderasmus.eu/projects/viac-catholic-community-trstena-short",
-   "title": "Volunteering in a Catholic Community – Short Term, Trstená",
-   "type": "esc_volunteering",
-   "type_label": "Volunteering",
-   "host_country": "Slovakia",
-   "city": "Trstená",
-   "start_date": "2027-01-11",
-   "end_date": "2027-03-10",
-   "duration_days": 59,
-   "deadline": "2026-11-29",
-   "eligible_countries": [
-    "Austria",
-    "Belgium",
-    "Bulgaria",
-    "Croatia",
-    "Cyprus",
-    "Czechia",
-    "Denmark",
-    "Estonia",
-    "Finland",
-    "France",
-    "Germany",
-    "Greece",
-    "Hungary",
-    "Iceland",
-    "Ireland",
-    "Italy",
-    "Latvia",
-    "Liechtenstein",
-    "Lithuania",
-    "Luxembourg",
-    "Malta",
-    "Netherlands",
-    "Norway",
-    "Poland",
-    "Portugal",
-    "Romania",
-    "Slovakia",
-    "Slovenia",
-    "Spain",
-    "Sweden",
-    "Ukraine"
-   ],
-   "eligible_note": null,
-   "az_eligible": "no",
-   "age_min": 18,
-   "age_max": 30,
-   "costs": {
-    "accommodation_food": "unknown",
-    "travel": "unknown",
-    "travel_limit_eur": null,
-    "fee_eur": null,
-    "fee_note": null
-   },
-   "spots_per_country": null,
-   "spots_total": 6,
-   "organizer": "VIAC – Institute for Youth Support and Development",
-   "topics": [
-    "Youth Work & Learning",
-    "Solidarity & Community"
-   ],
-   "description": "Two months in northern Slovakia for six short-term volunteers with a Catholic youth NGO. Volunteers help maintain the youth centre, work at camps and community centres and prepare and lead activities for young people.",
-   "detail": true,
-   "first_seen": "2026-11-18",
-   "last_seen": "2026-12-03",
-   "notified_at": null,
-   "reminded": false,
-   "score": {
-    "total": 0,
-    "chance": 0,
-    "fit": 0,
-    "label": "Uyğun deyil",
-    "eligible": false,
-    "factors": [
-     {
-      "k": "gate",
-      "d": 0,
-      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
-     }
-    ]
-   },
-   "status": "expired"
-  },
-  {
    "id": "bb53f82d91d4",
    "source": "finderasmus",
    "url": "https://finderasmus.eu/projects/anne-frank-youth-network-2027-amsterdam",
@@ -14286,178 +15080,6 @@
    "description": "A one-year placement for two volunteers in Gdynia's neighbourhood centres, where residents meet, share hobbies and create initiatives together. Volunteers help run activities and build intergenerational connections.",
    "detail": true,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-03",
-   "notified_at": null,
-   "reminded": false,
-   "score": {
-    "total": 0,
-    "chance": 0,
-    "fit": 0,
-    "label": "Uyğun deyil",
-    "eligible": false,
-    "factors": [
-     {
-      "k": "gate",
-      "d": 0,
-      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
-     }
-    ]
-   },
-   "status": "expired"
-  },
-  {
-   "id": "7dd483061546",
-   "source": "finderasmus",
-   "url": "https://finderasmus.eu/projects/project-assistant-for-social-inclusion-in-belgrade",
-   "title": "Project Assistant for Social Inclusion in Belgrade",
-   "type": "esc_volunteering",
-   "type_label": "Volunteering",
-   "host_country": "Serbia",
-   "city": "Belgrade",
-   "start_date": "2027-01-01",
-   "end_date": "2028-08-31",
-   "duration_days": 609,
-   "deadline": "2026-11-29",
-   "eligible_countries": [
-    "Austria",
-    "Portugal",
-    "Belgium",
-    "Bulgaria",
-    "Spain",
-    "Croatia",
-    "Cyprus",
-    "Czechia",
-    "Denmark",
-    "Estonia",
-    "Finland",
-    "France",
-    "Germany",
-    "Greece",
-    "Hungary",
-    "Iceland",
-    "Ireland",
-    "Italy",
-    "Latvia",
-    "Liechtenstein",
-    "Lithuania",
-    "Luxembourg",
-    "Malta",
-    "Netherlands",
-    "North Macedonia",
-    "Poland",
-    "Romania",
-    "Slovakia",
-    "Slovenia",
-    "Sweden",
-    "Türkiye"
-   ],
-   "eligible_note": null,
-   "az_eligible": "no",
-   "age_min": 18,
-   "age_max": 30,
-   "costs": {
-    "accommodation_food": "covered",
-    "travel": "reimbursed",
-    "travel_limit_eur": null,
-    "fee_eur": null,
-    "fee_note": null
-   },
-   "spots_per_country": null,
-   "spots_total": null,
-   "organizer": "ADRA Serbia",
-   "topics": [
-    "Inclusion & Diversity",
-    "Human Rights & Peace"
-   ],
-   "description": "European Solidarity Corps volunteering with ADRA Serbia in Belgrade, supporting projects for homeless people, ethnic minorities and care leavers. The volunteer helps the project manager with communication, timelines and administration and joins awareness-raising activities. Accommodation is…",
-   "detail": true,
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-03",
-   "notified_at": null,
-   "reminded": false,
-   "score": {
-    "total": 0,
-    "chance": 0,
-    "fit": 0,
-    "label": "Uyğun deyil",
-    "eligible": false,
-    "factors": [
-     {
-      "k": "gate",
-      "d": 0,
-      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
-     }
-    ]
-   },
-   "status": "expired"
-  },
-  {
-   "id": "147466380e61",
-   "source": "finderasmus",
-   "url": "https://finderasmus.eu/projects/social-programme-assistant-in-novi-pazar",
-   "title": "Social Programme Assistant in Novi Pazar",
-   "type": "esc_volunteering",
-   "type_label": "Volunteering",
-   "host_country": "Serbia",
-   "city": "Novi Pazar",
-   "start_date": "2027-01-01",
-   "end_date": "2028-12-30",
-   "duration_days": 730,
-   "deadline": "2026-11-29",
-   "eligible_countries": [
-    "Austria",
-    "Portugal",
-    "Belgium",
-    "Bulgaria",
-    "Spain",
-    "Croatia",
-    "Cyprus",
-    "Czechia",
-    "Denmark",
-    "Estonia",
-    "Finland",
-    "France",
-    "Germany",
-    "Greece",
-    "Hungary",
-    "Iceland",
-    "Ireland",
-    "Italy",
-    "Latvia",
-    "Liechtenstein",
-    "Lithuania",
-    "Luxembourg",
-    "Malta",
-    "Netherlands",
-    "North Macedonia",
-    "Poland",
-    "Romania",
-    "Slovakia",
-    "Slovenia",
-    "Sweden",
-    "Türkiye"
-   ],
-   "eligible_note": null,
-   "az_eligible": "no",
-   "age_min": 18,
-   "age_max": 30,
-   "costs": {
-    "accommodation_food": "covered",
-    "travel": "reimbursed",
-    "travel_limit_eur": null,
-    "fee_eur": null,
-    "fee_note": null
-   },
-   "spots_per_country": null,
-   "spots_total": null,
-   "organizer": "Merhamet Sandžak (via ADRA)",
-   "topics": [
-    "Inclusion & Diversity",
-    "Solidarity & Community"
-   ],
-   "description": "European Solidarity Corps volunteering with Merhamet Sandžak, a humanitarian organisation supporting vulnerable people and families in the Sandžak region of Serbia. The volunteer helps plan and run social inclusion activities, community outreach and educational activities. All costs, including a…",
-   "detail": true,
-   "first_seen": "2026-11-24",
    "last_seen": "2026-12-03",
    "notified_at": null,
    "reminded": false,
@@ -14649,92 +15271,6 @@
    "status": "expired"
   },
   {
-   "id": "d7ad052b6240",
-   "source": "finderasmus",
-   "url": "https://finderasmus.eu/projects/entrepreneurship-trainer-displaced-youth-tserovani",
-   "title": "Entrepreneurship Trainer for Displaced Youth and Women in Georgia",
-   "type": "esc_volunteering",
-   "type_label": "Volunteering",
-   "host_country": "Georgia",
-   "city": "Tserovani",
-   "start_date": "2027-01-01",
-   "end_date": "2028-12-30",
-   "duration_days": 730,
-   "deadline": "2026-11-29",
-   "eligible_countries": [
-    "Austria",
-    "Portugal",
-    "Belgium",
-    "Bulgaria",
-    "Spain",
-    "Croatia",
-    "Cyprus",
-    "Czechia",
-    "Denmark",
-    "Estonia",
-    "Finland",
-    "France",
-    "Germany",
-    "Greece",
-    "Hungary",
-    "Iceland",
-    "Ireland",
-    "Italy",
-    "Latvia",
-    "Liechtenstein",
-    "Lithuania",
-    "Luxembourg",
-    "Malta",
-    "Netherlands",
-    "North Macedonia",
-    "Poland",
-    "Romania",
-    "Slovakia",
-    "Slovenia",
-    "Sweden",
-    "Türkiye"
-   ],
-   "eligible_note": null,
-   "az_eligible": "no",
-   "age_min": 18,
-   "age_max": 30,
-   "costs": {
-    "accommodation_food": "covered",
-    "travel": "reimbursed",
-    "travel_limit_eur": null,
-    "fee_eur": null,
-    "fee_note": null
-   },
-   "spots_per_country": null,
-   "spots_total": null,
-   "organizer": "ADRA Mtskheta-Mtianeti Regional Hub",
-   "topics": [
-    "Inclusion & Diversity",
-    "Entrepreneurship & Skills"
-   ],
-   "description": "European Solidarity Corps volunteering with ADRA in the Tserovani settlement near Mtskheta, training internally displaced young people and women in business planning, financial literacy and small enterprise. The aim is to help participants start and sustain their own ventures. Accommodation is a…",
-   "detail": true,
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-03",
-   "notified_at": null,
-   "reminded": false,
-   "score": {
-    "total": 0,
-    "chance": 0,
-    "fit": 0,
-    "label": "Uyğun deyil",
-    "eligible": false,
-    "factors": [
-     {
-      "k": "gate",
-      "d": 0,
-      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
-     }
-    ]
-   },
-   "status": "expired"
-  },
-  {
    "id": "ac4995352c7a",
    "source": "finderasmus",
    "url": "https://finderasmus.eu/projects/inclusive-education-care-special-needs-kampala",
@@ -14800,178 +15336,6 @@
     "Health & Food"
    ],
    "description": "European Solidarity Corps volunteering with Uganda Pioneers Association in Kampala, supporting the daily care of children with special needs. The volunteer helps children develop life skills and gives basic early childhood development lessons, challenging stigma around disability. Accommodation is…",
-   "detail": true,
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-03",
-   "notified_at": null,
-   "reminded": false,
-   "score": {
-    "total": 0,
-    "chance": 0,
-    "fit": 0,
-    "label": "Uyğun deyil",
-    "eligible": false,
-    "factors": [
-     {
-      "k": "gate",
-      "d": 0,
-      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
-     }
-    ]
-   },
-   "status": "expired"
-  },
-  {
-   "id": "da3959cf918d",
-   "source": "finderasmus",
-   "url": "https://finderasmus.eu/projects/communication-fundraising-officer-idp-tserovani",
-   "title": "Communication and Fundraising Officer for IDP Communities in Georgia",
-   "type": "esc_volunteering",
-   "type_label": "Volunteering",
-   "host_country": "Georgia",
-   "city": "Tserovani",
-   "start_date": "2027-01-01",
-   "end_date": "2028-12-31",
-   "duration_days": 731,
-   "deadline": "2026-11-29",
-   "eligible_countries": [
-    "Austria",
-    "Portugal",
-    "Belgium",
-    "Bulgaria",
-    "Spain",
-    "Croatia",
-    "Cyprus",
-    "Czechia",
-    "Denmark",
-    "Estonia",
-    "Finland",
-    "France",
-    "Germany",
-    "Greece",
-    "Hungary",
-    "Iceland",
-    "Ireland",
-    "Italy",
-    "Latvia",
-    "Liechtenstein",
-    "Lithuania",
-    "Luxembourg",
-    "Malta",
-    "Netherlands",
-    "North Macedonia",
-    "Poland",
-    "Romania",
-    "Slovakia",
-    "Slovenia",
-    "Sweden",
-    "Türkiye"
-   ],
-   "eligible_note": null,
-   "az_eligible": "no",
-   "age_min": 18,
-   "age_max": 30,
-   "costs": {
-    "accommodation_food": "covered",
-    "travel": "reimbursed",
-    "travel_limit_eur": null,
-    "fee_eur": null,
-    "fee_note": null
-   },
-   "spots_per_country": null,
-   "spots_total": null,
-   "organizer": "ADRA Mtskheta-Mtianeti Regional Hub",
-   "topics": [
-    "Communication & Storytelling",
-    "Solidarity & Community"
-   ],
-   "description": "European Solidarity Corps volunteering with ADRA in the Tserovani settlement for internally displaced people near Mtskheta. The volunteer creates content, manages social media and supports fundraising for organisations working with displaced communities. Accommodation is a house in the settlement…",
-   "detail": true,
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-03",
-   "notified_at": null,
-   "reminded": false,
-   "score": {
-    "total": 0,
-    "chance": 0,
-    "fit": 0,
-    "label": "Uyğun deyil",
-    "eligible": false,
-    "factors": [
-     {
-      "k": "gate",
-      "d": 0,
-      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
-     }
-    ]
-   },
-   "status": "expired"
-  },
-  {
-   "id": "37a6f1557ae0",
-   "source": "finderasmus",
-   "url": "https://finderasmus.eu/projects/media-and-communication-assistant-in-novi-pazar",
-   "title": "Media and Communication Assistant in Novi Pazar",
-   "type": "esc_volunteering",
-   "type_label": "Volunteering",
-   "host_country": "Serbia",
-   "city": "Novi Pazar",
-   "start_date": "2027-01-01",
-   "end_date": "2028-12-30",
-   "duration_days": 730,
-   "deadline": "2026-11-29",
-   "eligible_countries": [
-    "Austria",
-    "Portugal",
-    "Belgium",
-    "Bulgaria",
-    "Spain",
-    "Croatia",
-    "Cyprus",
-    "Czechia",
-    "Denmark",
-    "Estonia",
-    "Finland",
-    "France",
-    "Germany",
-    "Greece",
-    "Hungary",
-    "Iceland",
-    "Ireland",
-    "Italy",
-    "Latvia",
-    "Liechtenstein",
-    "Lithuania",
-    "Luxembourg",
-    "Malta",
-    "Netherlands",
-    "North Macedonia",
-    "Poland",
-    "Romania",
-    "Slovakia",
-    "Slovenia",
-    "Sweden",
-    "Türkiye"
-   ],
-   "eligible_note": null,
-   "az_eligible": "no",
-   "age_min": 18,
-   "age_max": 30,
-   "costs": {
-    "accommodation_food": "covered",
-    "travel": "reimbursed",
-    "travel_limit_eur": null,
-    "fee_eur": null,
-    "fee_note": null
-   },
-   "spots_per_country": null,
-   "spots_total": null,
-   "organizer": "Merhamet Sandžak (via ADRA)",
-   "topics": [
-    "Digital & Media",
-    "Communication & Storytelling"
-   ],
-   "description": "European Solidarity Corps volunteering with Merhamet Sandžak in Novi Pazar, Serbia, supporting the organisation's visibility and public engagement. The volunteer creates content, manages social media and documents activities in photo and video. All costs, including a return flight, are covered.",
    "detail": true,
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-03",
@@ -15647,143 +16011,6 @@
    }
   },
   {
-   "id": "6eeaeafb4c68",
-   "source": "finderasmus",
-   "url": "https://finderasmus.eu/projects/epvp-youth-campaigns-bucharest",
-   "title": "EPVP 7.1 – Youth Campaigns and Erasmus+",
-   "type": "esc_volunteering",
-   "type_label": "Volunteering",
-   "host_country": "Romania",
-   "city": "Bucharest",
-   "start_date": "2027-01-11",
-   "end_date": "2027-07-31",
-   "duration_days": 202,
-   "deadline": "2026-11-30",
-   "eligible_countries": [
-    "Albania",
-    "Armenia",
-    "Austria",
-    "Azerbaijan",
-    "Belgium",
-    "Bosnia and Herzegovina",
-    "Bulgaria",
-    "Croatia",
-    "Cyprus",
-    "Czechia",
-    "Denmark",
-    "Estonia",
-    "Finland",
-    "France",
-    "Georgia",
-    "Germany",
-    "Greece",
-    "Hungary",
-    "Iceland",
-    "Ireland",
-    "Italy",
-    "Kosovo",
-    "Latvia",
-    "Liechtenstein",
-    "Lithuania",
-    "Luxembourg",
-    "Malta",
-    "Moldova",
-    "Montenegro",
-    "Netherlands",
-    "North Macedonia",
-    "Norway",
-    "Poland",
-    "Portugal",
-    "Romania",
-    "Serbia",
-    "Slovakia",
-    "Slovenia",
-    "Spain",
-    "Sweden",
-    "Ukraine"
-   ],
-   "eligible_note": null,
-   "az_eligible": "yes",
-   "age_min": null,
-   "age_max": null,
-   "costs": {
-    "accommodation_food": "unknown",
-    "travel": "unknown",
-    "travel_limit_eur": null,
-    "fee_eur": null,
-    "fee_note": null
-   },
-   "spots_per_country": null,
-   "spots_total": 4,
-   "organizer": null,
-   "topics": [
-    "Inclusion & Diversity",
-    "Democracy & Citizenship",
-    "Communication & Storytelling"
-   ],
-   "description": "A long-term ESC volunteering project in Bucharest for four young people who are not in employment, education or training. Volunteers plan and run monthly awareness campaigns on discrimination, youth opportunities and active citizenship.",
-   "detail": true,
-   "first_seen": "2026-11-14",
-   "last_seen": "2026-12-03",
-   "notified_at": null,
-   "reminded": false,
-   "analysis": "ai",
-   "flashcards": [
-    {
-     "q": "Kimlər müraciət edə bilər?",
-     "a": "Azərbaycan da daxil olmaqla 41 ölkədən birində yaşayan, hazırda işləməyən və təhsil almayan (NEET) gənclər."
-    },
-    {
-     "q": "Müraciət üçün son tarix nə vaxtdır?",
-     "a": "15 noyabr 2026-cı il."
-    },
-    {
-     "q": "Müraciət etmək üçün hansı sənəd lazımdır?",
-     "a": "Saytdakı onlayn müraciət formasını (Google Form) doldurmaq kifayətdir."
-    },
-    {
-     "q": "Könüllülərin əsas öhdəlikləri nə olacaq?",
-     "a": "İnklüzivlik, demokratiya və kommunikasiya mövzularında aylıq maarifləndirmə kampaniyaları təşkil etmək."
-    },
-    {
-     "q": "Seçim prosesi necə aparılır?",
-     "a": "Ev sahibi təşkilat daxil olan onlayn müraciət formalarını qiymətləndirərək 4 iştirakçı seçir."
-    }
-   ],
-   "score": {
-    "total": 0,
-    "chance": 0,
-    "fit": 0,
-    "label": "Uyğun deyil",
-    "eligible": false,
-    "factors": [
-     {
-      "k": "gate",
-      "d": 0,
-      "t": "Müraciət müddəti bitib"
-     }
-    ]
-   },
-   "status": "expired",
-   "ai": {
-    "summary_az": "Bu layihə Buxarestdə keçirilən uzunmüddətli Avropa Həmrəylik Korpusu (ESC) könüllülük layihəsidir. Layihə çərçivəsində 4 nəfər NEET (işləməyən və təhsil almayan) gənc diskriminasiya, fəal vətəndaşlıq və gənclər üçün imkanlar mövzusunda aylıq maarifləndirmə kampaniyaları planlaşdırıb həyata keçirəcəkdir.",
-    "documents": [
-     "Onlayn müraciət forması"
-    ],
-    "requirements": [
-     "41 uyğun ölkədən birində (o cümlədən Azərbaycanda) yaşamaq",
-     "Hazırda məşğulluqda, təhsildə və ya təlimdə olmamaq (NEET statusu)"
-    ],
-    "selection_process": "Müraciət edənlər arasından iştirakçıları birbaşa qəbul edən ev sahibi təşkilat seçir.",
-    "competition": "high",
-    "competition_reason": "41 ölkədən cəmi 4 iştirakçı yeri ayrıldığı üçün müraciət edənlər arasında rəqabət yüksəkdir.",
-    "required_english": null,
-    "experience_required": false,
-    "model": "gemini-3.6-flash",
-    "analyzed_at": "2026-11-14"
-   }
-  },
-  {
    "id": "8244369f4714",
    "source": "salto",
    "url": "https://www.salto-youth.net/tools/european-training-calendar/training/greensteps.15545/",
@@ -16282,90 +16509,6 @@
    "status": "expired"
   },
   {
-   "id": "ac6917b4d75e",
-   "source": "finderasmus",
-   "url": "https://finderasmus.eu/projects/eco-volunteering-at-hostel-monte-barro-galbiate",
-   "title": "Eco-Volunteering at Hostel Monte Barro",
-   "type": "esc_volunteering",
-   "type_label": "Volunteering",
-   "host_country": "Italy",
-   "city": "Galbiate",
-   "start_date": "2027-01-08",
-   "end_date": "2027-05-31",
-   "duration_days": 144,
-   "deadline": "2026-11-30",
-   "eligible_countries": [
-    "Austria",
-    "Belgium",
-    "Bulgaria",
-    "Croatia",
-    "Cyprus",
-    "Czechia",
-    "Denmark",
-    "Estonia",
-    "Finland",
-    "France",
-    "Germany",
-    "Greece",
-    "Hungary",
-    "Iceland",
-    "Ireland",
-    "Latvia",
-    "Liechtenstein",
-    "Lithuania",
-    "Luxembourg",
-    "Malta",
-    "Netherlands",
-    "Norway",
-    "Poland",
-    "Portugal",
-    "Romania",
-    "Slovakia",
-    "Slovenia",
-    "Spain",
-    "Sweden"
-   ],
-   "eligible_note": null,
-   "az_eligible": "no",
-   "age_min": 18,
-   "age_max": 30,
-   "costs": {
-    "accommodation_food": "covered",
-    "travel": "reimbursed",
-    "travel_limit_eur": null,
-    "fee_eur": null,
-    "fee_note": null
-   },
-   "spots_per_country": null,
-   "spots_total": null,
-   "organizer": "Legambiente Lecco (via NO BORDERS)",
-   "topics": [
-    "Environment & Climate",
-    "Youth Work & Learning"
-   ],
-   "description": "Five months of European Solidarity Corps volunteering at Ostello Monte Barro in a nature park near Lecco. Two volunteers help run the hostel, upcycle materials, inform guests about hiking and the area, and run environmental education workshops for primary school pupils. They share a double room in…",
-   "detail": true,
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-03",
-   "notified_at": null,
-   "reminded": false,
-   "score": {
-    "total": 0,
-    "chance": 0,
-    "fit": 0,
-    "label": "Uyğun deyil",
-    "eligible": false,
-    "factors": [
-     {
-      "k": "gate",
-      "d": 0,
-      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
-     }
-    ]
-   },
-   "status": "expired"
-  },
-  {
    "id": "fd43e4d0d621",
    "source": "finderasmus",
    "url": "https://finderasmus.eu/projects/digital-innovative-smart-youth-work-cervia",
@@ -16579,92 +16722,6 @@
     "Culture & Heritage"
    ],
    "description": "Six months in rural Upper East Ghana helping school children and community members learn French, a useful skill in a region bordering French-speaking Burkina Faso and Togo. A grassroots placement with a community development organisation.",
-   "detail": true,
-   "first_seen": "2026-11-14",
-   "last_seen": "2026-12-03",
-   "notified_at": null,
-   "reminded": false,
-   "score": {
-    "total": 0,
-    "chance": 0,
-    "fit": 0,
-    "label": "Uyğun deyil",
-    "eligible": false,
-    "factors": [
-     {
-      "k": "gate",
-      "d": 0,
-      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
-     }
-    ]
-   },
-   "status": "expired"
-  },
-  {
-   "id": "abee22b5faa5",
-   "source": "finderasmus",
-   "url": "https://finderasmus.eu/projects/climate-adaptation-zugdidi",
-   "title": "Climate Change Adaptation Volunteer, Zugdidi",
-   "type": "esc_volunteering",
-   "type_label": "Volunteering",
-   "host_country": "Georgia",
-   "city": "Zugdidi",
-   "start_date": "2027-01-04",
-   "end_date": "2027-07-03",
-   "duration_days": 181,
-   "deadline": "2026-11-30",
-   "eligible_countries": [
-    "Austria",
-    "Portugal",
-    "Belgium",
-    "Bulgaria",
-    "Spain",
-    "Croatia",
-    "Cyprus",
-    "Czechia",
-    "Denmark",
-    "Estonia",
-    "Finland",
-    "France",
-    "Germany",
-    "Greece",
-    "Hungary",
-    "Iceland",
-    "Ireland",
-    "Italy",
-    "Latvia",
-    "Liechtenstein",
-    "Lithuania",
-    "Luxembourg",
-    "Malta",
-    "Netherlands",
-    "North Macedonia",
-    "Poland",
-    "Romania",
-    "Slovakia",
-    "Slovenia",
-    "Sweden",
-    "Türkiye"
-   ],
-   "eligible_note": null,
-   "az_eligible": "no",
-   "age_min": 18,
-   "age_max": 30,
-   "costs": {
-    "accommodation_food": "unknown",
-    "travel": "unknown",
-    "travel_limit_eur": null,
-    "fee_eur": null,
-    "fee_note": null
-   },
-   "spots_per_country": null,
-   "spots_total": null,
-   "organizer": "Association Merkuri (via MONDO)",
-   "topics": [
-    "Environment & Climate",
-    "Solidarity & Community"
-   ],
-   "description": "Six months in Zugdidi, western Georgia, helping communities understand environmental risks and prepare for floods and extreme weather. Volunteers help organise workshops, awareness events and small community initiatives.",
    "detail": true,
    "first_seen": "2026-11-14",
    "last_seen": "2026-12-03",
@@ -20631,91 +20688,6 @@
    "status": "open"
   },
   {
-   "id": "13e9f8056feb",
-   "source": "finderasmus",
-   "url": "https://finderasmus.eu/projects/people-with-disabilities-and-youth-centres-in-monza",
-   "title": "People with Disabilities and Youth Centres in Monza",
-   "type": "esc_volunteering",
-   "type_label": "Volunteering",
-   "host_country": "Italy",
-   "city": "Monza",
-   "start_date": "2027-01-11",
-   "end_date": "2027-05-31",
-   "duration_days": 141,
-   "deadline": "2026-12-04",
-   "eligible_countries": [
-    "Austria",
-    "Belgium",
-    "Bulgaria",
-    "Croatia",
-    "Cyprus",
-    "Czechia",
-    "Denmark",
-    "Estonia",
-    "Finland",
-    "France",
-    "Germany",
-    "Greece",
-    "Hungary",
-    "Iceland",
-    "Ireland",
-    "Latvia",
-    "Liechtenstein",
-    "Lithuania",
-    "Luxembourg",
-    "Malta",
-    "Netherlands",
-    "Norway",
-    "Poland",
-    "Portugal",
-    "Romania",
-    "Slovakia",
-    "Slovenia",
-    "Spain",
-    "Sweden"
-   ],
-   "eligible_note": null,
-   "az_eligible": "no",
-   "age_min": 18,
-   "age_max": 30,
-   "costs": {
-    "accommodation_food": "covered",
-    "travel": "reimbursed",
-    "travel_limit_eur": null,
-    "fee_eur": null,
-    "fee_note": null
-   },
-   "spots_per_country": null,
-   "spots_total": null,
-   "organizer": "Diapason Cooperative (via NO BORDERS)",
-   "topics": [
-    "Arts & Creativity",
-    "Inclusion & Diversity",
-    "Health & Food"
-   ],
-   "description": "A placement with Diapason Cooperative split between a centre for people with disabilities (three days a week) and educational centres for children and teenagers (two days a week). Accommodation, meals, travel, insurance and pocket money are covered by the European Solidarity Corps.",
-   "detail": true,
-   "first_seen": "2026-11-18",
-   "last_seen": "2026-12-03",
-   "notified_at": null,
-   "reminded": false,
-   "score": {
-    "total": 0,
-    "chance": 0,
-    "fit": 0,
-    "label": "Uyğun deyil",
-    "eligible": false,
-    "factors": [
-     {
-      "k": "gate",
-      "d": 0,
-      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
-     }
-    ]
-   },
-   "status": "open"
-  },
-  {
    "id": "81432a1b0a0d",
    "source": "finderasmus",
    "url": "https://finderasmus.eu/projects/birdwatching-and-biodiversity-at-lipu-massaciuccoli-oasis",
@@ -21151,6 +21123,175 @@
    "status": "open"
   },
   {
+   "id": "485787046c62",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/esc-sport-volunteering-starogard-gdanski",
+   "title": "Building Green Through Sport – Long-Term Volunteering",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Poland",
+   "city": "Starogard Gdański",
+   "start_date": "2027-01-02",
+   "end_date": "2027-03-03",
+   "duration_days": 61,
+   "deadline": "2026-12-04",
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Georgia",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Italy",
+    "Latvia",
+    "Lithuania",
+    "Malta",
+    "Moldova",
+    "Montenegro",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Serbia",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "Ukraine"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Sport & Outdoor",
+    "Inclusion & Diversity"
+   ],
+   "description": "A long-term ESC volunteering placement with a sports club and youth centre in Pomerania. Volunteers support football and other sports sections, inclusive sport for seniors and people with disabilities, and creative activities in kindergartens.",
+   "detail": true,
+   "first_seen": "2026-11-14",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "5b21e28a0221",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/beyond-the-comfort-zone-outward-bound-klanac",
+   "title": "Beyond the Comfort Zone with Outward Bound Croatia",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Croatia",
+   "city": "Klanac",
+   "start_date": "2027-03-01",
+   "end_date": "2027-10-01",
+   "duration_days": 215,
+   "deadline": "2026-12-04",
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Lithuania",
+    "Malta",
+    "Netherlands",
+    "North Macedonia",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "Ukraine"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "Hrvatska škola Outward Bound",
+   "topics": [
+    "Environment & Climate",
+    "Sport & Outdoor",
+    "Youth Work & Learning"
+   ],
+   "description": "Seven months of European Solidarity Corps volunteering for two people with Outward Bound Croatia at its outdoor education centre near Gospić. Volunteers help deliver outdoor experiential learning courses and international youth projects. The project looks for people with some experience in outdoor…",
+   "detail": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
    "id": "aef9f426a148",
    "source": "finderasmus",
    "url": "https://finderasmus.eu/projects/tc-winter-27-soriano-nel-cimino",
@@ -21255,6 +21396,62 @@
    "description": "A short European Solidarity Corps volunteering with the Vidusdaugava NGO Centre in Jēkabpils for two volunteers. They create videos and short stories about local people and NGOs, produce content for social media and…",
    "detail": false,
    "first_seen": "2026-11-24",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "6cc0f1d4193f",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/nextgen-tools-skills-sveti-martin-na-muri",
+   "title": "NextGen Tools & Skills",
+   "type": "training_course",
+   "type_label": "Training Course",
+   "host_country": "Croatia",
+   "city": "Sveti Martin na Muri",
+   "start_date": "2027-01-31",
+   "end_date": "2027-02-07",
+   "duration_days": 8,
+   "deadline": "2026-12-05",
+   "eligible_countries": [
+    "Spain"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Digital & Media",
+    "Youth Work & Learning"
+   ],
+   "description": "A training course at the Terme Sveti Martin resort in northern Croatia on using artificial intelligence and digital tools in youth work without losing the human touch. Participants also write a handbook together that…",
+   "detail": false,
+   "first_seen": "2026-12-03",
    "last_seen": "2026-12-03",
    "notified_at": null,
    "reminded": false,
@@ -22112,6 +22309,419 @@
    "status": "open"
   },
   {
+   "id": "82cdd676c850",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/volunteering-in-educational-centres-with-la-comunita-in-genoa",
+   "title": "Volunteering in Educational Centres with La Comunità in Genoa",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Italy",
+   "city": "Genoa",
+   "start_date": "2027-01-10",
+   "end_date": "2027-05-31",
+   "duration_days": 142,
+   "deadline": "2026-12-06",
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Latvia",
+    "Lithuania",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Sweden",
+    "Ukraine"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "La Comunità società cooperativa sociale (via P.E.CO.)",
+   "topics": [
+    "Inclusion & Diversity",
+    "Youth Work & Learning",
+    "Solidarity & Community"
+   ],
+   "description": "Five months of European Solidarity Corps volunteering with the social cooperative La Comunità in Genoa. Volunteers join the staff of day centres for children and teenagers from vulnerable families, helping educators with homework support, games and creative activities. They live in shared flats…",
+   "detail": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "334a8ea8e7d7",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/volunteering-with-children-and-teens-at-il-ce-sto-in-genoa",
+   "title": "Volunteering with Children and Teens at Il Ce.Sto in Genoa",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Italy",
+   "city": "Genoa",
+   "start_date": "2027-01-10",
+   "end_date": "2027-05-31",
+   "duration_days": 142,
+   "deadline": "2026-12-06",
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Ireland",
+    "Latvia",
+    "Lithuania",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "Il Ce.Sto Cooperativa Sociale (via P.E.CO.)",
+   "topics": [
+    "Inclusion & Diversity",
+    "Youth Work & Learning",
+    "Solidarity & Community"
+   ],
+   "description": "Five months of European Solidarity Corps volunteering with Il Ce.Sto in the historic centre of Genoa. Volunteers support educational, recreational and creative activities for children and teenagers from many backgrounds, including second-generation migrants. They live in shared flats managed by…",
+   "detail": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "3af9fcfbd595",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/ecole-des-petits-chemins-kindergarten-rochefort",
+   "title": "Kindergarten and Primary School at École des Petits Chemins",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Belgium",
+   "city": "Rochefort",
+   "start_date": "2027-01-15",
+   "end_date": "2027-08-31",
+   "duration_days": 229,
+   "deadline": "2026-12-06",
+   "eligible_countries": [
+    "Austria",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Liechtenstein",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "Collectif des Petits Chemins (via Compagnons Bâtisseurs)",
+   "topics": [
+    "Environment & Climate",
+    "Youth Work & Learning"
+   ],
+   "description": "Seven months of European Solidarity Corps volunteering at the Collectif des Petits Chemins, an alternative school in the village of Lessive near Rochefort, Belgium. Volunteers support teachers and look after children aged 2.5 to 11, help with outdoor learning and join artistic workshops. Four…",
+   "detail": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "ac6917b4d75e",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/eco-volunteering-at-hostel-monte-barro-galbiate",
+   "title": "Eco-Volunteering at Hostel Monte Barro",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Italy",
+   "city": "Galbiate",
+   "start_date": "2027-01-08",
+   "end_date": "2027-07-31",
+   "duration_days": 205,
+   "deadline": "2026-12-07",
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Latvia",
+    "Liechtenstein",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "Legambiente Lecco (via NO BORDERS)",
+   "topics": [
+    "Environment & Climate",
+    "Youth Work & Learning"
+   ],
+   "description": "Five months of European Solidarity Corps volunteering at Ostello Monte Barro in a nature park near Lecco. Two volunteers help run the hostel, upcycle materials, inform guests about hiking and the area, and run environmental education workshops for primary school pupils. They share a double room in…",
+   "detail": true,
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "13e9f8056feb",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/people-with-disabilities-and-youth-centres-in-monza",
+   "title": "People with Disabilities and Youth Centres in Monza",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Italy",
+   "city": "Monza",
+   "start_date": "2027-01-08",
+   "end_date": "2027-05-31",
+   "duration_days": 144,
+   "deadline": "2026-12-07",
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Latvia",
+    "Liechtenstein",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "Diapason Cooperative (via NO BORDERS)",
+   "topics": [
+    "Arts & Creativity",
+    "Inclusion & Diversity",
+    "Health & Food"
+   ],
+   "description": "A placement with Diapason Cooperative split between a centre for people with disabilities (three days a week) and educational centres for children and teenagers (two days a week). Accommodation, meals, travel, insurance and pocket money are covered by the European Solidarity Corps.",
+   "detail": true,
+   "first_seen": "2026-11-18",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
    "id": "07d763c69b59",
    "source": "finderasmus",
    "url": "https://finderasmus.eu/projects/regenerate-the-future-gran-canaria",
@@ -22415,6 +23025,151 @@
    "status": "open"
   },
   {
+   "id": "a1715b5a5e1a",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/esc-tempo-per-il-barrio-milan",
+   "title": "Volunteering with Teenagers at Tempo per il Barrio",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Italy",
+   "city": "Milan",
+   "start_date": "2027-01-08",
+   "end_date": "2027-07-31",
+   "duration_days": 205,
+   "deadline": "2026-12-07",
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Latvia",
+    "Liechtenstein",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Arts & Creativity",
+    "Sport & Outdoor",
+    "Inclusion & Diversity"
+   ],
+   "description": "An ESC volunteering placement at a youth centre in Milan supporting young people from disadvantaged neighbourhoods. Volunteers help with homework support, arts and sports activities, intercultural events and social media.",
+   "detail": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "e79928747e53",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/volunteering-team-with-youth-association-droni-in-tbilisi",
+   "title": "Volunteering Team with Youth Association DRONI in Tbilisi",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Georgia",
+   "city": "Tbilisi",
+   "start_date": "2027-01-20",
+   "end_date": "2027-02-28",
+   "duration_days": 40,
+   "deadline": "2026-12-07",
+   "eligible_countries": [
+    "Germany",
+    "Hungary",
+    "Italy",
+    "Poland"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Youth Work & Learning",
+    "Culture & Heritage",
+    "Communication & Storytelling"
+   ],
+   "description": "A five-week European Solidarity Corps volunteering team with the Youth Association DRONI in Tbilisi, Georgia. Volunteers lead creative learning sessions and team-building games, design posters and social media content,…",
+   "detail": false,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
    "id": "3d2a32364aa4",
    "source": "finderasmus",
    "url": "https://finderasmus.eu/projects/rooted-in-belonging-w-ve-v-in-cremona",
@@ -22607,6 +23362,91 @@
    "status": "open"
   },
   {
+   "id": "42aaf441197b",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/youth-shelter-and-community-centres-in-monza",
+   "title": "Youth Shelter and Community Centres in Monza",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Italy",
+   "city": "Monza",
+   "start_date": "2027-01-08",
+   "end_date": "2027-05-31",
+   "duration_days": 144,
+   "deadline": "2026-12-09",
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Latvia",
+    "Liechtenstein",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "Diapason Cooperative (via NO BORDERS)",
+   "topics": [
+    "Arts & Creativity",
+    "Sport & Outdoor",
+    "Inclusion & Diversity"
+   ],
+   "description": "A placement with Diapason Cooperative supporting a shelter for about ten young people aged 8–18 who have been removed from their families, plus community centres for minors. Accommodation, meals, travel, insurance and pocket money are covered by the European Solidarity Corps.",
+   "detail": true,
+   "first_seen": "2026-11-18",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
    "id": "ddd99d82ee87",
    "source": "finderasmus",
    "url": "https://finderasmus.eu/projects/make-europe-real-rural-school-bernay-en-champagne",
@@ -22670,6 +23510,436 @@
    "description": "Six months of European Solidarity Corps volunteering at a rural school in Bernay-en-Champagne, bringing Europe to life for students in class and beyond. The volunteer helps final-year students prepare for their Erasmus+ internships abroad and lives in a shared house in Le Mans with other ESC…",
    "detail": true,
    "first_seen": "2026-11-28",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "7dd483061546",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/project-assistant-for-social-inclusion-in-belgrade",
+   "title": "Project Assistant for Social Inclusion in Belgrade",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Serbia",
+   "city": "Belgrade",
+   "start_date": "2027-01-01",
+   "end_date": "2028-12-31",
+   "duration_days": 731,
+   "deadline": "2026-12-10",
+   "eligible_countries": [
+    "Austria",
+    "Portugal",
+    "Belgium",
+    "Bulgaria",
+    "Spain",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Liechtenstein",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "North Macedonia",
+    "Poland",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Sweden",
+    "Türkiye"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "ADRA Serbia",
+   "topics": [
+    "Inclusion & Diversity",
+    "Human Rights & Peace"
+   ],
+   "description": "European Solidarity Corps volunteering with ADRA Serbia in Belgrade, supporting projects for homeless people, ethnic minorities and care leavers. The volunteer helps the project manager with communication, timelines and administration and joins awareness-raising activities. Accommodation is…",
+   "detail": true,
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "147466380e61",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/social-programme-assistant-in-novi-pazar",
+   "title": "Social Programme Assistant in Novi Pazar",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Serbia",
+   "city": "Novi Pazar",
+   "start_date": "2027-01-01",
+   "end_date": "2028-12-31",
+   "duration_days": 731,
+   "deadline": "2026-12-10",
+   "eligible_countries": [
+    "Austria",
+    "Portugal",
+    "Belgium",
+    "Bulgaria",
+    "Spain",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Liechtenstein",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "North Macedonia",
+    "Poland",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Sweden",
+    "Türkiye"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "Merhamet Sandžak (via ADRA)",
+   "topics": [
+    "Inclusion & Diversity",
+    "Solidarity & Community"
+   ],
+   "description": "European Solidarity Corps volunteering with Merhamet Sandžak, a humanitarian organisation supporting vulnerable people and families in the Sandžak region of Serbia. The volunteer helps plan and run social inclusion activities, community outreach and educational activities. All costs, including a…",
+   "detail": true,
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "d7ad052b6240",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/entrepreneurship-trainer-displaced-youth-tserovani",
+   "title": "Entrepreneurship Trainer for Displaced Youth and Women in Georgia",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Georgia",
+   "city": "Tserovani",
+   "start_date": "2027-01-01",
+   "end_date": "2028-12-30",
+   "duration_days": 730,
+   "deadline": "2026-12-10",
+   "eligible_countries": [
+    "Austria",
+    "Portugal",
+    "Belgium",
+    "Bulgaria",
+    "Spain",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Liechtenstein",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "North Macedonia",
+    "Poland",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Sweden",
+    "Türkiye"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "ADRA Mtskheta-Mtianeti Regional Hub",
+   "topics": [
+    "Inclusion & Diversity",
+    "Entrepreneurship & Skills"
+   ],
+   "description": "European Solidarity Corps volunteering with ADRA in the Tserovani settlement near Mtskheta, training internally displaced young people and women in business planning, financial literacy and small enterprise. The aim is to help participants start and sustain their own ventures. Accommodation is a…",
+   "detail": true,
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "da3959cf918d",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/communication-fundraising-officer-idp-tserovani",
+   "title": "Communication and Fundraising Officer for IDP Communities in Georgia",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Georgia",
+   "city": "Tserovani",
+   "start_date": "2027-01-01",
+   "end_date": "2028-12-30",
+   "duration_days": 730,
+   "deadline": "2026-12-10",
+   "eligible_countries": [
+    "Austria",
+    "Portugal",
+    "Belgium",
+    "Bulgaria",
+    "Spain",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Liechtenstein",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "North Macedonia",
+    "Poland",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Sweden",
+    "Türkiye"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "ADRA Mtskheta-Mtianeti Regional Hub",
+   "topics": [
+    "Communication & Storytelling",
+    "Solidarity & Community"
+   ],
+   "description": "European Solidarity Corps volunteering with ADRA in the Tserovani settlement for internally displaced people near Mtskheta. The volunteer creates content, manages social media and supports fundraising for organisations working with displaced communities. Accommodation is a house in the settlement…",
+   "detail": true,
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "37a6f1557ae0",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/media-and-communication-assistant-in-novi-pazar",
+   "title": "Media and Communication Assistant in Novi Pazar",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Serbia",
+   "city": "Novi Pazar",
+   "start_date": "2027-01-01",
+   "end_date": "2028-12-31",
+   "duration_days": 731,
+   "deadline": "2026-12-10",
+   "eligible_countries": [
+    "Austria",
+    "Portugal",
+    "Belgium",
+    "Bulgaria",
+    "Spain",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Liechtenstein",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "North Macedonia",
+    "Poland",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Sweden",
+    "Türkiye"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "Merhamet Sandžak (via ADRA)",
+   "topics": [
+    "Digital & Media",
+    "Communication & Storytelling"
+   ],
+   "description": "European Solidarity Corps volunteering with Merhamet Sandžak in Novi Pazar, Serbia, supporting the organisation's visibility and public engagement. The volunteer creates content, manages social media and documents activities in photo and video. All costs, including a return flight, are covered.",
+   "detail": true,
+   "first_seen": "2026-11-24",
    "last_seen": "2026-12-03",
    "notified_at": null,
    "reminded": false,
@@ -22956,6 +24226,146 @@
    "description": "European Solidarity Corps humanitarian volunteering with WeWorld in Nairobi, supporting grant management and partnerships for programmes with girls, women and young people. The host covers accommodation and utilities. The role is for volunteers who have not taken part in an ESC humanitarian…",
    "detail": true,
    "first_seen": "2026-11-28",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "d0e48ced0777",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/democracy-beyond-the-feed-bucharest",
+   "title": "Democracy Beyond the Feed",
+   "type": "training_course",
+   "type_label": "Training Course",
+   "host_country": "Romania",
+   "city": "Bucharest",
+   "start_date": "2027-02-10",
+   "end_date": "2027-02-18",
+   "duration_days": 9,
+   "deadline": "2026-12-10",
+   "eligible_countries": [
+    "Armenia"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Digital & Media",
+    "Democracy & Citizenship",
+    "Culture & Heritage"
+   ],
+   "description": "A training course in Bucharest about youth participation and democracy in the digital age, hosted by the Romanian Angel Appeal Foundation. Participants work on media literacy, algorithms and disinformation, and use art…",
+   "detail": false,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "c3bec6b3a098",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/village-community-in-nagyszekely",
+   "title": "Village & Community in Nagyszékely",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Hungary",
+   "city": "Nagyszékely",
+   "start_date": "2027-04-01",
+   "end_date": "2027-09-30",
+   "duration_days": 183,
+   "deadline": "2026-12-10",
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "Ukraine"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "Két Torony Nagyszékelyi Faluegylet",
+   "topics": [
+    "Environment & Climate",
+    "Culture & Heritage",
+    "Solidarity & Community"
+   ],
+   "description": "Six months of European Solidarity Corps volunteering in the small Hungarian village of Nagyszékely. Four volunteers help on family-size ecological farms with goats and cows, in a forest garden and with eco-building, crafts and community events. They live together in a traditional cob house with a…",
+   "detail": true,
+   "first_seen": "2026-12-03",
    "last_seen": "2026-12-03",
    "notified_at": null,
    "reminded": false,
@@ -23671,6 +25081,92 @@
    "status": "open"
   },
   {
+   "id": "79a716cad169",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/viac-catholic-community-trstena-short",
+   "title": "Volunteering in a Catholic Community – Short Term, Trstená",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Slovakia",
+   "city": "Trstená",
+   "start_date": "2027-01-11",
+   "end_date": "2027-03-11",
+   "duration_days": 60,
+   "deadline": "2026-12-14",
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Liechtenstein",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "Ukraine"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": 6,
+   "organizer": "VIAC – Institute for Youth Support and Development",
+   "topics": [
+    "Youth Work & Learning",
+    "Solidarity & Community"
+   ],
+   "description": "Two months in northern Slovakia for six short-term volunteers with a Catholic youth NGO. Volunteers help maintain the youth centre, work at camps and community centres and prepare and lead activities for young people.",
+   "detail": true,
+   "first_seen": "2026-11-18",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
    "id": "0b6996dcc97e",
    "source": "opportunitiesforyouth",
    "url": "https://opportunitiesforyouth.org/2026/11/17/shaping-futures-academy-2027-in-germany-and-belgium-fully-funded-african-european-sustainability-programme-for-mid-career-professionals-apply-by-december-14-2026/",
@@ -23944,6 +25440,147 @@
    "description": "About five months of European Solidarity Corps volunteering in Turin with a social cooperative running a rehabilitation centre for children with intellectual disabilities and autism and day centres for homeless and…",
    "detail": false,
    "first_seen": "2026-11-28",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "607622af9fe8",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/viac-catholic-community-trstena-long",
+   "title": "Volunteering in a Catholic Community – 6 to 8 Months, Trstená",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Slovakia",
+   "city": "Trstená",
+   "start_date": "2027-01-11",
+   "end_date": "2027-05-31",
+   "duration_days": 141,
+   "deadline": "2026-12-14",
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Liechtenstein",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "Ukraine"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "VIAC – Institute for Youth Support and Development",
+   "topics": [
+    "Youth Work & Learning",
+    "Solidarity & Community"
+   ],
+   "description": "Long-term volunteering in northern Slovakia with a Catholic youth NGO. The organisers prefer volunteers who are positive towards Christian values and welcome skills in making posters and videos; start dates can be discussed.",
+   "detail": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "6d6e71b9e955",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/ecological-restoration-burren-common-knowledge-kilfenora",
+   "title": "Ecological Restoration in the Burren at Common Knowledge",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Ireland",
+   "city": "Kilfenora",
+   "start_date": "2027-01-20",
+   "end_date": "2027-06-20",
+   "duration_days": 152,
+   "deadline": "2026-12-14",
+   "eligible_countries": [
+    "France"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Environment & Climate",
+    "Solidarity & Community"
+   ],
+   "description": "Six months of European Solidarity Corps volunteering at Common Knowledge, a centre for sustainable living on 50 acres in Kilfenora, in Ireland's Burren and Cliffs of Moher Geopark. Volunteers work on peatland and…",
+   "detail": false,
+   "first_seen": "2026-12-03",
    "last_seen": "2026-12-03",
    "notified_at": null,
    "reminded": false,
@@ -24796,6 +26433,62 @@
    "status": "open"
   },
   {
+   "id": "8f3708d413e3",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/let-s-run-for-the-community-in-valladolid",
+   "title": "Let's Run for the Community in Valladolid",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Spain",
+   "city": "Valladolid",
+   "start_date": "2027-01-25",
+   "end_date": "2027-02-09",
+   "duration_days": 16,
+   "deadline": "2026-12-15",
+   "eligible_countries": [
+    "Italy"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Culture & Heritage",
+    "Solidarity & Community"
+   ],
+   "description": "Two weeks of European Solidarity Corps volunteering at the Aleste youth centre in Valladolid, Spain. The volunteer helps the staff prepare two local festivals and organise activities with children. This application…",
+   "detail": false,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
    "id": "55234d7a1f4b",
    "source": "finderasmus",
    "url": "https://finderasmus.eu/projects/permaculture-and-rural-life-in-catalonia-caseres",
@@ -24831,6 +26524,68 @@
    "description": "Five months of European Solidarity Corps volunteering for two volunteers on permaculture projects in the Catalan countryside, including Mas La Llum and Anoha Forest Garden. Volunteers garden, take part in natural…",
    "detail": false,
    "first_seen": "2026-11-24",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "2166698fb388",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/darkless-black-light-theatre-dobczyce",
+   "title": "DARKless",
+   "type": "training_course",
+   "type_label": "Training Course",
+   "host_country": "Poland",
+   "city": "Dobczyce",
+   "start_date": "2027-01-21",
+   "end_date": "2027-01-29",
+   "duration_days": 9,
+   "deadline": "2026-12-16",
+   "eligible_countries": [
+    "Bulgaria",
+    "Estonia",
+    "Italy",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovenia"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Arts & Creativity",
+    "Youth Work & Learning"
+   ],
+   "description": "A training course in Dobczyce for youth workers on Black Light Theatre, creative movement, body language, dance and choreography as tools for working with young people. Participants try these methods in practice and…",
+   "detail": false,
+   "first_seen": "2026-12-03",
    "last_seen": "2026-12-03",
    "notified_at": null,
    "reminded": false,
@@ -25004,6 +26759,66 @@
    "description": "A three-month placement for a group of six volunteers on a 6,000 m² farm on La Palma in the Canary Islands. The programme offers permaculture education, practical ecological farm work and a multicultural community experience.",
    "detail": true,
    "first_seen": "2026-11-18",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "6cc2c8023067",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/entreedudev-entrepreneurial-learning-barcelona",
+   "title": "EntreEDUDev – Developing entrepreneurial educational activities",
+   "type": "training_course",
+   "type_label": "Training Course",
+   "host_country": "Spain",
+   "city": "Barcelona",
+   "start_date": "2027-01-24",
+   "end_date": "2027-01-31",
+   "duration_days": 8,
+   "deadline": "2026-12-17",
+   "eligible_countries": [
+    "France",
+    "Germany",
+    "Italy",
+    "Portugal",
+    "Spain"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Entrepreneurship & Skills",
+    "Youth Work & Learning"
+   ],
+   "description": "A training course in Barcelona for youth workers on entrepreneurship and entrepreneurial learning in non-formal education. Using the EntreComp framework, participants practise creativity, planning, initiative and…",
+   "detail": false,
+   "first_seen": "2026-12-03",
    "last_seen": "2026-12-03",
    "notified_at": null,
    "reminded": false,
@@ -25827,6 +27642,148 @@
    "status": "open"
   },
   {
+   "id": "a57f858f48a3",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/public-school-chios-2027",
+   "title": "ESC Volunteering in Public Schools on Chios Island",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Greece",
+   "city": "Vrontados (Chios)",
+   "start_date": "2027-01-15",
+   "end_date": "2027-06-20",
+   "duration_days": 157,
+   "deadline": "2026-12-20",
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Estonia",
+    "Germany",
+    "Italy",
+    "Portugal",
+    "Romania",
+    "Spain"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Youth Work & Learning",
+    "Culture & Heritage"
+   ],
+   "description": "Five months on the Greek island of Chios supporting local primary schools and kindergartens. Volunteers help with educational, environmental, cultural, sports and new-technology activities for children.",
+   "detail": false,
+   "first_seen": "2026-11-14",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "efd867863be9",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/green-hands-burgos-with-huerteco",
+   "title": "Green Hands Burgos with Huerteco",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Spain",
+   "city": "Burgos",
+   "start_date": "2027-01-18",
+   "end_date": "2028-01-17",
+   "duration_days": 365,
+   "deadline": "2026-12-20",
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Lithuania",
+    "Malta",
+    "Poland",
+    "Portugal",
+    "Slovakia",
+    "Slovenia",
+    "Sweden",
+    "Ukraine"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "Asociación Huerteco (coordinator: Asociación Brújula Intercultural)",
+   "topics": [
+    "Environment & Climate",
+    "Youth Work & Learning"
+   ],
+   "description": "Seven or twelve months of European Solidarity Corps volunteering with Huerteco, an association for environmental education and food sovereignty in Burgos, Spain. Volunteers support environmental education, organic gardening and rural development activities. They share a flat in the centre of…",
+   "detail": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
    "id": "a5d151fb3812",
    "source": "euneighbours",
    "url": "https://euneighbourseast.eu/opportunities/european-city-facility-up-to-e60000-for-local-governments-to-plan-energy-efficiency-or-heating-and-cooling-actions/",
@@ -26337,6 +28294,69 @@
    "status": "open"
   },
   {
+   "id": "31b4e7fb04b9",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/human-seeds-peace-education-mediation-solsona",
+   "title": "Human Seeds: ToT in Peace Education and Mediation",
+   "type": "training_course",
+   "type_label": "Training Course",
+   "host_country": "Spain",
+   "city": "Solsona",
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-08",
+   "duration_days": 8,
+   "deadline": "2026-12-22",
+   "eligible_countries": [
+    "Spain",
+    "Georgia",
+    "Germany",
+    "Kosovo",
+    "Cyprus",
+    "Türkiye",
+    "Ukraine"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Inclusion & Diversity",
+    "Democracy & Citizenship",
+    "Communication & Storytelling"
+   ],
+   "description": "A training of trainers in Solsona for youth workers, educators and community activists who want to work on peacebuilding. The programme covers peace education, conflict transformation, mediation, nonviolent…",
+   "detail": false,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
    "id": "943cf8a53e83",
    "source": "finderasmus",
    "url": "https://finderasmus.eu/projects/beach-volleyball-volunteering-hamburg",
@@ -26404,6 +28424,67 @@
    "status": "open"
   },
   {
+   "id": "1df0e11f3cfb",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/into-the-winter-wild-mosina",
+   "title": "Into the Winter Wild",
+   "type": "youth_exchange",
+   "type_label": "Youth Exchange",
+   "host_country": "Poland",
+   "city": "Mosina",
+   "start_date": "2027-01-30",
+   "end_date": "2027-02-07",
+   "duration_days": 9,
+   "deadline": "2026-12-25",
+   "eligible_countries": [
+    "Poland",
+    "Czechia",
+    "Ireland",
+    "Lithuania",
+    "Cyprus"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Environment & Climate",
+    "Mental Health & Wellbeing",
+    "Culture & Heritage"
+   ],
+   "description": "A winter youth exchange at an ecological station in Wielkopolska National Park near Mosina, about biodiversity, climate change and sustainable habits. Participants explore winter forests and lakeshores through outdoor…",
+   "detail": false,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
    "id": "48e433dce082",
    "source": "finderasmus",
    "url": "https://finderasmus.eu/projects/urban-act-2027-agualva-cacem",
@@ -26445,6 +28526,92 @@
    "description": "Five months of European Solidarity Corps volunteering with YouthCoop in Agualva-Cacém near Lisbon, supporting community education projects on environmental sustainability and the circular economy. Volunteers help…",
    "detail": false,
    "first_seen": "2026-11-24",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "abee22b5faa5",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/climate-adaptation-zugdidi",
+   "title": "Climate Change Adaptation Volunteer, Zugdidi",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Georgia",
+   "city": "Zugdidi",
+   "start_date": "2027-01-30",
+   "end_date": "2027-06-30",
+   "duration_days": 152,
+   "deadline": "2026-12-31",
+   "eligible_countries": [
+    "Austria",
+    "Portugal",
+    "Belgium",
+    "Bulgaria",
+    "Spain",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Liechtenstein",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "North Macedonia",
+    "Poland",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Sweden",
+    "Türkiye"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "Association Merkuri (via MONDO)",
+   "topics": [
+    "Environment & Climate",
+    "Solidarity & Community"
+   ],
+   "description": "Six months in Zugdidi, western Georgia, helping communities understand environmental risks and prepare for floods and extreme weather. Volunteers help organise workshops, awareness events and small community initiatives.",
+   "detail": true,
+   "first_seen": "2026-11-14",
    "last_seen": "2026-12-03",
    "notified_at": null,
    "reminded": false,
@@ -26880,6 +29047,239 @@
    "status": "open"
   },
   {
+   "id": "d5ef880dd518",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/rise-rural-inclusion-social-engagement-viterbo",
+   "title": "R.I.S.E. – Rural Inclusion and Social Engagement in Viterbo",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Italy",
+   "city": "Viterbo",
+   "start_date": "2027-01-01",
+   "end_date": "2027-10-30",
+   "duration_days": 303,
+   "deadline": "2026-12-31",
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "Ukraine"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "Muovimente Società Cooperativa Sociale",
+   "topics": [
+    "Environment & Climate",
+    "Inclusion & Diversity",
+    "Solidarity & Community"
+   ],
+   "description": "Ten months of European Solidarity Corps volunteering with the social cooperative Muovimente in Viterbo, central Italy. Volunteers work on a social farm that integrates disadvantaged people, in a day centre for children and adults with mental disabilities, and in community activities. They live in…",
+   "detail": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "6f45ef591a0f",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/residential-centres-for-children-sabadell-mataro",
+   "title": "Support in Residential Centres for Children in Sabadell and Mataró",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Spain",
+   "city": "Sabadell",
+   "start_date": "2027-02-01",
+   "end_date": "2027-06-30",
+   "duration_days": 150,
+   "deadline": "2026-12-31",
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "Poland",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Sweden"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "Fundació Eveho (coordinator: La Víbria Intercultural)",
+   "topics": [
+    "Inclusion & Diversity",
+    "Youth Work & Learning",
+    "Solidarity & Community"
+   ],
+   "description": "Five months of European Solidarity Corps volunteering with Fundació Eveho in residential centres for children and teenagers under the guardianship of the Catalan government. Four volunteers accompany children to school and activities, help with homework and daily tasks, and organise recreational,…",
+   "detail": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "c44887aad513",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/dragon-dreaming-kamnik",
+   "title": "Dragon Dreaming",
+   "type": "training_course",
+   "type_label": "Training Course",
+   "host_country": "Slovenia",
+   "city": "Mekinje, Kamnik",
+   "start_date": "2027-03-02",
+   "end_date": "2027-03-11",
+   "duration_days": 10,
+   "deadline": "2026-12-31",
+   "eligible_countries": [
+    "Bulgaria",
+    "Croatia",
+    "France",
+    "Germany",
+    "Italy",
+    "Netherlands",
+    "Serbia",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Romania"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Environment & Climate",
+    "Entrepreneurship & Skills",
+    "Youth Work & Learning"
+   ],
+   "description": "An eight-day training course at the Mekinje monastery in Kamnik for youth workers and young leaders who are starting sustainable projects. Participants learn the Dragon Dreaming method for creative and collaborative…",
+   "detail": false,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
    "id": "a8676ed9503a",
    "source": "finderasmus",
    "url": "https://finderasmus.eu/projects/frost-and-fire-winter-camps-leszno",
@@ -27191,6 +29591,101 @@
    "description": "A training course in Bystré, Czech Republic, for youth workers and youth leaders on consent-based approaches, communication and personal boundaries in everyday youth work. Participants design and test workshop…",
    "detail": false,
    "first_seen": "2026-11-28",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "8f000eeebd6d",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/next-re-generation-viii-cob-ecofarm-nessonas",
+   "title": "Next Re-Generation Vol. VIII at COB Ecofarm near Larissa",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Greece",
+   "city": "Nessonas",
+   "start_date": "2027-02-02",
+   "end_date": "2027-08-02",
+   "duration_days": 182,
+   "deadline": "2027-01-10",
+   "eligible_countries": [
+    "Albania",
+    "Armenia",
+    "Austria",
+    "Belgium",
+    "Bosnia and Herzegovina",
+    "Bulgaria",
+    "Spain",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Georgia",
+    "Germany",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Kosovo",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Portugal",
+    "Malta",
+    "Moldova",
+    "Montenegro",
+    "Netherlands",
+    "North Macedonia",
+    "Norway",
+    "Palestine",
+    "Poland",
+    "Romania",
+    "Serbia",
+    "Slovakia",
+    "Slovenia",
+    "Sweden",
+    "Türkiye",
+    "Ukraine"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "Kinoniki Sineteristiki Epihirisi (COB)",
+   "topics": [
+    "Environment & Climate",
+    "Youth Work & Learning"
+   ],
+   "description": "Six months of European Solidarity Corps volunteering at COB, an educational permaculture farm and eco-community in Nessonas near Larissa, Greece. Four volunteers work on regenerative farming, food forests, natural building and ecological renovation, and can join the community café and forest…",
+   "detail": true,
+   "first_seen": "2026-12-03",
    "last_seen": "2026-12-03",
    "notified_at": null,
    "reminded": false,
@@ -27546,6 +30041,95 @@
    "status": "open"
   },
   {
+   "id": "d459898725bb",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/intercultural-mosaic-journey-around-the-world-in-poznan",
+   "title": "Intercultural Mosaic: Journey Around the World in Poznań",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Poland",
+   "city": "Poznań",
+   "start_date": "2027-02-08",
+   "end_date": "2027-02-27",
+   "duration_days": 20,
+   "deadline": "2027-01-24",
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Georgia",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Liechtenstein",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Serbia",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "Türkiye",
+    "Ukraine"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "Stowarzyszenie Jeden Świat",
+   "topics": [
+    "Inclusion & Diversity",
+    "Youth Work & Learning",
+    "Culture & Heritage"
+   ],
+   "description": "A three-week European Solidarity Corps volunteering team with Stowarzyszenie Jeden Świat in Poznań. Six international volunteers take Polish teenagers on a journey around the world through workshops, music, dance, art, traditional games and stories, one culture per day. Volunteers share a flat…",
+   "detail": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
    "id": "05a97bbed70a",
    "source": "finderasmus",
    "url": "https://finderasmus.eu/projects/rural-impact-salzedas",
@@ -27683,6 +30267,66 @@
    "status": "open"
   },
   {
+   "id": "e1078bc36564",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/skills4life-outdoor-youth-exchange-sovata",
+   "title": "SKILLS4LIFE",
+   "type": "youth_exchange",
+   "type_label": "Youth Exchange",
+   "host_country": "Romania",
+   "city": "Sovata",
+   "start_date": "2027-03-08",
+   "end_date": "2027-03-19",
+   "duration_days": 12,
+   "deadline": "2027-02-01",
+   "eligible_countries": [
+    "Portugal",
+    "Greece",
+    "Lithuania",
+    "Romania"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Environment & Climate",
+    "Mental Health & Wellbeing",
+    "Communication & Storytelling"
+   ],
+   "description": "A youth exchange at the Outward Bound youth centre in Sovata focused on assertiveness, teamwork, physical engagement and compassion. The programme includes team-building, a ropes course, daily reflection circles and a…",
+   "detail": false,
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
    "id": "4f573dc5334e",
    "source": "finderasmus",
    "url": "https://finderasmus.eu/projects/design-your-volunteer-experience-signal-of-solidarity-in-witten",
@@ -27691,10 +30335,10 @@
    "type_label": "Volunteering",
    "host_country": "Germany",
    "city": "Witten",
-   "start_date": "2027-04-01",
-   "end_date": "2028-03-31",
+   "start_date": "2027-07-01",
+   "end_date": "2028-06-30",
    "duration_days": 366,
-   "deadline": "2027-01-31",
+   "deadline": "2027-02-20",
    "eligible_countries": [
     "Armenia",
     "Austria",
@@ -27744,66 +30388,6 @@
    ],
    "description": "One year of European Solidarity Corps volunteering in Witten with organisations working on intercultural living and the professional integration of migrants, especially women and mothers. Volunteers support sewing courses and other activities and help shape their own role. They share an apartment…",
    "detail": true,
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-03",
-   "notified_at": null,
-   "reminded": false,
-   "score": {
-    "total": 0,
-    "chance": 0,
-    "fit": 0,
-    "label": "Uyğun deyil",
-    "eligible": false,
-    "factors": [
-     {
-      "k": "gate",
-      "d": 0,
-      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
-     }
-    ]
-   },
-   "status": "open"
-  },
-  {
-   "id": "e1078bc36564",
-   "source": "finderasmus",
-   "url": "https://finderasmus.eu/projects/skills4life-outdoor-youth-exchange-sovata",
-   "title": "SKILLS4LIFE",
-   "type": "youth_exchange",
-   "type_label": "Youth Exchange",
-   "host_country": "Romania",
-   "city": "Sovata",
-   "start_date": "2027-03-08",
-   "end_date": "2027-03-19",
-   "duration_days": 12,
-   "deadline": "2027-02-01",
-   "eligible_countries": [
-    "Portugal",
-    "Greece",
-    "Lithuania",
-    "Romania"
-   ],
-   "eligible_note": null,
-   "az_eligible": "no",
-   "age_min": null,
-   "age_max": null,
-   "costs": {
-    "accommodation_food": "unknown",
-    "travel": "unknown",
-    "travel_limit_eur": null,
-    "fee_eur": null,
-    "fee_note": null
-   },
-   "spots_per_country": null,
-   "spots_total": null,
-   "organizer": null,
-   "topics": [
-    "Environment & Climate",
-    "Mental Health & Wellbeing",
-    "Communication & Storytelling"
-   ],
-   "description": "A youth exchange at the Outward Bound youth centre in Sovata focused on assertiveness, teamwork, physical engagement and compassion. The programme includes team-building, a ropes course, daily reflection circles and a…",
-   "detail": false,
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-03",
    "notified_at": null,
@@ -28612,91 +31196,6 @@
      "a": "Müraciət forması, qısa motivasiya mətni və etibarlı pasport. Dəqiq siyahı üçün layihənin infopack-ini oxu."
     }
    ],
-   "score": {
-    "total": 0,
-    "chance": 0,
-    "fit": 0,
-    "label": "Uyğun deyil",
-    "eligible": false,
-    "factors": [
-     {
-      "k": "gate",
-      "d": 0,
-      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
-     }
-    ]
-   },
-   "status": "open"
-  },
-  {
-   "id": "485787046c62",
-   "source": "finderasmus",
-   "url": "https://finderasmus.eu/projects/esc-sport-volunteering-starogard-gdanski",
-   "title": "Building Green Through Sport – Long-Term Volunteering",
-   "type": "esc_volunteering",
-   "type_label": "Volunteering",
-   "host_country": "Poland",
-   "city": "Starogard Gdański",
-   "start_date": "2027-01-02",
-   "end_date": "2027-03-03",
-   "duration_days": 61,
-   "deadline": null,
-   "eligible_countries": [
-    "Austria",
-    "Belgium",
-    "Bulgaria",
-    "Croatia",
-    "Czechia",
-    "Denmark",
-    "Estonia",
-    "Finland",
-    "France",
-    "Georgia",
-    "Germany",
-    "Greece",
-    "Hungary",
-    "Iceland",
-    "Italy",
-    "Latvia",
-    "Lithuania",
-    "Malta",
-    "Moldova",
-    "Montenegro",
-    "Netherlands",
-    "Norway",
-    "Poland",
-    "Portugal",
-    "Serbia",
-    "Slovakia",
-    "Slovenia",
-    "Spain",
-    "Sweden",
-    "Ukraine"
-   ],
-   "eligible_note": null,
-   "az_eligible": "no",
-   "age_min": null,
-   "age_max": null,
-   "costs": {
-    "accommodation_food": "unknown",
-    "travel": "unknown",
-    "travel_limit_eur": null,
-    "fee_eur": null,
-    "fee_note": null
-   },
-   "spots_per_country": null,
-   "spots_total": null,
-   "organizer": null,
-   "topics": [
-    "Sport & Outdoor",
-    "Inclusion & Diversity"
-   ],
-   "description": "A long-term ESC volunteering placement with a sports club and youth centre in Pomerania. Volunteers support football and other sports sections, inclusive sport for seniors and people with disabilities, and creative activities in kindergartens.",
-   "detail": true,
-   "first_seen": "2026-11-14",
-   "last_seen": "2026-12-03",
-   "notified_at": null,
-   "reminded": false,
    "score": {
     "total": 0,
     "chance": 0,
@@ -29843,9 +32342,9 @@
    "type_label": "Volunteering",
    "host_country": "Morocco",
    "city": "Jerada and Al Haouz",
-   "start_date": "2026-12-01",
-   "end_date": "2027-09-01",
-   "duration_days": 275,
+   "start_date": "2027-01-11",
+   "end_date": "2027-11-06",
+   "duration_days": 300,
    "deadline": null,
    "eligible_countries": [
     "Austria",
@@ -31727,69 +34226,6 @@
     "Youth Work & Learning"
    ],
    "description": "A youth exchange near Madrid where 25 young people use board and role-playing games to talk about democracy, extremism and hope for the future. Participants play, debate and co-create simple game-based learning…",
-   "detail": false,
-   "first_seen": "2026-11-14",
-   "last_seen": "2026-12-03",
-   "notified_at": null,
-   "reminded": false,
-   "score": {
-    "total": 0,
-    "chance": 0,
-    "fit": 0,
-    "label": "Uyğun deyil",
-    "eligible": false,
-    "factors": [
-     {
-      "k": "gate",
-      "d": 0,
-      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
-     }
-    ]
-   },
-   "status": "open"
-  },
-  {
-   "id": "a57f858f48a3",
-   "source": "finderasmus",
-   "url": "https://finderasmus.eu/projects/public-school-chios-2027",
-   "title": "ESC Volunteering in Public Schools on Chios Island",
-   "type": "esc_volunteering",
-   "type_label": "Volunteering",
-   "host_country": "Greece",
-   "city": "Vrontados (Chios)",
-   "start_date": "2027-01-10",
-   "end_date": "2027-06-30",
-   "duration_days": 172,
-   "deadline": null,
-   "eligible_countries": [
-    "Austria",
-    "Belgium",
-    "Estonia",
-    "Germany",
-    "Italy",
-    "Portugal",
-    "Romania",
-    "Spain"
-   ],
-   "eligible_note": null,
-   "az_eligible": "no",
-   "age_min": null,
-   "age_max": null,
-   "costs": {
-    "accommodation_food": "unknown",
-    "travel": "unknown",
-    "travel_limit_eur": null,
-    "fee_eur": null,
-    "fee_note": null
-   },
-   "spots_per_country": null,
-   "spots_total": null,
-   "organizer": null,
-   "topics": [
-    "Youth Work & Learning",
-    "Culture & Heritage"
-   ],
-   "description": "Five months on the Greek island of Chios supporting local primary schools and kindergartens. Volunteers help with educational, environmental, cultural, sports and new-technology activities for children.",
    "detail": false,
    "first_seen": "2026-11-14",
    "last_seen": "2026-12-03",
@@ -36957,9 +39393,9 @@
    "type_label": "Volunteering",
    "host_country": "France",
    "city": "Laguépie",
-   "start_date": "2026-12-15",
-   "end_date": "2027-12-14",
-   "duration_days": 365,
+   "start_date": "2027-01-04",
+   "end_date": "2027-12-30",
+   "duration_days": 361,
    "deadline": null,
    "eligible_countries": [
     "Austria",
@@ -37665,9 +40101,9 @@
    "type_label": "Volunteering",
    "host_country": "France",
    "city": "Le Pont-de-Montvert",
-   "start_date": "2027-04-01",
-   "end_date": "2027-10-31",
-   "duration_days": 214,
+   "start_date": "2027-03-01",
+   "end_date": "2027-11-30",
+   "duration_days": 275,
    "deadline": null,
    "eligible_countries": [
     "Austria",
@@ -38148,6 +40584,1153 @@
     }
    ],
    "analysis": "ai",
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "277cb8bd2cb0",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/esc-volunteering-with-sitoded-in-erzurum",
+   "title": "ESC Volunteering with SİTODED in Erzurum",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Türkiye",
+   "city": "Erzurum",
+   "start_date": "2026-12-14",
+   "end_date": "2027-01-31",
+   "duration_days": 49,
+   "deadline": null,
+   "eligible_countries": [
+    "Albania",
+    "Austria",
+    "Belgium",
+    "Bosnia and Herzegovina",
+    "Bulgaria",
+    "Croatia",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Georgia",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Liechtenstein",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "North Macedonia",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Serbia",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "SİTODED (Sivil Toplum Destekleme Derneği)",
+   "topics": [
+    "Inclusion & Diversity",
+    "Youth Work & Learning",
+    "Solidarity & Community"
+   ],
+   "description": "Seven weeks of European Solidarity Corps volunteering with the civil society association SİTODED in Erzurum, eastern Türkiye. Volunteers help in the office, promote Erasmus+, ESC and Eurodesk at local universities, run activities for children in state care and teach their mother tongue to young…",
+   "detail": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "47c9ca2b4d7f",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/seiml-hof-social-farming",
+   "title": "Seiml-Hof – Social Farming & Sustainability",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Germany",
+   "city": "Obing (Bavaria)",
+   "start_date": "2026-12-15",
+   "end_date": "2027-02-12",
+   "duration_days": 60,
+   "deadline": null,
+   "eligible_countries": [
+    "Albania",
+    "Armenia",
+    "Austria",
+    "Belgium",
+    "Bosnia and Herzegovina",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Georgia",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Liechtenstein",
+    "Lithuania",
+    "Malta",
+    "North Macedonia",
+    "Norway",
+    "Poland",
+    "Slovakia",
+    "Spain",
+    "Ukraine"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Environment & Climate",
+    "Inclusion & Diversity"
+   ],
+   "description": "An ESC team volunteering project on a social farm in Bavaria for young people aged 18-30. Volunteers care for calves and cows, support milking, help in the kitchen and with forestry work, and support communication and social media. No farming experience is required.",
+   "detail": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "51adfeeffda7",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/together-we-shine-special-needs-lebork",
+   "title": "Together We Shine – Supporting People with Special Needs in Lębork",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Poland",
+   "city": "Lębork",
+   "start_date": "2026-12-15",
+   "end_date": "2027-05-30",
+   "duration_days": 167,
+   "deadline": null,
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "Norway",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "Stowarzyszenie EDUQ",
+   "topics": [
+    "Inclusion & Diversity",
+    "Solidarity & Community"
+   ],
+   "description": "Five and a half months of European Solidarity Corps volunteering with Stowarzyszenie EDUQ in Lębork, northern Poland. The volunteer supports people with special needs in daily life, helps staff run inclusive recreational and educational activities and joins outings and cultural events.…",
+   "detail": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "2b3841f0b985",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/volunteering-at-maison-des-bateleurs-in-montendre",
+   "title": "Volunteering at Maison des Bateleurs in Montendre",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "France",
+   "city": "Montendre",
+   "start_date": "2027-01-04",
+   "end_date": "2027-12-30",
+   "duration_days": 361,
+   "deadline": null,
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Liechtenstein",
+    "Lithuania",
+    "Luxembourg",
+    "Netherlands",
+    "North Macedonia",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "Solidarités Jeunesses – Maison des Bateleurs",
+   "topics": [
+    "Environment & Climate",
+    "Culture & Heritage",
+    "Solidarity & Community"
+   ],
+   "description": "A year of European Solidarity Corps volunteering with Solidarités Jeunesses at Maison des Bateleurs in Montendre, western France. Volunteers live in a community house with a vegetable garden and bamboo forest and help run international workcamps, local social and ecological activities and…",
+   "detail": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "d70bbb3e7ade",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/youthpass-for-impact-esch-sur-alzette",
+   "title": "Youthpass for Impact: Recognition, Reflection, Results",
+   "type": "training_course",
+   "type_label": "Training Course",
+   "host_country": "Luxembourg",
+   "city": "Esch-sur-Alzette",
+   "start_date": "2027-01-11",
+   "end_date": "2027-01-16",
+   "duration_days": 6,
+   "deadline": null,
+   "eligible_countries": [
+    "Lithuania"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Entrepreneurship & Skills",
+    "Youth Work & Learning"
+   ],
+   "description": "A training course in Esch-sur-Alzette for youth workers, trainers and project coordinators who want to use Youthpass as a stronger recognition tool. Participants learn to explain learning outcomes in employer-friendly…",
+   "detail": false,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "eba6ba9fb6a4",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/the-mountain-youth-hub-at-the-youth-centre-smolyan",
+   "title": "The Mountain Youth Hub at the Youth Centre Smolyan",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Bulgaria",
+   "city": "Smolyan",
+   "start_date": "2027-01-15",
+   "end_date": "2027-09-03",
+   "duration_days": 232,
+   "deadline": null,
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Italy",
+    "Latvia",
+    "Lithuania",
+    "Malta",
+    "Portugal",
+    "Romania",
+    "Slovenia",
+    "Spain",
+    "Sweden"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "Narodno Chitalishte Badeshte Sega 2006",
+   "topics": [
+    "Youth Work & Learning",
+    "Culture & Heritage",
+    "Communication & Storytelling"
+   ],
+   "description": "Almost eight months of European Solidarity Corps volunteering at the Youth Centre in Smolyan, in Bulgaria's Rhodope Mountains. Volunteers co-create workshops, cultural events, youth festivals and outdoor activities, and help with social media, photography and video. They live at the Youth Centre…",
+   "detail": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "1f29ee3d8cd7",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/volunteering-in-a-kindergarten-in-wroclaw",
+   "title": "Volunteering in a Kindergarten in Wrocław",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Poland",
+   "city": "Wrocław",
+   "start_date": "2027-01-15",
+   "end_date": "2027-08-31",
+   "duration_days": 229,
+   "deadline": null,
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Italy",
+    "Latvia",
+    "Lithuania",
+    "Malta",
+    "Netherlands",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "Fundacja Integracji Społecznej Prom",
+   "topics": [
+    "Youth Work & Learning",
+    "Culture & Heritage"
+   ],
+   "description": "European Solidarity Corps volunteering in a kindergarten in Wrocław with Fundacja Integracji Społecznej Prom. Volunteers support teachers and share their culture with children through language games, art, music, cooking and dance. There are two placements: January to June 2027 (male volunteer) and…",
+   "detail": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "706ecc7a207a",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/lead-hold-facilitate-florence",
+   "title": "Lead, Hold, Facilitate",
+   "type": "training_course",
+   "type_label": "Training Course",
+   "host_country": "Italy",
+   "city": "Florence",
+   "start_date": "2027-01-18",
+   "end_date": "2027-01-25",
+   "duration_days": 8,
+   "deadline": null,
+   "eligible_countries": [
+    "Lithuania"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Youth Work & Learning",
+    "Communication & Storytelling"
+   ],
+   "description": "A training course at Villa Morghen in Florence for junior youth workers and young people taking their first steps as youth leaders and facilitators. The programme covers facilitation, group dynamics, conflict…",
+   "detail": false,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "e0b3127ccb6a",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/tyma-young-mediterranean-actors-marseille",
+   "title": "TYMA: Training Young Mediterranean Actors",
+   "type": "training_course",
+   "type_label": "Training Course",
+   "host_country": "France",
+   "city": "Marseille",
+   "start_date": "2027-01-20",
+   "end_date": "2027-01-26",
+   "duration_days": 7,
+   "deadline": null,
+   "eligible_countries": [
+    "Lithuania"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Culture & Heritage",
+    "Solidarity & Community"
+   ],
+   "description": "A Euro-Mediterranean seminar in Marseille, hosted by Bokra Sawa, for youth workers and organisations from 14 countries in Europe and the Southern Mediterranean. Participants share expertise in international youth…",
+   "detail": false,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "cec0153efafd",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/beyond-labels-pinczow",
+   "title": "Beyond Labels: Breaking Barriers, Building Bridges",
+   "type": "youth_exchange",
+   "type_label": "Youth Exchange",
+   "host_country": "Poland",
+   "city": "Pińczów",
+   "start_date": "2027-02-08",
+   "end_date": "2027-02-17",
+   "duration_days": 10,
+   "deadline": null,
+   "eligible_countries": [
+    "Poland"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Arts & Creativity",
+    "Inclusion & Diversity",
+    "Human Rights & Peace"
+   ],
+   "description": "A youth exchange near Pińczów about stereotypes, prejudice and discrimination in schools and communities. Participants use forum theatre to practise speaking up when they witness discrimination, and design a peer-led…",
+   "detail": false,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "7f35792d6e8a",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/fair-life-recharge-krzyzowa",
+   "title": "Fair Life: Recharge",
+   "type": "youth_exchange",
+   "type_label": "Youth Exchange",
+   "host_country": "Poland",
+   "city": "Krzyżowa",
+   "start_date": "2027-02-15",
+   "end_date": "2027-02-21",
+   "duration_days": 7,
+   "deadline": null,
+   "eligible_countries": [
+    "Lithuania"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Arts & Creativity",
+    "Mental Health & Wellbeing",
+    "Health & Food"
+   ],
+   "description": "A youth exchange in Krzyżowa about mental health, self-care, emotional awareness and collective well-being. Teenagers explore boundaries, empathy and the pressure to always be productive through expressive art,…",
+   "detail": false,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "d3ee2498dc0f",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/teach-against-hate-arad",
+   "title": "Teach Against Hate",
+   "type": "training_course",
+   "type_label": "Training Course",
+   "host_country": "Romania",
+   "city": "Arad",
+   "start_date": "2027-02-15",
+   "end_date": "2027-02-24",
+   "duration_days": 10,
+   "deadline": null,
+   "eligible_countries": [
+    "Lithuania"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Digital & Media",
+    "Inclusion & Diversity",
+    "Human Rights & Peace"
+   ],
+   "description": "A training course in Arad on creative and digital methods to counter hate speech, racism and discrimination. Participants try digital storytelling, media literacy, gamification and counter-narrative campaigns, and…",
+   "detail": false,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "de98894747c9",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/how-green-is-your-game-freudenstadt",
+   "title": "How Green Is Your Game?",
+   "type": "youth_exchange",
+   "type_label": "Youth Exchange",
+   "host_country": "Germany",
+   "city": "Freudenstadt",
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-09",
+   "duration_days": 9,
+   "deadline": null,
+   "eligible_countries": [
+    "Germany",
+    "Bulgaria",
+    "Czechia",
+    "Italy",
+    "Slovakia",
+    "Serbia",
+    "Hungary"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Environment & Climate",
+    "Youth Work & Learning"
+   ],
+   "description": "A youth exchange in the Black Forest town of Freudenstadt about sustainability through board games and creative play. Participants design and test offline games that share environmental ideas, and take home practical…",
+   "detail": false,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "4fed62c0cd85",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/community-volunteering-with-the-portuguese-red-cross-in-braga",
+   "title": "Community Volunteering with the Portuguese Red Cross in Braga",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Portugal",
+   "city": "Braga",
+   "start_date": "2027-03-01",
+   "end_date": "2027-08-31",
+   "duration_days": 184,
+   "deadline": null,
+   "eligible_countries": [
+    "Hungary"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Inclusion & Diversity",
+    "Health & Food",
+    "Solidarity & Community"
+   ],
+   "description": "Six months of European Solidarity Corps volunteering with the Portuguese Red Cross in Braga and Guimarães. Volunteers support social, educational and community activities with children, young people, older people and…",
+   "detail": false,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "e89e946ade68",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/culteure-map-trieste",
+   "title": "The CultEUre Map",
+   "type": "youth_exchange",
+   "type_label": "Youth Exchange",
+   "host_country": "Italy",
+   "city": "Trieste",
+   "start_date": "2027-03-04",
+   "end_date": "2027-03-12",
+   "duration_days": 9,
+   "deadline": null,
+   "eligible_countries": [
+    "Greece"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Inclusion & Diversity",
+    "Democracy & Citizenship",
+    "Culture & Heritage"
+   ],
+   "description": "A youth exchange in Trieste where young people from Greece, Italy, Lithuania and Spain live together as a small intercultural community. Through games, simulations and workshops they explore identity, stereotypes,…",
+   "detail": false,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "3ef32a66848a",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/school-in-nature-in-gudevitsa-live-learn-grow",
+   "title": "School in Nature in Gudevitsa – Live, Learn & Grow",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Bulgaria",
+   "city": "Gudevitsa",
+   "start_date": "2027-05-25",
+   "end_date": "2027-10-15",
+   "duration_days": 144,
+   "deadline": null,
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Italy",
+    "Latvia",
+    "Lithuania",
+    "Malta",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "Narodno Chitalishte Badeshte Sega 2006",
+   "topics": [
+    "Environment & Climate",
+    "Youth Work & Learning"
+   ],
+   "description": "Almost five months of European Solidarity Corps volunteering at a School in Nature in the Rhodope village of Gudevitsa, Bulgaria. Volunteers support children's camps, youth exchanges and training courses, and help with gardening, herb collecting, eco-construction, woodworking and cooking. They…",
+   "detail": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "efc614f16462",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/wild-hearts-helping-hands-30-days-in-gudevitsa",
+   "title": "Wild Hearts, Helping Hands – 30 Days in Gudevitsa",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Bulgaria",
+   "city": "Gudevitsa",
+   "start_date": "2027-07-20",
+   "end_date": "2027-08-19",
+   "duration_days": 31,
+   "deadline": null,
+   "eligible_countries": [
+    "Bulgaria"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Environment & Climate",
+    "Solidarity & Community"
+   ],
+   "description": "A 30-day European Solidarity Corps volunteering team in the Rhodope village of Gudevitsa, Bulgaria. Volunteers help with eco-construction, woodworking, gardening and herb collecting, create outdoor spaces and support…",
+   "detail": false,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_at": null,
+   "reminded": false,
    "score": {
     "total": 0,
     "chance": 0,
