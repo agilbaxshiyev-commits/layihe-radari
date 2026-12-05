@@ -3,7 +3,7 @@
   "home_country": "Azerbaijan",
   "ai_enabled": true,
   "profile_set": true,
-  "updated_at": "2026-12-05T07:24:51Z"
+  "updated_at": "2026-12-05T13:17:18Z"
  },
  "projects": [
   {
@@ -4282,6 +4282,121 @@
       "k": "fit",
       "d": -5,
       "t": "Müddət məlum deyil"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "0ac1990ff2cd",
+   "source": "opportunitiesforyouth",
+   "url": "https://opportunitiesforyouth.org/2026/12/04/ohchr-minorities-fellowship-programme-2027-fully-funded-united-nations-fellowship-opportunity-for-minority-human-rights-defenders-worldwide/",
+   "title": "OHCHR Minorities Fellowship Programme 2027: Fully Funded United Nations Fellowship Opportunity for Minority Human Rights Defenders Worldwide",
+   "type": "other",
+   "type_label": null,
+   "host_country": "Switzerland",
+   "city": "Geneva",
+   "start_date": null,
+   "end_date": null,
+   "duration_days": null,
+   "deadline": null,
+   "eligible_countries": [],
+   "eligible_note": null,
+   "az_eligible": "yes",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "covered",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [],
+   "description": "The Office of the United Nations High Commissioner for Human Rights (OHCHR) is inviting applications from qualified individuals belonging to national, ethnic, religious, and linguistic minority communities worldwide for the 2027 OHCHR Minorities Fellowship Programme (MFP). This international…",
+   "detail": false,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05",
+   "notified_at": null,
+   "reminded": false,
+   "ai": {
+    "summary_az": "BMT-nin İnsan Hüquqları üzrə Ali Komissarlığı tərəfindən keçirilən bu təqaüd proqramı azlıqların hüquq müdafiəçilərinə beynəlxalq insan hüquqları standartları üzrə xüsusi təlim verir. Proqram İsveçrənin Cenevrə şəhərində ingilis dilində təşkil olunur. Seçilmiş iştirakçıların aviabilet, sığorta və yaşayış xərcləri tam qarşılanır.",
+    "documents": [],
+    "requirements": [
+     "Milli, etnik, dil və ya dini azlığa mənsub olmaq",
+     "Azlıqların hüquqları və ya insan hüquqları sahəsində iş təcrübəsinə malik olmaq",
+     "Təlim ingilis dilində aparıldığı üçün ingilis dilini bilmək"
+    ],
+    "selection_process": null,
+    "competition": "high",
+    "competition_reason": "BMT təşkilatçılığı ilə bütün dünyadan milli, etnik və ya dini azlıqların fəalları üçün nəzərdə tutulmuş nüfuzlu qlobal proqramdır.",
+    "required_english": null,
+    "experience_required": true,
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-05"
+   },
+   "flashcards": [
+    {
+     "q": "Proqram kimlər üçündür?",
+     "a": "Milli, etnik, dini və ya dil azlıqlarına mənsub olan hüquq müdafiəçiləri və icma fəalları üçün."
+    },
+    {
+     "q": "Proqram harada və hansı dildə keçirilir?",
+     "a": "İsveçrənin Cenevrə şəhərində və ingilis dilində keçirilir."
+    },
+    {
+     "q": "Proqram hansı xərcləri qarşılayır?",
+     "a": "Gediş-dönüş aviabileti, bazis tibbi sığorta və yaşayış/qida xərcləri üçün təqaüd verilir."
+    },
+    {
+     "q": "Proqrama müraciət üçün əsas şərtlər hansılardır?",
+     "a": "Azlıq nümayəndəsi olmaq və azlıqların hüquqlarının müdafiəsi üzrə təcrübəyə malik olmaq."
+    },
+    {
+     "q": "Təlimdən sonra iştirakçıdan nə gözlənilir?",
+     "a": "Qazanılan bilikləri öz icmasına və ya təşkilatına ötürmək və yerli səviyyədə fəaliyyəti davam etdirmək."
+    }
+   ],
+   "analysis": "ai",
+   "score": {
+    "total": 33,
+    "chance": 15,
+    "fit": 67,
+    "label": "Aşağı",
+    "eligible": true,
+    "factors": [
+     {
+      "k": "chance",
+      "d": 0,
+      "t": "Başlanğıc bal: Digər proqram (22)"
+     },
+     {
+      "k": "chance",
+      "d": -15,
+      "t": "AI qiymətləndirməsi — rəqabət yüksəkdir: BMT təşkilatçılığı ilə bütün dünyadan milli, etnik və ya dini azlıqların fəalları üçün nəzərdə tutulmuş nüfuzlu qlobal proqramdır."
+     },
+     {
+      "k": "chance",
+      "d": 8,
+      "t": "Tələb olunan gənclərlə iş təcrübən var"
+     },
+     {
+      "k": "fit",
+      "d": -5,
+      "t": "Müddət məlum deyil"
+     },
+     {
+      "k": "fit",
+      "d": 10,
+      "t": "Yaşayış və yemək ödənilir"
+     },
+     {
+      "k": "fit",
+      "d": 12,
+      "t": "Yol xərci ödənilir"
      }
     ]
    },
