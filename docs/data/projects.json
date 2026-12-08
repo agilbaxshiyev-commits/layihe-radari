@@ -3,7 +3,7 @@
   "home_country": "Azerbaijan",
   "ai_enabled": true,
   "profile_set": true,
-  "updated_at": "2026-12-08T13:30:16Z"
+  "updated_at": "2026-12-08T19:14:38Z"
  },
  "projects": [
   {
@@ -3360,6 +3360,123 @@
       "k": "fit",
       "d": 12,
       "t": "Yol xərci ödənilir"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "8e72d8da1fed",
+   "source": "opportunitiesforyouth",
+   "url": "https://opportunitiesforyouth.org/2026/12/08/harvard-berkman-klein-center-fellowship-2027-2028-fully-funded-fellowship-offering-up-to-75000-stipend/",
+   "title": "Harvard Berkman Klein Center Fellowship 2027–2028 | Fully Funded Fellowship Offering Up to $75,000 Stipend",
+   "type": "other",
+   "type_label": null,
+   "host_country": "United States",
+   "city": "Cambridge",
+   "start_date": null,
+   "end_date": null,
+   "duration_days": null,
+   "deadline": "2027-01-08",
+   "eligible_countries": [],
+   "eligible_note": null,
+   "az_eligible": "yes",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": 0,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [],
+   "description": "The Berkman Klein Center for Internet & Society at Harvard University is inviting applications for its 2027–2028 Fellowship Program, offering an exciting opportunity for established and emerging academics, researchers, technology professionals, and practitioners interested in shaping the future of…",
+   "detail": false,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "notified_at": null,
+   "reminded": false,
+   "ai": {
+    "summary_az": "Harvard Universitetinin Berkman Klein Mərkəzi 2027–2028-ci tədris ili üçün 12 aylıq təqaüd proqramına müraciətləri qəbul edir. Proqram süni intellekt, rəqəmsal cəmiyyət və texnologiya siyasəti sahəsində çalışan akademik və mütəxəssislər üçün nəzərdə tutulub. İştirakçılara 75,000 dollara qədər maliyyə dəstəyi və ya 10,000 dollar stipendiya təklif olunur.",
+    "documents": [
+     "Onlayn müraciət forması",
+     "Tədqiqat təklifi"
+    ],
+    "requirements": [
+     "Süni intellekt, texnologiya siyasəti, internet idarəçiliyi və ya rəqəmsal cəmiyyət sahəsində təcrübəyə malik olmaq",
+     "Mərkəzin tədqiqat prioritetlərinə (çox-agentli mühitlər, Şİ və gənclərin təhlükəsizliyi, şəffaflıq) uyğun orijinal tədqiqat ideyasına sahib olmaq"
+    ],
+    "selection_process": "Müraciətlər onlayn portal vasitəsilə qəbul edilir və tədqiqat ideyalarının orijinalı, praktiki əhəmiyyəti və namizədin təcrübəsi əsasında qiymətləndirilir.",
+    "competition": "high",
+    "competition_reason": "Dünyanın müxtəlif ölkələrindən mütəxəssislər üçün açıq olan nüfuzlu Harvard Universitetinin təqaüd proqramıdır.",
+    "required_english": null,
+    "experience_required": true,
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-08"
+   },
+   "flashcards": [
+    {
+     "q": "Proqramın son müraciət tarixi nə vaxtdır?",
+     "a": "Son müraciət tarixi 8 yanvar 2027-ci il, saat 23:59-dur (ET)."
+    },
+    {
+     "q": "Kimlər müraciət edə bilər?",
+     "a": "Süni intellekt, rəqəmsal cəmiyyət və texnologiya idarəçiliyi sahəsində tədqiqat aparan müxtəlif ölkələrdən akademik və mütəxəssislər."
+    },
+    {
+     "q": "İştirakçılara hansı maliyyə dəstəyi göstərilir?",
+     "a": "Ənənəvi təqaüd proqramı üçün 75,000 dollara qədər, digər yollar üçün 10,000 dollar stipendiya verilir."
+    },
+    {
+     "q": "Tədqiqat təklifində nəyə vurğu edilməlidir?",
+     "a": "Süni intellektin idarə olunması, çox-agentli mühitlər, gənclərin təhlükəsizliyi və Şİ şəffaflığı üzrə praktiki həllərə və tədqiqatlara."
+    },
+    {
+     "q": "Seçim prosesi necə aparılır?",
+     "a": "Müraciətlər tədqiqat təklifinin keyfiyyəti, praktiki təsiri və namizədin peşəkar təcrübəsi əsasında qiymətləndirilir."
+    }
+   ],
+   "analysis": "ai",
+   "score": {
+    "total": 30,
+    "chance": 20,
+    "fit": 50,
+    "label": "Aşağı",
+    "eligible": true,
+    "factors": [
+     {
+      "k": "chance",
+      "d": 0,
+      "t": "Başlanğıc bal: Digər proqram (22)"
+     },
+     {
+      "k": "chance",
+      "d": -15,
+      "t": "AI qiymətləndirməsi — rəqabət yüksəkdir: Dünyanın müxtəlif ölkələrindən mütəxəssislər üçün açıq olan nüfuzlu Harvard Universitetinin təqaüd proqramıdır."
+     },
+     {
+      "k": "chance",
+      "d": 8,
+      "t": "Tələb olunan gənclərlə iş təcrübən var"
+     },
+     {
+      "k": "chance",
+      "d": 5,
+      "t": "Maraq sahənə uyğundur: technology"
+     },
+     {
+      "k": "fit",
+      "d": -5,
+      "t": "Müddət məlum deyil"
+     },
+     {
+      "k": "fit",
+      "d": 5,
+      "t": "İştirak haqqı yoxdur"
      }
     ]
    },
