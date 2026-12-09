@@ -3,7 +3,7 @@
   "home_country": "Azerbaijan",
   "ai_enabled": true,
   "profile_set": true,
-  "updated_at": "2026-12-09T08:00:14Z"
+  "updated_at": "2026-12-09T13:52:51Z"
  },
  "projects": [
   {
@@ -686,7 +686,7 @@
    "description": "Are you aged 18 to 30 and looking for a meaningful way to support communities in Europe or beyond? The European Solidarity Corps (ESC) helps young people take part in projects that benefit communities, either abroad or in their own country. Through volunteering and local Solidarity Projects, you…",
    "detail": false,
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified_at": "2026-12-06",
    "reminded": false,
    "ai": {
@@ -3287,7 +3287,7 @@
    "description": "The Office of the United Nations High Commissioner for Human Rights (OHCHR) is inviting applications from qualified individuals belonging to national, ethnic, religious, and linguistic minority communities worldwide for the 2027 OHCHR Minorities Fellowship Programme (MFP). This international…",
    "detail": false,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified_at": null,
    "reminded": false,
    "ai": {
@@ -4244,7 +4244,7 @@
    "description": "The Young Leaders Summer Academy (YLSA) 2027 is inviting applications from emerging leaders, early-career researchers, diplomats, journalists and professionals from the Middle East and Europe for an international summer academy focusing on Climate Change and Security. The programme will take place…",
    "detail": false,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified_at": null,
    "reminded": false,
    "analysis": "ai",
@@ -26994,6 +26994,99 @@
    "status": "open"
   },
   {
+   "id": "8ac1a18042e7",
+   "source": "euneighbours",
+   "url": "https://euneighbourseast.eu/opportunities/reporters-without-borders-launch-call-to-support-ukrainian-media/",
+   "title": "Reporters Without Borders launch call to support Ukrainian media",
+   "type": "other",
+   "type_label": null,
+   "host_country": null,
+   "city": null,
+   "start_date": null,
+   "end_date": null,
+   "duration_days": null,
+   "deadline": "2026-12-16",
+   "eligible_countries": [
+    "Ukraine"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [],
+   "description": "Reporters Without Borders (RSF), as part of the International Fund for the Reconstruction of the Ukrainian Media (IFRUM), has launched a call for applications to support around 15 new media outlets…",
+   "detail": false,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "notified_at": null,
+   "reminded": false,
+   "ai": {
+    "summary_az": "Sərhədsiz Reportyorlar (RSF) təşkilatı Ukraynadakı müstəqil media qurumlarını dəstəkləmək üçün qrant proqramı elan edir. Layihə çərçivəsində 15-ə yaxın xəbər otağına 5,000 ilə 15,000 avro arasında maliyyə ayrılacaq. Qrantlar avadanlıq alışı, təhlükəsizlik, maaşlar və maliyyə davamlılığı təşəbbüslərinə yönəldilə bilər.",
+    "documents": [
+     "Müraciət forması"
+    ],
+    "requirements": [
+     "Ukraynada fəaliyyət göstərən müstəqil xəbər otağı (media qurumu) olmaq",
+     "Digər təşkilatların proqramlarından dəstək almamaq (üstünlük verilir)"
+    ],
+    "selection_process": "Dəstək alacaq 15 media qurumu RSF tərəfindən müəyyən edilmiş kriteriyalara əsasən seçiləcək. Başqa proqramlardan maliyyə almayan media vasitələrinə üstünlük veriləcək.",
+    "competition": "high",
+    "competition_reason": "Dəstək cəmi 15 müstəqil Ukrayna media qurumuna verilir və müraciət edənlər arasında rəqabət yüksəkdir.",
+    "required_english": null,
+    "experience_required": false,
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-09"
+   },
+   "flashcards": [
+    {
+     "q": "Proqrama kimlər müraciət edə bilər?",
+     "a": "Ukraynada yerləşən müstəqil xəbər otaqları və media qurumları."
+    },
+    {
+     "q": "Azərbaycandan olan müraciətçilər hüququna malikdirmi?",
+     "a": "Xeyr, dəstək proqramı yalnız Ukrayna media qurumları üçün nəzərdə tutulub."
+    },
+    {
+     "q": "Müraciət üçün son tarix nə vaxtdır?",
+     "a": "16 dekabr 2026-cı il."
+    },
+    {
+     "q": "Ayrılan qrantın məbləği nə qədərdir?",
+     "a": "Maksimum 6 ay müddətinə 5,000 avrodan 15,000 avroyadək."
+    },
+    {
+     "q": "Seçim zamanı hansı müraciətlərə üstünlük verilir?",
+     "a": "Digər təşkilatların analoji proqramlarından dəstək almayan media qurumlarına."
+    }
+   ],
+   "analysis": "ai",
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
    "id": "476cabfa67db",
    "source": "finderasmus",
    "url": "https://finderasmus.eu/projects/ai-and-it-tools-youth-workers-cadca",
@@ -28965,7 +29058,7 @@
    "description": "Application deadline: 30 December 2026. Late applications will not be considered. Early career researchers working on migration and health in Africa are invited to apply for a five-day, in-person workshop at Addis Ababa University, Ethiopia, from 15–19 March 2027. At a glance Workshop: Bridging…",
    "detail": false,
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified_at": null,
    "reminded": false,
    "ai": {
@@ -40239,7 +40332,7 @@
    "description": "Women interested in building careers in international security, defence, peace studies, cybersecurity and related fields have an opportunity to develop their professional skills, expand their networks and gain practical industry insights through the WIIS Poland – Northrop Grumman Young Leaders in…",
    "detail": false,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified_at": null,
    "reminded": false,
    "ai": {
