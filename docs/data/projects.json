@@ -3,7 +3,7 @@
   "home_country": "Azerbaijan",
   "ai_enabled": true,
   "profile_set": true,
-  "updated_at": "2026-12-10T08:08:59Z"
+  "updated_at": "2026-12-10T14:00:01Z"
  },
  "projects": [
   {
@@ -1134,6 +1134,130 @@
       "k": "fit",
       "d": 12,
       "t": "Yol xərci ödənilir"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "67cd51d3bf59",
+   "source": "salto",
+   "url": "https://www.salto-youth.net/tools/european-training-calendar/training/egal-asso-gender-equality-in-associations.15607/",
+   "title": "Egal'Asso: Gender Equality in Associations",
+   "type": "training_course",
+   "type_label": "Seminar",
+   "host_country": "Greece",
+   "city": "Zoom",
+   "start_date": "2026-12-15",
+   "end_date": "2026-12-15",
+   "duration_days": 1,
+   "deadline": "2026-12-13",
+   "eligible_countries": [],
+   "eligible_note": "Erasmus+ Youth Programme countries, Other countries in the world, Partner Countries Neighbouring the EU",
+   "az_eligible": "yes",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "not_covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": 0,
+    "fee_note": "Seminarda iştirak ödənişsizdir."
+   },
+   "spots_per_country": null,
+   "spots_total": 100,
+   "organizer": "Hellenic Youth Participation",
+   "topics": [],
+   "description": "An online workshop to explore gender equality in small organisations through Egal’Asso’s Gallery of Inspiring Portraits, Escape Games, and White Paper.",
+   "detail": true,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "notified_at": null,
+   "reminded": false,
+   "ai": {
+    "summary_az": "Bu 1 saatlıq onlayn seminar kiçik təşkilatlarda və assosiasiyalarda gender bərabərliyinin təmin edilməsi mövzusuna həsr olunub. İştirakçılar interaktiv qaçış oyunu ssenarisini sınaqdan keçirəcək və təşkilat daxilində tətbiq edə biləcəkləri resurslarla tanış olacaqlar.",
+    "documents": [],
+    "requirements": [
+     "İngilis dilini bilmək",
+     "Gənclərlə işçi, təlimçi, könüllü koordinatoru və ya qeyri-hökumət təşkilatı nümayəndəsi olmaq"
+    ],
+    "selection_process": null,
+    "competition": "low",
+    "competition_reason": "Təlim onlayn formatda keçirilir və ümumilikdə 100 iştirakçı yeri nəzərdə tutulub.",
+    "required_english": null,
+    "experience_required": true,
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-10"
+   },
+   "flashcards": [
+    {
+     "q": "Layihəyə kimlər müraciət edə bilər?",
+     "a": "Gənclərlə işləyən mütəxəssislər, təlimçilər, könüllü koordinatorları və təşkilat idarə heyəti üzvləri (Azərbaycandan olan namizədlər daxildir)."
+    },
+    {
+     "q": "Müraciət üçün son tarix nə vaxtdır?",
+     "a": "Son müraciət tarixi 13 dekabr 2026-cı ildir."
+    },
+    {
+     "q": "Xərclər necə qarşılanır?",
+     "a": "Seminar Zoom üzərindən onlayn keçirildiyi üçün yol və yaşayış xərci yoxdur, iştirak tamamilə ödənişsizdir."
+    },
+    {
+     "q": "Hansı sənədlər tələb olunur?",
+     "a": "Mətndə xüsusi sənəd tələbi göstərilməyib, onlayn müraciət forması doldurulmalıdır."
+    },
+    {
+     "q": "Seminarda əsas diqqət nəyə yönələcək?",
+     "a": "Qərarların qəbulunda və təşkilati fəaliyyətlərdə gender bərabərliyinin artırılması üçün interaktiv metodlar və resurslar təqdim olunacaq."
+    }
+   ],
+   "analysis": "ai",
+   "score": {
+    "total": 48,
+    "chance": 51,
+    "fit": 43,
+    "label": "Aşağı",
+    "eligible": true,
+    "factors": [
+     {
+      "k": "chance",
+      "d": 0,
+      "t": "Başlanğıc bal: Təlim kursu (45)"
+     },
+     {
+      "k": "chance",
+      "d": 10,
+      "t": "AI qiymətləndirməsi — rəqabət aşağıdır: Təlim onlayn formatda keçirilir və ümumilikdə 100 iştirakçı yeri nəzərdə tutulub."
+     },
+     {
+      "k": "chance",
+      "d": 8,
+      "t": "Tələb olunan gənclərlə iş təcrübən var"
+     },
+     {
+      "k": "chance",
+      "d": -12,
+      "t": "Son tarixlə başlama arasında viza üçün vaxt azdır"
+     },
+     {
+      "k": "fit",
+      "d": 5,
+      "t": "Müddət qısadır: 1 gün"
+     },
+     {
+      "k": "fit",
+      "d": -25,
+      "t": "Yaşayış və yemək ödənilmir"
+     },
+     {
+      "k": "fit",
+      "d": 8,
+      "t": "Yol xərci sonradan qaytarılır"
+     },
+     {
+      "k": "fit",
+      "d": 5,
+      "t": "İştirak haqqı yoxdur"
      }
     ]
    },
@@ -4934,6 +5058,120 @@
       "k": "chance",
       "d": -15,
       "t": "AI qiymətləndirməsi — rəqabət yüksəkdir: ABŞ Konqresi və Dövlət Departamenti kimi nüfuzlu qurumlarda elmi siyasət üzrə məhdud sayda yer təklif edən rəqabətli proqramdır."
+     },
+     {
+      "k": "fit",
+      "d": -5,
+      "t": "Müddət məlum deyil"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "16e347a901af",
+   "source": "opportunitiesforyouth",
+   "url": "https://opportunitiesforyouth.org/2026/12/08/un-desa-fellowship-programme-2026-2027-in-italy-apply-for-42-fully-funded-international-fellowship-positions-with-the-united-nations/",
+   "title": "UN/DESA Fellowship Programme 2026/2027 in Italy: Apply for 42 Fully Funded International Fellowship Positions with the United Nations",
+   "type": "other",
+   "type_label": null,
+   "host_country": "Italy",
+   "city": "Turin",
+   "start_date": null,
+   "end_date": null,
+   "duration_days": null,
+   "deadline": "2027-01-07",
+   "eligible_countries": [],
+   "eligible_note": null,
+   "az_eligible": "unknown",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [],
+   "description": "The United Nations Department of Economic and Social Affairs (UN/DESA), through its Office in Rome, has announced the 2026/2027 call for applications for its Fellowship Programme. The programme offers an exciting opportunity for young Italian nationals and qualified candidates from eligible…",
+   "detail": false,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "notified_at": null,
+   "reminded": false,
+   "ai": {
+    "summary_az": "UN/DESA Təqaüd Proqramı 2026/2027 gənc mütəxəssislərə BMT sistemində bir illik peşəkar iş təcrübəsi qazanmaq imkanı təqdim edir. İştirakçılar İtaliyanın Turin şəhərində keçiriləcək orientasiya seminarından sonra inkişaf etməkdə olan ölkələrdəki BMT ofislərində fəaliyyət göstərəcəklər.",
+    "documents": [
+     "Onlayn müraciət forması (OWA platforması vasitəsilə)",
+     "Ali təhsil haqqında diplom (Magistr və ya PhD)"
+    ],
+    "requirements": [
+     "1 yanvar 1998-ci il və ya daha sonra doğulmuş olmaq",
+     "İnkişaf etməkdə olan ölkələrdən birinin vətəndaşı olmaq (konkret vakansiyanın şərtlərinə uyğun)",
+     "Magistr və ya PhD dərəcəsinə sahib olmaq",
+     "Sərbəst ingilis dili biliyi"
+    ],
+    "selection_process": "Müraciətlər UN/DESA OWA onlayn platforması vasitəsilə göndərilir. Seçilmiş namizədlər Turin şəhərində orientasiya keçdikdən sonra BMT ofislərinə təyin olunurlar.",
+    "competition": "high",
+    "competition_reason": "İnkişaf etməkdə olan ölkələrin vətəndaşları üçün ümumilikdə yalnız 2 yer ayrılmışdır.",
+    "required_english": null,
+    "experience_required": true,
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-10"
+   },
+   "flashcards": [
+    {
+     "q": "UN/DESA Təqaüd Proqramına son müraciət tarixi nə vaxtdır?",
+     "a": "Son müraciət tarixi 7 yanvar 2027-ci il, Mərkəzi Avropa vaxtı ilə saat 15:00-dır."
+    },
+    {
+     "q": "Kimlər müraciət edə bilər?",
+     "a": "1 yanvar 1998-ci ildən sonra doğulmuş, magistr və ya PhD dərəcəsi olan və ingilis dilini sərbəst bilən şəxslər."
+    },
+    {
+     "q": "İnkişaf etməkdə olan ölkələr üçün neçə yer ayrılıb?",
+     "a": "Cəmi 42 yerdən 2-si inkişaf etməkdə olan ölkələrin vətəndaşları üçün nəzərdə tutulub."
+    },
+    {
+     "q": "Proqram hansı mərhələlərdən ibarətdir?",
+     "a": "2027-ci ilin mayında Turin şəhərində orientasiya seminarı və May 2027 - May 2028 tarixlərində BMT ofisində 1 illik iş təcrübəsi."
+    },
+    {
+     "q": "Müraciət necə təqdim olunur?",
+     "a": "Müraciətlər rəsmi UN/DESA OWA (Online Web Application) platforması üzərindən onlayn edilir və maksimum 2 vakansiyaya müraciət etmək olar."
+    }
+   ],
+   "analysis": "ai",
+   "score": {
+    "total": 18,
+    "chance": 3,
+    "fit": 45,
+    "label": "Çox aşağı",
+    "eligible": true,
+    "factors": [
+     {
+      "k": "chance",
+      "d": 0,
+      "t": "Başlanğıc bal: Digər proqram (22)"
+     },
+     {
+      "k": "chance",
+      "d": -15,
+      "t": "Azerbaijan üçün açıq olub-olmadığı dəqiq deyil"
+     },
+     {
+      "k": "chance",
+      "d": -15,
+      "t": "AI qiymətləndirməsi — rəqabət yüksəkdir: İnkişaf etməkdə olan ölkələrin vətəndaşları üçün ümumilikdə yalnız 2 yer ayrılmışdır."
+     },
+     {
+      "k": "chance",
+      "d": 8,
+      "t": "Tələb olunan gənclərlə iş təcrübən var"
      },
      {
       "k": "fit",
