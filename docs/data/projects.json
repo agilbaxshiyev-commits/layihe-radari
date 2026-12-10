@@ -3,7 +3,7 @@
   "home_country": "Azerbaijan",
   "ai_enabled": true,
   "profile_set": true,
-  "updated_at": "2026-12-10T01:56:56Z"
+  "updated_at": "2026-12-10T08:08:59Z"
  },
  "projects": [
   {
@@ -5052,6 +5052,131 @@
       "k": "fit",
       "d": -5,
       "t": "Müddət məlum deyil"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "4376b751bfdf",
+   "source": "opportunitiesforyouth",
+   "url": "https://opportunitiesforyouth.org/2026/12/09/itu-undp-and-unesco-free-online-training-2027-data-governance-for-inclusive-digital-and-ai-futures-fully-funded-opportunity-for-government-officials-and-policymakers/",
+   "title": "ITU, UNDP and UNESCO Free Online Training 2027: Data Governance for Inclusive Digital and AI Futures – Fully Funded Opportunity for Government Officials and Policymakers",
+   "type": "other",
+   "type_label": null,
+   "host_country": null,
+   "city": null,
+   "start_date": "2027-01-26",
+   "end_date": "2027-02-23",
+   "duration_days": 29,
+   "deadline": null,
+   "eligible_countries": [],
+   "eligible_note": null,
+   "az_eligible": "unknown",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "not_covered",
+    "travel": "not_covered",
+    "travel_limit_eur": null,
+    "fee_eur": 0,
+    "fee_note": "Seçilmiş iştirakçılar üçün təlim tamamilə ödənişsizdir."
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [],
+   "description": "Are you a government official, policymaker, ICT specialist, digital transformation professional, or technical expert interested in strengthening data governance and promoting responsible artificial intelligence across your country? The International Telecommunication Union (ITU), in collaboration…",
+   "detail": false,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "notified_at": null,
+   "reminded": false,
+   "ai": {
+    "summary_az": "ITU, UNDP və UNESCO tərəfindən təşkil olunan bu onlayn təlim proqramı məlumatların idarə edilməsi (data governance) və süni intellekt siyasəti sahəsində bilikləri artırmağı hədəfləyir. Təlim 26 yanvar – 23 fevral 2027-ci il tarixlərində Zoom üzərindən 6 canlı sessiya şəklində keçiriləcək. Avropa İttifaqının Global Gateway strategiyası tərəfindən maliyyələşdirildiyi üçün seçilmiş namizədlər üçün ödənişsizdir.",
+    "documents": [],
+    "requirements": [
+     "Dövlət qulluqçusu, siyasətçi, İKT mütəxəssisi, rəqəmsal transformasiya və ya texniki sahə üzrə mütəxəssis olmaq",
+     "Zoom vasitəsilə keçirilən 6 canlı onlayn sessiyada (təxminən 16.2 saat) iştirak etmək imkanı"
+    ],
+    "selection_process": "Maksimum 40 iştirakçı seçiləcək; Az İnkişaf Etmiş Ölkələr və Kiçik Ada Dövlətlərindən olan namizədlərə, xüsusilə qadınlara üstünlük verilir.",
+    "competition": "high",
+    "competition_reason": "Bütün dünya üzrə cəmi 40 iştirakçı seçiləcək və BMT agentliklərinin təşkil etdiyi nüfuzlu təlimdir.",
+    "required_english": null,
+    "experience_required": true,
+    "model": "gemini-3.7-flash",
+    "analyzed_at": "2026-12-10"
+   },
+   "flashcards": [
+    {
+     "q": "Təlim hansı formatda və nə vaxt keçirilir?",
+     "a": "Təlim tamamilə onlayn formatda (Zoom vasitəsilə), 26 yanvar – 23 fevral 2027-ci il tarixlərində 6 canlı sessiya olmaqla təşkil olunur."
+    },
+    {
+     "q": "Kimlər müraciət edə bilər?",
+     "a": "Dövlət rəsmiləri, siyasətçilər, İKT mütəxəssisləri, tənzimləyici qurumların əməkdaşları və rəqəmsal idarəetmə sahəsində çalışan mütəxəssislər."
+    },
+    {
+     "q": "İştirak haqqı nə qədərdir?",
+     "a": "Təlim Avropa İttifaqı tərəfindən maliyyələşdirilir və seçilmiş şəxslər üçün tamamilə ödənişsizdir."
+    },
+    {
+     "q": "Seçimdə neçə yer nəzərdə tutulub və kimlərə üstünlük verilir?",
+     "a": "Cəmi 40 iştirakçı seçiləcək; inkişaf etməkdə olan ölkələrin nümayəndələrinə və xüsusilə qadın mütəxəssislərə üstünlük verilir."
+    }
+   ],
+   "analysis": "ai",
+   "score": {
+    "total": 3,
+    "chance": 5,
+    "fit": 0,
+    "label": "Çox aşağı",
+    "eligible": true,
+    "factors": [
+     {
+      "k": "chance",
+      "d": 0,
+      "t": "Başlanğıc bal: Digər proqram (22)"
+     },
+     {
+      "k": "chance",
+      "d": -15,
+      "t": "Azerbaijan üçün açıq olub-olmadığı dəqiq deyil"
+     },
+     {
+      "k": "chance",
+      "d": -15,
+      "t": "AI qiymətləndirməsi — rəqabət yüksəkdir: Bütün dünya üzrə cəmi 40 iştirakçı seçiləcək və BMT agentliklərinin təşkil etdiyi nüfuzlu təlimdir."
+     },
+     {
+      "k": "chance",
+      "d": 8,
+      "t": "Tələb olunan gənclərlə iş təcrübən var"
+     },
+     {
+      "k": "chance",
+      "d": 5,
+      "t": "Maraq sahənə uyğundur: digital, artificial intelligence"
+     },
+     {
+      "k": "fit",
+      "d": -25,
+      "t": "Müddət uzundur: 29 gün"
+     },
+     {
+      "k": "fit",
+      "d": -25,
+      "t": "Yaşayış və yemək ödənilmir"
+     },
+     {
+      "k": "fit",
+      "d": -25,
+      "t": "Yol xərci ödənilmir"
+     },
+     {
+      "k": "fit",
+      "d": 5,
+      "t": "İştirak haqqı yoxdur"
      }
     ]
    },
