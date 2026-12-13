@@ -3,7 +3,7 @@
   "home_country": "Azerbaijan",
   "ai_enabled": true,
   "profile_set": true,
-  "updated_at": "2026-12-13T08:09:21Z"
+  "updated_at": "2026-12-13T13:37:07Z"
  },
  "projects": [
   {
@@ -3778,6 +3778,133 @@
       "k": "fit",
       "d": 12,
       "t": "Yol xərci ödənilir"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "b26163e14c70",
+   "source": "opportunitiesforyouth",
+   "url": "https://opportunitiesforyouth.org/2026/12/12/yenching-global-symposium-2027-fully-funded-international-conference-in-china-applications-open-to-all-nationalities/",
+   "title": "Yenching Global Symposium 2027: Fully Funded International Conference in China – Applications Open to All Nationalities",
+   "type": "other",
+   "type_label": null,
+   "host_country": "China",
+   "city": "Hainan",
+   "start_date": "2027-04-15",
+   "end_date": "2027-04-18",
+   "duration_days": 4,
+   "deadline": "2027-01-11",
+   "eligible_countries": [],
+   "eligible_note": null,
+   "az_eligible": "yes",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "covered",
+    "travel_limit_eur": null,
+    "fee_eur": 0,
+    "fee_note": "İştirak üçün heç bir ödəniş tələb olunmur, lakin viza rüsumları iştirakçının özü tərəfindən ödənilir."
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [],
+   "description": "Applications are now open for the Yenching Global Symposium (YGS) 2027, an international conference bringing together outstanding students and young professionals from around the world to explore China’s role in shaping the future. Selected delegates will participate in four days of discussions,…",
+   "detail": false,
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "notified_at": null,
+   "reminded": false,
+   "ai": {
+    "summary_az": "Yenching Global Symposium 2027 Pekin Universiteti tərəfindən Çinin Haynan şəhərində keçirilən beynəlxalq konfransdır. Tədbir Çinin qlobal rolu və gələcəyi mövzusunda tələbə və gənc mütəxəssisləri bir araya gətirir. Seçilmiş beynəlxalq nümayəndələrin aviabiletləri, yaşayış və yemək xərcləri tam şəkildə qarşılanır.",
+    "documents": [
+     "CV",
+     "Onlayn ərizə formasında esse cavabları (hər biri maksimum 200 söz)",
+     "Video cavab (maksimum 60 saniyə)",
+     "İngilis dili səviyyəsini təsdiq edən sənəd və ya təsvir (IELTS 7, TOEFL 100 və ya CEFR C1)"
+    ],
+    "requirements": [
+     "1996-cı ilin may ayından sonra anadan olmaq",
+     "Bakalavr təhsilinin son ilində oxumaq və ya bakalavr dərəcəsinə sahib olmaq",
+     "15–18 aprel 2027 tarixlərində keçiriləcək bütün proqramda iştirak etmək öhdəliyi götürmək",
+     "Əvvəlki Yenching Global Symposium və ya Yenching Social Innovation Forum tədbirlərində iştirak etməmiş olmaq",
+     "Yüksək səviyyədə ingilis dili biliyi (C1 səviyyəsi)"
+    ],
+    "selection_process": "Müraciətlər onlayn portal vasitəsilə toplanır və ilkin müraciət dövründə növbəli şəkildə dəyərləndirilir. Seçim sırf namizədlərin ləyaqət və keyfiyyətləri əsasında aparılır.",
+    "competition": "high",
+    "competition_reason": "Bütün dünya üzrə yalnız təxminən 100 beynəlxalq nümayəndə seçilir və tələblər yüksəkdir.",
+    "required_english": "C1",
+    "experience_required": false,
+    "model": "gemini-3.8-flash",
+    "analyzed_at": "2026-12-13"
+   },
+   "flashcards": [
+    {
+     "q": "Müraciət üçün son tarix nə vaxtdır?",
+     "a": "Erkən müraciət (early-bird) üçün son tarix 28 dekabr 2026, yekun son tarix isə 11 yanvar 2027-ci ildir."
+    },
+    {
+     "q": "Kimlər müraciət edə bilər?",
+     "a": "Bütün ölkələrdən 1996-cı ilin mayından sonra doğulmuş, sonuncu kurs bakalavr tələbələri və ya bakalavr məzunları müraciət edə bilər."
+    },
+    {
+     "q": "Hansı xərclər qarşılanır?",
+     "a": "Gediş-dönüş aviabileti, yerləşmə, qidalanma və rəsmi proqramdaxili nəqliyyat tam qarşılanır; viza xərcləri isə qarşılanmır."
+    },
+    {
+     "q": "Müraciət üçün hansı sənədlər və materiallar tələb olunur?",
+     "a": "CV, hər biri maksimum 200 sözdən ibarət esse cavabları, 60 saniyəlik video və ingilis dili biliyini təsdiq edən sübut tələb olunur."
+    },
+    {
+     "q": "Esse və cavablarda nələrə diqqət yetirilməlidir?",
+     "a": "Liderlik potensialı, simpoziumun mövzusuna maraq və Çinlə bağlı baxışlar vurğulanmalı, AI alətlərindən yalnız qrammatika və redaktə üçün şəffaf istifadə edilməlidir."
+    }
+   ],
+   "analysis": "ai",
+   "score": {
+    "total": 31,
+    "chance": 3,
+    "fit": 82,
+    "label": "Aşağı",
+    "eligible": true,
+    "factors": [
+     {
+      "k": "chance",
+      "d": 0,
+      "t": "Başlanğıc bal: Digər proqram (22)"
+     },
+     {
+      "k": "chance",
+      "d": -15,
+      "t": "AI qiymətləndirməsi — rəqabət yüksəkdir: Bütün dünya üzrə yalnız təxminən 100 beynəlxalq nümayəndə seçilir və tələblər yüksəkdir."
+     },
+     {
+      "k": "chance",
+      "d": -20,
+      "t": "İngilis dili tələbi C1, səninki B1"
+     },
+     {
+      "k": "fit",
+      "d": 5,
+      "t": "Müddət qısadır: 4 gün"
+     },
+     {
+      "k": "fit",
+      "d": 10,
+      "t": "Yaşayış və yemək ödənilir"
+     },
+     {
+      "k": "fit",
+      "d": 12,
+      "t": "Yol xərci ödənilir"
+     },
+     {
+      "k": "fit",
+      "d": 5,
+      "t": "İştirak haqqı yoxdur"
      }
     ]
    },
