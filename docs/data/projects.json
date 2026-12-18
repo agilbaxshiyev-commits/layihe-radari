@@ -3,7 +3,7 @@
   "home_country": "Azerbaijan",
   "ai_enabled": true,
   "profile_set": true,
-  "updated_at": "2026-12-18T12:43:43Z"
+  "updated_at": "2026-12-18T22:00:45Z"
  },
  "projects": [
   {
@@ -6894,6 +6894,79 @@
       "k": "fit",
       "d": -25,
       "t": "Yol xərci ödənilmir"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "325bccf12c43",
+   "source": "opportunitiesforyouth",
+   "url": "https://opportunitiesforyouth.org/2026/12/17/2027-ocean-leaders-fellowship-by-sustainable-ocean-alliance-soa-fully-funded-global-leadership-development-opportunity-for-ocean-conservation-leaders/",
+   "title": "2027 Ocean Leaders Fellowship by Sustainable Ocean Alliance (SOA) – Fully Funded Global Leadership Development Opportunity for Ocean Conservation Leaders",
+   "type": "other",
+   "type_label": null,
+   "host_country": null,
+   "city": null,
+   "start_date": null,
+   "end_date": null,
+   "duration_days": null,
+   "deadline": null,
+   "eligible_countries": [],
+   "eligible_note": null,
+   "az_eligible": "unknown",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [],
+   "description": "The 2027 Ocean Leaders Fellowship is an international leadership development opportunity organized by Sustainable Ocean Alliance (SOA) in partnership with Dona Bertarelli Philanthropy. The fellowship aims to support emerging ocean leaders who are already working on practical solutions to improve…",
+   "detail": false,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "notified_at": null,
+   "reminded": false,
+   "analysis": "rules",
+   "flashcards": [
+    {
+     "q": "Adətən nə hazırlamaq lazımdır?",
+     "a": "Müraciət forması, qısa motivasiya mətni və etibarlı pasport. Dəqiq siyahı üçün layihənin infopack-ini oxu."
+    }
+   ],
+   "score": {
+    "total": 24,
+    "chance": 12,
+    "fit": 45,
+    "label": "Çox aşağı",
+    "eligible": true,
+    "factors": [
+     {
+      "k": "chance",
+      "d": 0,
+      "t": "Başlanğıc bal: Digər proqram (22)"
+     },
+     {
+      "k": "chance",
+      "d": -15,
+      "t": "Azerbaijan üçün açıq olub-olmadığı dəqiq deyil"
+     },
+     {
+      "k": "chance",
+      "d": 5,
+      "t": "Maraq sahənə uyğundur: leadership, sustainab"
+     },
+     {
+      "k": "fit",
+      "d": -5,
+      "t": "Müddət məlum deyil"
      }
     ]
    },
@@ -36666,6 +36739,95 @@
    "last_seen": "2026-12-18",
    "notified_at": null,
    "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "787e335d17f6",
+   "source": "opportunitiesforyouth",
+   "url": "https://opportunitiesforyouth.org/2026/12/17/aspen-institute-germany-reset-2027-exchange-program-fully-funded-transatlantic-democracy-program-in-germany-and-the-usa-for-young-political-leaders-travel-accommodation-and-meals-covered/",
+   "title": "Aspen Institute Germany RESET 2027 Exchange Program: Fully Funded Transatlantic Democracy Program in Germany and the USA for Young Political Leaders (Travel, Accommodation and Meals Covered)",
+   "type": "other",
+   "type_label": null,
+   "host_country": "Germany and USA",
+   "city": "Seattle, Washington and Potsdam, Brandenburg",
+   "start_date": "2027-05-10",
+   "end_date": "2027-09-24",
+   "duration_days": 138,
+   "deadline": "2027-01-17",
+   "eligible_countries": [
+    "Germany",
+    "United States"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 20,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "covered",
+    "travel_limit_eur": null,
+    "fee_eur": 0,
+    "fee_note": "Proqramda iştirak etmək tamamilə pulsuzdur, xərclər qarşılanır."
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [],
+   "description": "Applications are now open for the RESET 2027 – Reimagining the Transatlantic Future: Strategic Exchange for Political Youth from the Heartlands to the Hinterlands, an international exchange program organized by Aspen Institute Germany. The program brings together young political leaders from…",
+   "detail": false,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "notified_at": null,
+   "reminded": false,
+   "ai": {
+    "summary_az": "Aspen Institute Germany tərəfindən təşkil olunan RESET 2027 proqramı Almaniya və ABŞ-dan olan gənc siyasi liderləri bir araya gətirərək rəqəmsal dövrdə demokratiya və transatlantik əməkdaşlığı müzakirə etmək üçün nəzərdə tutulub. Proqram ABŞ və Almaniyada iki canlı səfəri, virtual işçi sessiyaları və birgə nəşrin hazırlanmasını əhatə edir. Bütün xərclər (səyahət, yaşayış və yemək) layihə tərəfindən qarşılanır.",
+    "documents": [],
+    "requirements": [
+     "Almaniya və ya ABŞ-da məskunlaşmaq",
+     "Siyasi partiya gənclər təşkilatlarında fəal iştirak etmək",
+     "20-30 yaş aralığında olmaq"
+    ],
+    "selection_process": null,
+    "competition": "high",
+    "competition_reason": "Proqram beynəlxalq səviyyəlidir və cəmi 20 gənc siyasi lider üçün nəzərdə tutulub.",
+    "required_english": null,
+    "experience_required": false,
+    "model": "gemini-3.5-flash-lite",
+    "analyzed_at": "2026-12-18"
+   },
+   "flashcards": [
+    {
+     "q": "Proqramın son müraciət tarixi nə vaxtdır?",
+     "a": "17 yanvar 2027-ci il."
+    },
+    {
+     "q": "Kimlər müraciət edə bilər?",
+     "a": "Almaniya və ya ABŞ-da yaşayan, siyasi partiyaların gənclər təşkilatlarında fəal olan 20-30 yaş arası gənc siyasi liderlər."
+    },
+    {
+     "q": "Xərclər qarşılanırrmı?",
+     "a": "Bəli, beynəlxalq səyahət, yaşayış və yemək xərcləri tamamilə qarşılanır."
+    },
+    {
+     "q": "Proqramın əsas mövzusu nədən ibarətdir?",
+     "a": "Rəqəmsal mühitdə demokratiya, süni intellekt, dezinformasiya və transatlantik əməkdaşlıq."
+    }
+   ],
+   "analysis": "ai",
    "score": {
     "total": 0,
     "chance": 0,
