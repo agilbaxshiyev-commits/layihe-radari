@@ -3,7 +3,7 @@
   "home_country": "Azerbaijan",
   "ai_enabled": true,
   "profile_set": true,
-  "updated_at": "2026-12-18T05:21:28Z"
+  "updated_at": "2026-12-18T12:43:43Z"
  },
  "projects": [
   {
@@ -7759,6 +7759,115 @@
       "k": "chance",
       "d": 8,
       "t": "Tələb olunan gənclərlə iş təcrübən var"
+     },
+     {
+      "k": "fit",
+      "d": -5,
+      "t": "Müddət məlum deyil"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "24d9ae896173",
+   "source": "opportunitiesforyouth",
+   "url": "https://opportunitiesforyouth.org/2026/12/16/govern-for-america-gfa-fellowship-2027-fully-funded-two-year-public-service-and-government-leadership-fellowship-in-the-united-states/",
+   "title": "Govern For America (GFA) Fellowship 2027: Fully Funded Two-Year Public Service and Government Leadership Fellowship in the United States",
+   "type": "other",
+   "type_label": null,
+   "host_country": "United States",
+   "city": null,
+   "start_date": null,
+   "end_date": null,
+   "duration_days": null,
+   "deadline": null,
+   "eligible_countries": [],
+   "eligible_note": null,
+   "az_eligible": "unknown",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [],
+   "description": "Are you an emerging leader passionate about public service, government administration, public policy, and creating meaningful change in your community? The Govern For America (GFA) Fellowship offers an exciting opportunity for aspiring public servants and emerging professionals to develop their…",
+   "detail": false,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "notified_at": null,
+   "reminded": false,
+   "ai": {
+    "summary_az": "Govern For America (GFA) Fellowship gənc peşəkarlara ABŞ dövlət qurumlarında iki il ərzində tam ştatlı və maaşlı vəzifələrdə çalışma imkanı verən liderlik proqramıdır. İştirakçılar real dövlət idarəçiliyi təcrübəsi qazanmaqla yanaşı intensiv liderlik təlimləri və mentorluq alırlar. Proqram dövlət idarəçiliyini və ictimai xidmətləri inkişaf etdirməyi hədəfləyir.",
+    "documents": [],
+    "requirements": [
+     "Dövlət idarəçiliyi və ictimai siyasət sahəsində liderlik potensialı və maraq nümayiş etdirmək",
+     "Dövlət agentlikləri ilə seçim və müsahibə mərhələlərindən keçmək"
+    ],
+    "selection_process": "Proqram müraciəti nəzərdən keçirildikdən sonra namizədlər seçim mərhələsindən və potensial dövlət qurumları ilə müsahibələrdən keçərək uyğun vəzifəyə yerləşdirilirlər.",
+    "competition": "high",
+    "competition_reason": "ABŞ dövlət qurumlarında tam ştatlı və ödənişli vəzifələr təklif edən genişmiqyaslı və rəqabətli liderlik proqramıdır.",
+    "required_english": null,
+    "experience_required": false,
+    "model": "gemini-3.8-flash",
+    "analyzed_at": "2026-12-18"
+   },
+   "flashcards": [
+    {
+     "q": "Proqramın əsas mahiyyəti nədir?",
+     "a": "İki il ərzində ABŞ dövlət qurumlarında tam ştatlı maaşlı işləmək və liderlik təlimləri almaq."
+    },
+    {
+     "q": "Kimlər müraciət edə bilər?",
+     "a": "İctimai siyasət, dövlət idarəçiliyi və liderlik sahəsinə marağı olan yeni məzunlar və gənc mütəxəssislər."
+    },
+    {
+     "q": "Proqram çərçivəsində xərclər necə qarşılanır?",
+     "a": "İştirakçılar dövlət orqanında tam ştatlı işləyərək müvafiq əməkhaqqı və peşəkar inkişaf dəstəyi alırlar."
+    },
+    {
+     "q": "\"Matching Pathway\" müraciət yolu nə təklif edir?",
+     "a": "GFA namizədlərin bacarıqlarına uyğun dövlət orqanlarında vakansiya tapmasına və yerləşdirilməsinə kömək edir."
+    },
+    {
+     "q": "Seçim prosesi necə həyata keçirilir?",
+     "a": "GFA seçim mərhələlərindən uğurla keçən namizədlər dövlət agentlikləri ilə müsahibələrdə iştirak edirlər."
+    }
+   ],
+   "analysis": "ai",
+   "score": {
+    "total": 18,
+    "chance": 3,
+    "fit": 45,
+    "label": "Çox aşağı",
+    "eligible": true,
+    "factors": [
+     {
+      "k": "chance",
+      "d": 0,
+      "t": "Başlanğıc bal: Digər proqram (22)"
+     },
+     {
+      "k": "chance",
+      "d": -15,
+      "t": "Azerbaijan üçün açıq olub-olmadığı dəqiq deyil"
+     },
+     {
+      "k": "chance",
+      "d": -15,
+      "t": "AI qiymətləndirməsi — rəqabət yüksəkdir: ABŞ dövlət qurumlarında tam ştatlı və ödənişli vəzifələr təklif edən genişmiqyaslı və rəqabətli liderlik proqramıdır."
+     },
+     {
+      "k": "chance",
+      "d": 5,
+      "t": "Maraq sahənə uyğundur: leadership, community"
      },
      {
       "k": "fit",
