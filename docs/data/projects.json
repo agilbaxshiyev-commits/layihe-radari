@@ -3,7 +3,7 @@
   "home_country": "Azerbaijan",
   "ai_enabled": true,
   "profile_set": true,
-  "updated_at": "2026-12-19T12:01:57Z"
+  "updated_at": "2026-12-19T17:01:53Z"
  },
  "projects": [
   {
@@ -30766,6 +30766,57 @@
    "organizer": null,
    "topics": [],
    "description": "Are you from Germany or Italy? Join us in Málaga to explore media literacy, artificial intelligence, digital wellbeing and responsible social media use through practical activities and intercultural exchange in KA153 course.",
+   "detail": false,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "ede38fb829d2",
+   "source": "salto",
+   "url": "https://www.salto-youth.net/tools/european-training-calendar/training/erasmus-vote-in-action.15563/",
+   "title": "Erasmus+ Vote in action",
+   "type": "training_course",
+   "type_label": "Training Course",
+   "host_country": "France",
+   "city": "Cornus ",
+   "start_date": "2027-01-28",
+   "end_date": "2027-02-05",
+   "duration_days": 9,
+   "deadline": "2026-12-21",
+   "eligible_countries": [],
+   "eligible_note": "Erasmus+ Youth Programme countries",
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [],
+   "description": "This training aims to deepen understanding of how gender is used in political discourse (links between masculinist movements and the far right, political instrumentalisation of essentialist views of feminism) (only to European residents)",
    "detail": false,
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-19",
