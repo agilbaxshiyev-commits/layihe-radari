@@ -3,7 +3,7 @@
   "home_country": "Azerbaijan",
   "ai_enabled": true,
   "profile_set": true,
-  "updated_at": "2026-12-22T13:59:04Z"
+  "updated_at": "2026-12-22T23:06:01Z"
  },
  "projects": [
   {
@@ -1936,6 +1936,134 @@
       "k": "fit",
       "d": -25,
       "t": "Müddət uzundur: 365 gün"
+     },
+     {
+      "k": "fit",
+      "d": 10,
+      "t": "Yaşayış və yemək ödənilir"
+     },
+     {
+      "k": "fit",
+      "d": 8,
+      "t": "Yol xərci sonradan qaytarılır"
+     },
+     {
+      "k": "fit",
+      "d": 5,
+      "t": "İştirak haqqı yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "8e38a18ff4e1",
+   "source": "salto",
+   "url": "https://www.salto-youth.net/tools/european-training-calendar/training/plan-facilitate-empower-training-of-trainers-and-project-managers-for-quality-human-rights-education.15639/",
+   "title": "Plan. Facilitate. Empower. Training of trainers and project managers for quality Human Rights Education",
+   "type": "training_course",
+   "type_label": "Training Course",
+   "host_country": "Spain",
+   "city": "Guriezo",
+   "start_date": "2027-01-12",
+   "end_date": "2027-01-19",
+   "duration_days": 8,
+   "deadline": "2027-01-02",
+   "eligible_countries": [],
+   "eligible_note": "Erasmus+ Youth Programme countries, Other countries in the world, Partner Countries Neighbouring the EU",
+   "az_eligible": "yes",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": 0,
+    "fee_note": "Təlimdə iştirak tamamilə ödənişsizdir və xərclər Erasmus+ tərəfindən qarşılanır."
+   },
+   "spots_per_country": null,
+   "spots_total": 25,
+   "organizer": "Libre-pensadores de La Sierra de Madrid",
+   "topics": [],
+   "description": "Training course aiming to equip youth workers, leaders, and trainers with the advanced competencies in project management and facilitation required to elevate the quality of Human Rights Education.",
+   "detail": true,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "notified_at": "2026-12-22",
+   "reminded": false,
+   "ai": {
+    "summary_az": "İspaniyada keçiriləcək bu təlim kursu gənclər işçilərini və təlimçiləri insan hüquqları təhsili üzrə layihə idarəçiliyi və fasilitasiya bacarıqları ilə təmin etməyi hədəfləyir. İştirakçılar qeyri-formal təhsil metodologiyasını dərindən öyrənərək yerli və beynəlxalq səviyyədə yeni fəaliyyətlər layihələndirəcəklər. Layihə çərçivəsində yaşayış, qidalanma və yol xərcləri Erasmus+ proqramı tərəfindən qarşılanır.",
+    "documents": [
+     "Onlayn müraciət forması"
+    ],
+    "requirements": [
+     "Gənclər işçisi, təlimçi, gənclər lideri və ya layihə meneceri olmaq (və ya bu sahədə inkişaf etmək istəmək)",
+     "İnsan hüquqları təhsili, sülh və qeyri-formal təhsil sahələrinə maraq göstərmək",
+     "Təlimin bütün müddətində tam iştirak etmək imkanına malik olmaq",
+     "Təlimin işçi dili olan ingilis dilində ünsiyyət qura bilmək"
+    ],
+    "selection_process": null,
+    "competition": "high",
+    "competition_reason": "Proqram bütün dünya və Aİ-yə qonşu tərəfdaş ölkələr üçün açıqdır və cəmi 25 yer nəzərdə tutulduğundan müraciət sayı çox ola bilər.",
+    "required_english": null,
+    "experience_required": true,
+    "model": "gemini-3.8-flash",
+    "analyzed_at": "2026-12-22"
+   },
+   "flashcards": [
+    {
+     "q": "Layihəyə kimlər müraciət edə bilər?",
+     "a": "İnsan hüquqları təhsili və qeyri-formal təhsillə maraqlanan, öz layihələrini həyata keçirmək istəyən gənclər işçiləri, təlimçilər və layihə menecerləri."
+    },
+    {
+     "q": "Müraciət üçün son tarix nə vaxtdır?",
+     "a": "Müraciətlər 2 yanvar 2027-ci il tarixinədək SALTO portalı vasitəsilə qəbul edilir."
+    },
+    {
+     "q": "Hansı xərclər qarşılanır?",
+     "a": "Yaşayış və qidalanma təşkilatçılar tərəfindən tam təmin edilir, səyahət xərcləri isə Erasmus+ qaydalarına uyğun limit daxilində geri ödənilir."
+    },
+    {
+     "q": "İştirak üçün hər hansı ödəniş tələb olunurmu?",
+     "a": "Xeyr, layihədə iştirak tamamilə ödənişsizdir."
+    },
+    {
+     "q": "Motivasiya mətnində nələrə diqqət yetirilməlidir?",
+     "a": "Gənclər işi sahəsindəki təcrübənizi, insan hüquqları təhsili üzrə təlimçi kimi inkişaf planlarınızı və gələcəkdə həyata keçirmək istədiyiniz təhsil fəaliyyətlərini vurğulamaq lazımdır."
+    }
+   ],
+   "analysis": "ai",
+   "score": {
+    "total": 51,
+    "chance": 26,
+    "fit": 98,
+    "label": "Orta",
+    "eligible": true,
+    "factors": [
+     {
+      "k": "chance",
+      "d": 0,
+      "t": "Başlanğıc bal: Təlim kursu (45)"
+     },
+     {
+      "k": "chance",
+      "d": -15,
+      "t": "AI qiymətləndirməsi — rəqabət yüksəkdir: Proqram bütün dünya və Aİ-yə qonşu tərəfdaş ölkələr üçün açıqdır və cəmi 25 yer nəzərdə tutulduğundan müraciət sayı çox ola bilər."
+     },
+     {
+      "k": "chance",
+      "d": 8,
+      "t": "Tələb olunan gənclərlə iş təcrübən var"
+     },
+     {
+      "k": "chance",
+      "d": -12,
+      "t": "Son tarixlə başlama arasında viza üçün vaxt azdır"
+     },
+     {
+      "k": "fit",
+      "d": 25,
+      "t": "Müddət 8 gün — istədiyin aralıqdadır"
      },
      {
       "k": "fit",
@@ -5726,6 +5854,125 @@
       "k": "chance",
       "d": 5,
       "t": "Maraq sahənə uyğundur: technology"
+     },
+     {
+      "k": "fit",
+      "d": -5,
+      "t": "Müddət məlum deyil"
+     },
+     {
+      "k": "fit",
+      "d": 5,
+      "t": "İştirak haqqı yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "362587905873",
+   "source": "opportunitiesforyouth",
+   "url": "https://opportunitiesforyouth.org/2026/12/22/public-voices-fellowship-2027-fully-funded-global-fellowship-on-preventing-childhood-sexual-violence-apply-by-15-january-2027/",
+   "title": "Public Voices Fellowship 2027: Fully Funded Global Fellowship on Preventing Childhood Sexual Violence – Apply by 15 January 2027",
+   "type": "other",
+   "type_label": null,
+   "host_country": null,
+   "city": null,
+   "start_date": null,
+   "end_date": null,
+   "duration_days": null,
+   "deadline": "2027-01-15",
+   "eligible_countries": [],
+   "eligible_note": null,
+   "az_eligible": "yes",
+   "age_min": 18,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": 0,
+    "fee_note": "Təqaüd tam maliyyələşdirilir və iştirak üçün ödəniş tələb olunmur."
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [],
+   "description": "The Public Voices Fellowship 2027 on the Prevention of Childhood Sexual Violence is inviting applications from exceptional leaders, researchers, professionals, advocates, policymakers and community leaders who are working to prevent and end childhood sexual violence. Organized by To Zero in…",
+   "detail": false,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "notified_at": null,
+   "reminded": false,
+   "ai": {
+    "summary_az": "Public Voices Fellowship 2027 uşaqlara qarşı cinsi zorakılığın qarşısının alınması sahəsində çalışan mütəxəssislər və ictimai liderlər üçün nəzərdə tutulmuş birillik qlobal təqaüd proqramıdır. Tədbir tamamilə onlayn formatda Zoom platforması üzərindən təşkil edilir və seçilmiş 20 nəfərə liderlik bacarıqları, jurnalist kouçinqi və beynəlxalq media şəbəkəsi təqdim edir. Proqramın əsas məqsədi ekspertlərin ictimai müzakirələrə təsirini artırmaq və nüfuzlu platformalarda rəy məqalələri dərc etmələrini təmin etməkdir.",
+    "documents": [
+     "Onlayn müraciət forması"
+    ],
+    "requirements": [
+     "18 və daha yuxarı yaşda olmaq",
+     "Uşaqlara qarşı cinsi zorakılığın qarşısının alınması sahəsində fəaliyyət göstərən lider, tədqiqatçı, fəal və ya mütəxəssis olmaq",
+     "İngilis dilində sərbəst ünsiyyət qura bilmək",
+     "Proqram müddətində ictimai müzakirələrə töhfə olaraq ən azı 3 rəy məqaləsi (op-ed) dərc etməyə hazır olmaq",
+     "Zoom vasitəsilə keçirilən virtual sessiyalarda iştirak etmək imkanına malik olmaq"
+    ],
+    "selection_process": "Müraciətlər 15 yanvar 2027-ci il tarixinədək qəbul edilir və nəticələrin 2027-ci ilin fevral ayının ortalarında elan olunması planlaşdırılır.",
+    "competition": "high",
+    "competition_reason": "Bütün dünya üzrə cəmi 20 mütəxəssis seçildiyi üçün seçim prosesində rəqabət olduqca yüksəkdir.",
+    "required_english": null,
+    "experience_required": true,
+    "model": "gemini-3.8-flash",
+    "analyzed_at": "2026-12-22"
+   },
+   "flashcards": [
+    {
+     "q": "Proqram hansı formatda keçirilir və harada baş tutur?",
+     "a": "Proqram tamamilə onlayn şəkildə Zoom platforması vasitəsilə həyata keçirilir və bir il davam edir."
+    },
+    {
+     "q": "Təqaüd üçün kimlər müraciət edə bilər?",
+     "a": "18 yaşdan yuxarı, uşaqlara qarşı cinsi zorakılığın qarşısının alınması sahəsində çalışan tədqiqatçılar, liderlər, fəallar və mütəxəssislər müraciət edə bilər."
+    },
+    {
+     "q": "Son müraciət tarixi nə vaxtdır?",
+     "a": "Müraciətlər 15 yanvar 2027-ci il saat 23:59-a (Eastern Time) qədər təqdim edilməlidir."
+    },
+    {
+     "q": "Proqram iştirakçılara hansı imkanları təqdim edir?",
+     "a": "Hər bir iştirakçıya fərdi jurnalist mentorluğu, liderlik təlimləri, media şəbəkələrinə çıxış və beynəlxalq məzunlar şəbəkəsinə üzvlük təmin olunur."
+    },
+    {
+     "q": "İştirakçılardan proqram çərçivəsində əsas tələb nədir?",
+     "a": "İştirakçılardan bir il ərzində ən azı 3 rəy məqaləsi (op-ed) hazırlayıb ictimai mediada dərc etdirmələri gözlənilir."
+    }
+   ],
+   "analysis": "ai",
+   "score": {
+    "total": 30,
+    "chance": 20,
+    "fit": 50,
+    "label": "Aşağı",
+    "eligible": true,
+    "factors": [
+     {
+      "k": "chance",
+      "d": 0,
+      "t": "Başlanğıc bal: Digər proqram (22)"
+     },
+     {
+      "k": "chance",
+      "d": -15,
+      "t": "AI qiymətləndirməsi — rəqabət yüksəkdir: Bütün dünya üzrə cəmi 20 mütəxəssis seçildiyi üçün seçim prosesində rəqabət olduqca yüksəkdir."
+     },
+     {
+      "k": "chance",
+      "d": 8,
+      "t": "Tələb olunan gənclərlə iş təcrübən var"
+     },
+     {
+      "k": "chance",
+      "d": 5,
+      "t": "Maraq sahənə uyğundur: community"
      },
      {
       "k": "fit",
