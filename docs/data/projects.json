@@ -3,7 +3,7 @@
   "home_country": "Azerbaijan",
   "ai_enabled": true,
   "profile_set": true,
-  "updated_at": "2026-12-22T00:33:24Z"
+  "updated_at": "2026-12-22T13:59:04Z"
  },
  "projects": [
   {
@@ -6374,6 +6374,119 @@
       "k": "fit",
       "d": -25,
       "t": "Yol xərci ödənilmir"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "d34109fe85d5",
+   "source": "opportunitiesforyouth",
+   "url": "https://opportunitiesforyouth.org/2026/12/21/sojourners-fellowship-program-2027-2028-in-the-usa-fully-funded-fellowship-offering-700-monthly-stipend-free-accommodation-health-insurance-and-professional-development/",
+   "title": "Sojourners Fellowship Program 2027–2028 in the USA: Fully Funded Fellowship Offering $700 Monthly Stipend, Free Accommodation, Health Insurance and Professional Development",
+   "type": "other",
+   "type_label": null,
+   "host_country": "United States",
+   "city": "Washington, D.C.",
+   "start_date": "2027-08-21",
+   "end_date": "2028-07-31",
+   "duration_days": 346,
+   "deadline": null,
+   "eligible_countries": [],
+   "eligible_note": null,
+   "az_eligible": "yes",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [],
+   "description": "Introduction Applications are now open for the Sojourners Fellowship Program 2027–2028, an exciting year-long professional development and Christian community fellowship taking place in Washington, D.C., United States of America. The Sojourners Fellowship Program is designed for individuals who…",
+   "detail": false,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "notified_at": null,
+   "reminded": false,
+   "ai": {
+    "summary_az": "Sojourners Təqaüd Proqramı ABŞ-ın Vaşinqton şəhərində keçirilən 1 illik peşəkar inkişaf və xristian icma təcrübəsidir. İştirakçılar təşkilatda praktiki iş təcrübəsi qazanır, birgə evdə yaşayır və mənəvi seminar-təlimlərdə iştirak edirlər. Proqram pulsuz yaşayış yeri, qida, tibbi sığorta, aylıq 700 dollar təqaüd və proqramı uğurla bitirdikdə 1500 dollar mükafat təmin edir.",
+    "documents": [
+     "Müraciət forması (dini kimlik və iman bölməsi daxil olmaqla)"
+    ],
+    "requirements": [
+     "21 avqust 2027 – 31 iyul 2028 tarixləri arasında proqramda tam müddətli iştirak etmək öhdəliyi",
+     "Xristian icmasında birgə yaşamağa və məişət öhdəliklərini bölüşməyə hazır olmaq",
+     "Həftəlik seminar, ibadət və mənəvi fəaliyyətlərə qoşulmaq istəyi",
+     "Qeyri-kommersiya təşkilatının şöbələrində giriş səviyyəsində işləməyə hazır olmaq"
+    ],
+    "selection_process": "Seçim namizədlərin təcrübəsi, maraqları, şəxsi keyfiyyətləri, dini baxışları və icmaya verə biləcəyi töhfələr əsasında aparılır.",
+    "competition": "high",
+    "competition_reason": "Proqram tam maliyyələşdirilir və hər il bütün dünyadan cəmi 6 təqaüdçü seçilir.",
+    "required_english": null,
+    "experience_required": false,
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-22"
+   },
+   "flashcards": [
+    {
+     "q": "Proqram harada və nə vaxt keçirilir?",
+     "a": "ABŞ-ın Vaşinqton şəhərində, 21 avqust 2027 – 31 iyul 2028 tarixlərində keçirilir."
+    },
+    {
+     "q": "Sojourners Təqaüd Proqramına kimlər müraciət edə bilər?",
+     "a": "Müxtəlif peşə və təhsil keçmişi olan şəxslər, xüsusilə yeni məzunlar və xristian icmasında yaşamağa həvəsli olanlar müraciət edə bilər."
+    },
+    {
+     "q": "İştirakçılara hansı xərclər ödənilir?",
+     "a": "Yaşayış yeri, kommunal xərclər, qida, yerli nəqliyyat, tibbi sığorta, aylıq 700 $ təqaüd və proqram sonunda 1500 $ mükafat verilir."
+    },
+    {
+     "q": "Müraciət üçün hansı sənədlər lazımdır?",
+     "a": "Müraciət forması, o cümlədən dini kimlik və iman keçmişinə dair bölmə doldurulmalıdır."
+    },
+    {
+     "q": "Seçim zamanı nəyə diqqət yetirilir?",
+     "a": "Namizədin təcrübəsi, maraqları, şəxsi keyfiyyətləri, dini baxışı və icma həyatına verə biləcəyi töhfələr qiymətləndirilir."
+    }
+   ],
+   "analysis": "ai",
+   "score": {
+    "total": 20,
+    "chance": 12,
+    "fit": 35,
+    "label": "Çox aşağı",
+    "eligible": true,
+    "factors": [
+     {
+      "k": "chance",
+      "d": 0,
+      "t": "Başlanğıc bal: Digər proqram (22)"
+     },
+     {
+      "k": "chance",
+      "d": -15,
+      "t": "AI qiymətləndirməsi — rəqabət yüksəkdir: Proqram tam maliyyələşdirilir və hər il bütün dünyadan cəmi 6 təqaüdçü seçilir."
+     },
+     {
+      "k": "chance",
+      "d": 5,
+      "t": "Maraq sahənə uyğundur: community"
+     },
+     {
+      "k": "fit",
+      "d": -25,
+      "t": "Müddət uzundur: 346 gün"
+     },
+     {
+      "k": "fit",
+      "d": 10,
+      "t": "Yaşayış və yemək ödənilir"
      }
     ]
    },
