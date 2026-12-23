@@ -3,7 +3,7 @@
   "home_country": "Azerbaijan",
   "ai_enabled": true,
   "profile_set": true,
-  "updated_at": "2026-12-23T13:46:19Z"
+  "updated_at": "2026-12-23T22:56:28Z"
  },
  "projects": [
   {
@@ -32344,7 +32344,7 @@
    "duration_days": 7,
    "deadline": "2026-12-31",
    "eligible_countries": [],
-   "eligible_note": "Moldova, Ukraine, Erasmus+ Youth Programme countries, Western Balkan countries",
+   "eligible_note": "Austria, Belgium - DE, Belgium - FL, Belgium - FR, Bulgaria, Croatia, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Moldova, Netherlands, Norway, Poland, Portugal, Republic of North Macedonia, Romania, Serbia, Slovak Republic, Slovenia, Spain, Sweden, Switzerland, Ukraine, Western Balkan countries",
    "az_eligible": "no",
    "age_min": null,
    "age_max": null,
@@ -48899,6 +48899,92 @@
    "last_seen": "2026-12-23",
    "notified_at": null,
    "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "39fd78e71800",
+   "source": "opportunitiesforyouth",
+   "url": "https://opportunitiesforyouth.org/2026/12/23/youth-ambassadors-program-2027-fully-funded-international-exchange-opportunities-for-u-s-high-school-students-and-adult-mentors/",
+   "title": "Youth Ambassadors Program 2027: Fully Funded International Exchange Opportunities for U.S. High School Students and Adult Mentors",
+   "type": "youth_exchange",
+   "type_label": null,
+   "host_country": null,
+   "city": null,
+   "start_date": null,
+   "end_date": null,
+   "duration_days": null,
+   "deadline": null,
+   "eligible_countries": [
+    "United States"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 15,
+   "age_max": 17,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "covered",
+    "travel_limit_eur": null,
+    "fee_eur": 0,
+    "fee_note": "Proqram tam maliyyələşdirilir və iştirak haqqı tələb olunmur."
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [],
+   "description": "The Youth Ambassadors Program – U.S.A. 2027 is offering exciting, fully funded international and domestic cultural exchange opportunities for American high school students aged 15–17 and adult mentors who are passionate about youth leadership, intercultural understanding, technology, and community…",
+   "detail": false,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "notified_at": null,
+   "reminded": false,
+   "ai": {
+    "summary_az": "Youth Ambassadors Program 2027 ABŞ yuxarı sinif şagirdləri və mentorları üçün nəzərdə tutulmuş 3 həftəlik mübadilə proqramıdır. İştirakçılar liderlik, texnologiya və icma inkişafı sahəsində biliklər əldə edirlər. Səfər başa çatdıqdan sonra iştirakçılar öz icmalarında layihə həyata keçirməlidirlər.",
+    "documents": [],
+    "requirements": [
+     "15–17 yaş arası ABŞ yuxarı sinif şagirdi və ya yaşlı mentor olmaq"
+    ],
+    "selection_process": null,
+    "competition": "high",
+    "competition_reason": "ABŞ Dövlət Departamenti tərəfindən maliyyələşdirilən nüfuzlu proqram olduğu üçün rəqabət yüksəkdir.",
+    "required_english": null,
+    "experience_required": false,
+    "model": "gemini-3.6-flash",
+    "analyzed_at": "2026-12-23"
+   },
+   "flashcards": [
+    {
+     "q": "Proqrama kimlər müraciət edə bilər?",
+     "a": "ABŞ-dan olan 15–17 yaşlı yuxarı sinif şagirdləri və yaşlı mentorlar müraciət edə bilərlər."
+    },
+    {
+     "q": "Azərbaycan vətəndaşları bu proqramda iştirak edə bilərmi?",
+     "a": "Xeyr, proqram yalnız ABŞ şagirdləri və mentorları üçün nəzərdə tutulub."
+    },
+    {
+     "q": "Xərclər necə qarşılanır?",
+     "a": "Proqram tam maliyyələşdirilir: yol, yaşayış və qidalanma xərcləri təqaüdlə tam örtülür."
+    },
+    {
+     "q": "Proqramın əsas mərhələləri hansılardır?",
+     "a": "Onlayn hazırlaşmaq, 3 həftəlik mübadilə səfərində iştirak etmək və evə qayıtdıqdan sonra icma layihəsi icra etmək."
+    }
+   ],
+   "analysis": "ai",
    "score": {
     "total": 0,
     "chance": 0,
