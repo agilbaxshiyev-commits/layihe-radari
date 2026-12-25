@@ -3,7 +3,7 @@
   "home_country": "Azerbaijan",
   "ai_enabled": true,
   "profile_set": true,
-  "updated_at": "2026-12-25T13:44:05Z"
+  "updated_at": "2026-12-25T22:53:03Z"
  },
  "projects": [
   {
@@ -5500,6 +5500,129 @@
       "k": "fit",
       "d": 8,
       "t": "Yol xərci sonradan qaytarılır"
+     },
+     {
+      "k": "fit",
+      "d": 5,
+      "t": "İştirak haqqı yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "829bd351361a",
+   "source": "opportunitiesforyouth",
+   "url": "https://opportunitiesforyouth.org/2026/12/24/bluedot-impact-deep-field-fellowship-2027-in-the-usa-fully-funded-ai-safety-fellowship-with-10000-stipend-flights-and-accommodation/",
+   "title": "BlueDot Impact Deep Field Fellowship 2027 in the USA: Fully Funded AI Safety Fellowship with $10,000 Stipend, Flights and Accommodation",
+   "type": "other",
+   "type_label": null,
+   "host_country": "United States",
+   "city": "San Francisco",
+   "start_date": null,
+   "end_date": null,
+   "duration_days": null,
+   "deadline": "2027-01-24",
+   "eligible_countries": [],
+   "eligible_note": null,
+   "az_eligible": "yes",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "covered",
+    "travel_limit_eur": null,
+    "fee_eur": 0,
+    "fee_note": "Proqram tamamilə ödənişsizdir və iştirakçılara 10,000 ABŞ dolları məbləğində təqaüd verilir."
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [],
+   "description": "The BlueDot Impact Deep Field Fellowship 2027 is an intensive, eight-week, fully funded, in-person fellowship in San Francisco, United States, designed for individuals who want to build a career in artificial intelligence (AI) safety and contribute to ensuring that advanced AI benefits humanity.…",
+   "detail": false,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "notified_at": null,
+   "reminded": false,
+   "ai": {
+    "summary_az": "BlueDot Impact Deep Field Fellowship ABŞ-ın San-Fransisko şəhərində keçirilən 8 həftəlik tam maliyyələşdirilən süni intellekt təhlükəsizliyi proqramıdır. İştirakçılara uçuş, yaşayış, qida xərcləri və hazırlıq mərhələsi üçün 10,000 ABŞ dolları təqaüd təqdim edilir. Proqram gələcəkdə AI təhlükəsizliyi sahəsində tam zamanlı fəaliyyət göstərmək istəyən istənilən ixtisas sahibləri üçün nəzərdə tutulub.",
+    "documents": [
+     "Yazılı müraciət forması (written application)"
+    ],
+    "requirements": [
+     "Süni intellektin təhlükəsizliyi (AI safety) sahəsində tam ştatlı karyera qurmaq qətiyyəti",
+     "San-Fransiskoda 8 həftəlik əyani proqramda tam iştirak etmək imkanı",
+     "Səfərdən əvvəl evdən həyata keçirilən hazırlıq oxu proqramını tamamlamaq",
+     "Mürəkkəb texniki və konseptual mövzuları dərindən araşdırmağa hazırlıq"
+    ],
+    "selection_process": "Yazılı müraciətin təhlilindən sonra ilkin mərhələni keçən namizədlər müsahibə mərhələsinə dəvət olunurlar.",
+    "competition": "high",
+    "competition_reason": "Bütün dünya üzrə müraciətə açıqdır, hər qrup üçün cəmi 20-30 yer ayrılıb və yüksək məbləğli təqaüd təklif edir.",
+    "required_english": null,
+    "experience_required": false,
+    "model": "gemini-3.8-flash",
+    "analyzed_at": "2026-12-25"
+   },
+   "flashcards": [
+    {
+     "q": "Proqram üçün hansı xərclər qarşılanır?",
+     "a": "Gediş-dönüş aviabiletləri, 8 həftəlik qalma yeri, qidalanma, yerli nəqliyyat, viza rüsumu və 10,000 ABŞ dolları təqaüd tam təmin edilir."
+    },
+    {
+     "q": "Texniki və ya İT təhsili tələb olunurmu?",
+     "a": "Xeyr, proqram riyaziyyat, hüquq, biologiya və digər müxtəlif sahələrdən olan namizədlər üçün açıqdır; AI əsasları proqram zamanı öyrədilir."
+    },
+    {
+     "q": "Müraciət üçün son tarix nə vaxtdır?",
+     "a": "İlk seçim mərhələsi üçün son müraciət tarixi 24 yanvar 2027-ci ildir."
+    },
+    {
+     "q": "Seçim prosesində və motivasiyada əsas nəyə diqqət yetirilir?",
+     "a": "Namizədin proqramdan sonra süni intellekt təhlükəsizliyi sahəsində tam ştatlı işləmək istəyinə və intellektual hazırlığına üstünlük verilir."
+    },
+    {
+     "q": "Proqram onlayn şəkildə həyata keçirilə bilərmi?",
+     "a": "Xeyr, yalnız səfərdən əvvəlki oxu mərhələsi evdən aparılır, 8 həftəlik əsas proqram San-Fransiskoda tam əyani şəkildə keçirilir."
+    }
+   ],
+   "analysis": "ai",
+   "score": {
+    "total": 33,
+    "chance": 12,
+    "fit": 72,
+    "label": "Aşağı",
+    "eligible": true,
+    "factors": [
+     {
+      "k": "chance",
+      "d": 0,
+      "t": "Başlanğıc bal: Digər proqram (22)"
+     },
+     {
+      "k": "chance",
+      "d": -15,
+      "t": "AI qiymətləndirməsi — rəqabət yüksəkdir: Bütün dünya üzrə müraciətə açıqdır, hər qrup üçün cəmi 20-30 yer ayrılıb və yüksək məbləğli təqaüd təklif edir."
+     },
+     {
+      "k": "chance",
+      "d": 5,
+      "t": "Maraq sahənə uyğundur: artificial intelligence, career"
+     },
+     {
+      "k": "fit",
+      "d": -5,
+      "t": "Müddət məlum deyil"
+     },
+     {
+      "k": "fit",
+      "d": 10,
+      "t": "Yaşayış və yemək ödənilir"
+     },
+     {
+      "k": "fit",
+      "d": 12,
+      "t": "Yol xərci ödənilir"
      },
      {
       "k": "fit",
