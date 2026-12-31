@@ -3,7 +3,7 @@
   "home_country": "Azerbaijan",
   "ai_enabled": true,
   "profile_set": true,
-  "updated_at": "2026-12-31T06:19:35Z"
+  "updated_at": "2026-12-31T19:49:40Z"
  },
  "projects": [
   {
@@ -5911,6 +5911,116 @@
    "status": "open"
   },
   {
+   "id": "b34bd2547ede",
+   "source": "opportunitiesforyouth",
+   "url": "https://opportunitiesforyouth.org/2026/12/30/kissinger-summer-academy-2027-in-england-fully-funded-one-week-international-programme-on-nuclear-weapons-global-security-and-grand-strategy-at-johns-hopkins-university/",
+   "title": "KISSINGER SUMMER ACADEMY 2027 IN ENGLAND: FULLY FUNDED ONE-WEEK INTERNATIONAL PROGRAMME ON NUCLEAR WEAPONS, GLOBAL SECURITY AND GRAND STRATEGY AT JOHNS HOPKINS UNIVERSITY",
+   "type": "other",
+   "type_label": null,
+   "host_country": "United Kingdom",
+   "city": null,
+   "start_date": "2027-07-25",
+   "end_date": "2027-07-30",
+   "duration_days": 6,
+   "deadline": null,
+   "eligible_countries": [],
+   "eligible_note": null,
+   "az_eligible": "yes",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "covered",
+    "travel_limit_eur": null,
+    "fee_eur": 0,
+    "fee_note": "İştirak tam maliyyələşdirilir; iştirak haqqı, yaşayış, qida və beynəlxalq səyahət xərcləri təşkilatçılar tərəfindən ödənilir."
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [],
+   "description": "The Kissinger Summer Academy 2027 – Nuclear Weapons and Grand Strategy is an exciting international academic opportunity for exceptional undergraduate students, recent university graduates and individuals pursuing advanced degree programmes who are interested in international relations, nuclear…",
+   "detail": false,
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "notified_at": null,
+   "reminded": false,
+   "ai": {
+    "summary_az": "Kissinger Yay Akademiyası 2027 İngiltərədə keçirilən və Johns Hopkins Universiteti tərəfindən təşkil olunan birhəftəlik intensiv akademik proqramdır. Layihə nüvə silahları, böyük strategiya və qlobal təhlükəsizlik məsələlərini dərindən araşdırmaq imkanı yaradır. Seçilmiş iştirakçıların beynəlxalq səyahət, qalma və qidalanma xərcləri tam şəkildə qarşılanır.",
+    "documents": [],
+    "requirements": [
+     "Bakalavr tələbəsi, yeni məzun və ya magistr/doktorantura pilləsində təhsil alan olmaq",
+     "Beynəlxalq münasibətlər, nüvə təhlükəsizliyi, qlobal siyasət və ya hərbi strategiya sahələrinə maraq göstərmək"
+    ],
+    "selection_process": null,
+    "competition": "high",
+    "competition_reason": "Johns Hopkins Universiteti tərəfindən təşkil edilən, tam maliyyələşdirilən və beynəlxalq səviyyədə yüksək rəqabətli akademik proqramdır.",
+    "required_english": null,
+    "experience_required": false,
+    "model": "gemini-3.8-flash",
+    "analyzed_at": "2026-12-31"
+   },
+   "flashcards": [
+    {
+     "q": "Kissinger Yay Akademiyası 2027 harada və nə vaxt keçiriləcək?",
+     "a": "25–30 iyul 2027-ci il tarixlərində İngiltərədə, Halewell Manor məkanında baş tutacaq."
+    },
+    {
+     "q": "Proqram üçün hansı xərclər qarşılanır?",
+     "a": "Proqramda iştirak, beynəlxalq yol, yaşayış və yemək xərcləri tam maliyyələşdirilir."
+    },
+    {
+     "q": "Layihəyə kimlər müraciət edə bilər?",
+     "a": "Beynəlxalq münasibətlər, nüvə təhlükəsizliyi və qlobal siyasətə maraqlı olan bakalavr tələbələri, yeni məzunlar və ali dərəcə tələbələri."
+    },
+    {
+     "q": "Akademiyanın əsas mövzusu nədir?",
+     "a": "Nüvə silahlarının beynəlxalq münasibətlərə, böyük dövlətlərin strategiyasına və qlobal təhlükəsizliyə təsiri."
+    }
+   ],
+   "analysis": "ai",
+   "score": {
+    "total": 40,
+    "chance": 7,
+    "fit": 100,
+    "label": "Aşağı",
+    "eligible": true,
+    "factors": [
+     {
+      "k": "chance",
+      "d": 0,
+      "t": "Başlanğıc bal: Digər proqram (22)"
+     },
+     {
+      "k": "chance",
+      "d": -15,
+      "t": "AI qiymətləndirməsi — rəqabət yüksəkdir: Johns Hopkins Universiteti tərəfindən təşkil edilən, tam maliyyələşdirilən və beynəlxalq səviyyədə yüksək rəqabətli akademik proqramdır."
+     },
+     {
+      "k": "fit",
+      "d": 25,
+      "t": "Müddət 6 gün — istədiyin aralıqdadır"
+     },
+     {
+      "k": "fit",
+      "d": 10,
+      "t": "Yaşayış və yemək ödənilir"
+     },
+     {
+      "k": "fit",
+      "d": 12,
+      "t": "Yol xərci ödənilir"
+     },
+     {
+      "k": "fit",
+      "d": 5,
+      "t": "İştirak haqqı yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
    "id": "0457f7c9459a",
    "source": "euneighbours",
    "url": "https://euneighbourseast.eu/opportunities/eu4independent-media-e-course-management-kit/",
@@ -8722,7 +8832,7 @@
    "description": "The Policy Leader Fellowship (PLF) 2027–2028 at the European University Institute (EUI) is an international residential fellowship offering experienced policy professionals an opportunity to develop practical solutions to major global and transnational policy challenges. Hosted by the EUI’s School…",
    "detail": false,
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "notified_at": null,
    "reminded": false,
    "ai": {
@@ -49946,6 +50056,92 @@
    "description": "Eight months of European Solidarity Corps volunteering during the 2027/28 school year at San Juan Bosco in Morón de la Frontera, near Seville. Volunteers help with English conversation and organise workshops for…",
    "detail": false,
    "first_seen": "2026-12-27",
+   "last_seen": "2026-12-31",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "5b2f9f4ba238",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/youth-worker-zugdidi",
+   "title": "Youth Worker Volunteer, Zugdidi",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Georgia",
+   "city": "Zugdidi",
+   "start_date": "2027-01-04",
+   "end_date": "2027-07-03",
+   "duration_days": 181,
+   "deadline": null,
+   "eligible_countries": [
+    "Austria",
+    "Portugal",
+    "Belgium",
+    "Bulgaria",
+    "Spain",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Liechtenstein",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "North Macedonia",
+    "Poland",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Sweden",
+    "Türkiye"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "Association Merkuri (via MONDO)",
+   "topics": [
+    "Inclusion & Diversity",
+    "Human Rights & Peace"
+   ],
+   "description": "Six months in Zugdidi, Georgia, running youth programmes for children and young people aged 8–25, including at-risk youth. Volunteers raise awareness of domestic violence, facilitate workshops and help develop clubs and creative projects.",
+   "detail": true,
+   "first_seen": "2026-12-31",
    "last_seen": "2026-12-31",
    "notified_at": null,
    "reminded": false,
