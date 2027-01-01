@@ -3,7 +3,7 @@
   "home_country": "Azerbaijan",
   "ai_enabled": true,
   "profile_set": true,
-  "updated_at": "2027-01-01T06:54:41Z"
+  "updated_at": "2027-01-01T19:51:38Z"
  },
  "projects": [
   {
@@ -27631,6 +27631,120 @@
    "status": "open"
   },
   {
+   "id": "b797a0ff0278",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/be-the-change-ii-orvieto",
+   "title": "Be the Change You Would Like to See in the World II",
+   "type": "training_course",
+   "type_label": "Training Course",
+   "host_country": "Italy",
+   "city": "Orvieto",
+   "start_date": "2027-02-20",
+   "end_date": "2027-02-28",
+   "duration_days": 9,
+   "deadline": "2027-01-06",
+   "eligible_countries": [
+    "Spain"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Arts & Creativity",
+    "Inclusion & Diversity",
+    "Human Rights & Peace"
+   ],
+   "description": "A training course in a house in the countryside near Orvieto for youth workers who support people with disabilities and fewer opportunities. Theatre, storytelling, songwriting, photography and video help the group look…",
+   "detail": false,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "c146c2c9edfd",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/mind-in-motion-martinique",
+   "title": "Mind in Motion",
+   "type": "youth_exchange",
+   "type_label": "Youth Exchange",
+   "host_country": "France",
+   "city": "Les Trois-Îlets, Martinique",
+   "start_date": "2027-03-13",
+   "end_date": "2027-03-23",
+   "duration_days": 11,
+   "deadline": "2027-01-06",
+   "eligible_countries": [
+    "Greece"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Sport & Outdoor",
+    "Mental Health & Wellbeing",
+    "Health & Food"
+   ],
+   "description": "A youth exchange on the Caribbean island of Martinique about mental health and physical activity. Yoga, cooperative sports, mindfulness and art therapy help participants handle stress and anxiety. Participants book…",
+   "detail": false,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
    "id": "156818281f8f",
    "source": "finderasmus",
    "url": "https://finderasmus.eu/projects/communication-for-a-butterfly-house-museum-bordano",
@@ -28446,6 +28560,155 @@
    "description": "European Solidarity Corps volunteering from late March to early November 2027 with the youth and community team of the City of Dublin YMCA. The volunteer helps plan and run activities, clubs and events for children,…",
    "detail": false,
    "first_seen": "2026-12-27",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "8afd324335c7",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/my-life-my-brand-almagro",
+   "title": "My Life My Brand",
+   "type": "youth_exchange",
+   "type_label": "Youth Exchange",
+   "host_country": "Spain",
+   "city": "Almagro",
+   "start_date": "2027-04-15",
+   "end_date": "2027-04-23",
+   "duration_days": 9,
+   "deadline": "2027-01-08",
+   "eligible_countries": [
+    "Cyprus"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Digital & Media",
+    "Entrepreneurship & Skills",
+    "Communication & Storytelling"
+   ],
+   "description": "A youth exchange in Almagro about knowing your strengths and presenting yourself with confidence. Participants write a CV, try interview simulations, make short videos and learn to recognise manipulation online. It is…",
+   "detail": false,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "4e794054ca7f",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/roots-power-dynamics-peace-education-poggio-mirteto",
+   "title": "ROOTS: Power Dynamics, Conflict Management and Peace Education",
+   "type": "training_course",
+   "type_label": "Training Course",
+   "host_country": "Italy",
+   "city": "Poggio Mirteto",
+   "start_date": "2027-04-14",
+   "end_date": "2027-04-22",
+   "duration_days": 9,
+   "deadline": "2027-01-09",
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "Algeria",
+    "Egypt",
+    "Jordan",
+    "Lebanon",
+    "Libya",
+    "Morocco",
+    "Palestine",
+    "Syria",
+    "Tunisia"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "Lunaria",
+   "topics": [
+    "Human Rights & Peace",
+    "Youth Work & Learning",
+    "Solidarity & Community"
+   ],
+   "description": "A training course for youth workers, facilitators and activists in the hills north of Rome. It looks at power dynamics between people and countries, the colonial and structural roots of violence, and practical methods for conflict management and peace education. Participants come from the European…",
+   "detail": true,
+   "first_seen": "2027-01-01",
    "last_seen": "2027-01-01",
    "notified_at": null,
    "reminded": false,
@@ -29373,6 +29636,118 @@
    "status": "open"
   },
   {
+   "id": "85f505e4e684",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/youth-leader-101-baking-group-leaders-tisno",
+   "title": "Youth Leader 101: BAKE-ing a New Generation of Group Leaders",
+   "type": "training_course",
+   "type_label": "Training Course",
+   "host_country": "Croatia",
+   "city": "Tisno",
+   "start_date": "2027-02-04",
+   "end_date": "2027-02-10",
+   "duration_days": 7,
+   "deadline": "2027-01-10",
+   "eligible_countries": [
+    "Slovakia"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Youth Work & Learning",
+    "Communication & Storytelling"
+   ],
+   "description": "A training course on the Croatian coast for people who want to become group leaders in youth projects. Together with 24 participants from across Europe you practise leading a group and learn how non-formal education…",
+   "detail": false,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "870e1988990a",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/escape-sustainable-canary-experience-arucas",
+   "title": "ESCAPE: Environmental and Sustainable Canary Experience",
+   "type": "youth_exchange",
+   "type_label": "Youth Exchange",
+   "host_country": "Spain",
+   "city": "Arucas",
+   "start_date": "2027-03-20",
+   "end_date": "2027-03-27",
+   "duration_days": 8,
+   "deadline": "2027-01-10",
+   "eligible_countries": [
+    "Latvia"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Environment & Climate",
+    "Sport & Outdoor"
+   ],
+   "description": "A youth exchange in the north of Gran Canaria about what climate change and tourism do to the islands. Six national groups explore the laurel forest, go surfing and prepare awareness campaigns while staying in a hostel…",
+   "detail": false,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
    "id": "27c75745fa8b",
    "source": "finderasmus",
    "url": "https://finderasmus.eu/projects/maker-and-digital-fabrication-volunteering-at-fablab-cuenca",
@@ -29497,6 +29872,67 @@
    "description": "A youth exchange in the Black Forest on taking part in democracy and talking across differences. Young people from five countries work on media literacy, participation and constructive dialogue. Accommodation, food and…",
    "detail": false,
    "first_seen": "2026-12-27",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "6779c988e2f6",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/inclusive-threads-rimini",
+   "title": "Inclusive Threads: Building Inclusive Environments",
+   "type": "training_course",
+   "type_label": "Training Course",
+   "host_country": "Italy",
+   "city": "Rimini",
+   "start_date": "2027-02-08",
+   "end_date": "2027-02-15",
+   "duration_days": 8,
+   "deadline": "2027-01-11",
+   "eligible_countries": [
+    "Austria",
+    "Croatia",
+    "Finland",
+    "France",
+    "Greece",
+    "Poland"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Inclusion & Diversity",
+    "Culture & Heritage"
+   ],
+   "description": "An eight-day training course in Rimini for youth workers, youth leaders and volunteering mentors. The group looks at identity, privilege, migration and exclusion, and uses storytelling and creative work to build…",
+   "detail": false,
+   "first_seen": "2027-01-01",
    "last_seen": "2027-01-01",
    "notified_at": null,
    "reminded": false,
@@ -30762,6 +31198,357 @@
    "status": "open"
   },
   {
+   "id": "917686e8a070",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/her-money-her-choice-vienna",
+   "title": "Her Money, Her Choice: Financial Education in Youth Work",
+   "type": "training_course",
+   "type_label": "Training Course",
+   "host_country": "Austria",
+   "city": "Vienna",
+   "start_date": "2027-02-08",
+   "end_date": "2027-02-14",
+   "duration_days": 7,
+   "deadline": "2027-01-15",
+   "eligible_countries": [
+    "Portugal"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Entrepreneurship & Skills",
+    "Youth Work & Learning"
+   ],
+   "description": "A training course in Vienna for youth workers and educators who want to help young women make informed money decisions. The group works on budgeting, saving, the basics of investing and ways to talk about money without…",
+   "detail": false,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "e0ad7de85335",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/bullying-self-empowerment-berlin",
+   "title": "Bullying & Self-Empowerment: Strengthening Resilience in Youth Work",
+   "type": "training_course",
+   "type_label": "Training Course",
+   "host_country": "Germany",
+   "city": "Berlin",
+   "start_date": "2027-02-11",
+   "end_date": "2027-02-20",
+   "duration_days": 10,
+   "deadline": "2027-01-15",
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "Türkiye",
+    "Georgia",
+    "Serbia"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": 0,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": 27,
+   "organizer": null,
+   "topics": [
+    "Mental Health & Wellbeing",
+    "Inclusion & Diversity",
+    "Youth Work & Learning"
+   ],
+   "description": "A training course in Berlin for youth workers and educators who want to prevent bullying among young people aged 10 to 16. Through outdoor activities, reflection and creative methods, participants explore bullying dynamics, personal boundaries and self-confidence and adapt the exercises to their…",
+   "detail": true,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "9ecf881a45ce",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/truth-online-miedzybrodzie-bialskie",
+   "title": "Truth Online",
+   "type": "youth_exchange",
+   "type_label": "Youth Exchange",
+   "host_country": "Poland",
+   "city": "Międzybrodzie Bialskie",
+   "start_date": "2027-02-17",
+   "end_date": "2027-02-25",
+   "duration_days": 9,
+   "deadline": "2027-01-15",
+   "eligible_countries": [
+    "Czechia"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Digital & Media",
+    "Communication & Storytelling"
+   ],
+   "description": "A nine-day youth exchange by a lake in the Polish mountains on fake news, deepfakes and digitally generated content. Participants check real examples step by step and then create their own media literacy campaign with…",
+   "detail": false,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "034bd47ddcc0",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/outnature-outdoor-youth-work-sabaudia",
+   "title": "OUTnature: Outdoor Training for Youth Workers",
+   "type": "training_course",
+   "type_label": "Training Course",
+   "host_country": "Italy",
+   "city": "Sabaudia",
+   "start_date": "2027-05-03",
+   "end_date": "2027-05-08",
+   "duration_days": 6,
+   "deadline": "2027-01-15",
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "France",
+    "Germany",
+    "Italy",
+    "Netherlands",
+    "Switzerland"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Environment & Climate",
+    "Mental Health & Wellbeing",
+    "Youth Work & Learning"
+   ],
+   "description": "A training course on the coast south of Rome about using nature and adventure with young people who rarely get that chance. Participants sleep in tents, try outdoor methods with four trainers from Italy and the…",
+   "detail": false,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "d5781aead5f9",
+   "source": "opportunitiesforyouth",
+   "url": "https://opportunitiesforyouth.org/2026/12/31/smithsonian-mason-school-of-conservation-summer-2027-research-opportunity-fully-funded-10-week-conservation-research-programme-offering-7000-stipend-travel-support-accommodation-and-meals/",
+   "title": "Smithsonian-Mason School of Conservation Summer 2027 Research Opportunity: Fully Funded 10-Week Conservation Research Programme Offering $7,000 Stipend, Travel Support, Accommodation and Meals",
+   "type": "other",
+   "type_label": null,
+   "host_country": "United States",
+   "city": "Front Royal",
+   "start_date": "2027-05-24",
+   "end_date": "2027-07-30",
+   "duration_days": 68,
+   "deadline": "2027-01-15",
+   "eligible_countries": [
+    "United States"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [],
+   "description": "Students interested in conservation biology, wildlife research, biodiversity protection, ecological studies and environmental sustainability have an opportunity to gain practical research experience through the Smithsonian-Mason School of Conservation (SMSC) Summer 2027 Research Experiences for…",
+   "detail": false,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "ai": {
+    "summary_az": "Smithsonian-Mason Konservasiya Məktəbi bakalavr tələbələri üçün 10 həftəlik intensiv yay tədqiqat proqramı təklif edir. İştirakçılar biomüxtəlifliyin qorunması və ekoloji tədqiqatlar üzrə təcrübə qazanır, həmçinin 7000 ABŞ dolları təqaüd, qalma yeri və yeməklə təmin olunurlar. Proqram yalnız ABŞ vətəndaşları və daimi sakinləri üçün nəzərdə tutulduğundan beynəlxalq müraciətçilərə açıq deyil.",
+    "documents": [
+     "NSF ETAP platforması vasitəsilə onlayn müraciət forması"
+    ],
+    "requirements": [
+     "ABŞ vətəndaşı, ABŞ milli mənsubiyyəti daşıyan şəxs və ya daimi rezident (Green Card sahibi) olmaq",
+     "Bakalavr tələbəsi olmaq",
+     "Qoruma biologiyası, ekologiya və ətraf mühit sahələrinə maraq göstərmək"
+    ],
+    "selection_process": "Müraciətlər NSF ETAP platforması vasitəsilə qəbul edilir və cəmi 10 bakalavr tələbəsi seçilir.",
+    "competition": "high",
+    "competition_reason": "Cəmi 10 yer ayrılıb və nüfuzlu elmi institutlarda tam təqaüdlü tədqiqat imkanı təklif olunur.",
+    "required_english": null,
+    "experience_required": false,
+    "model": "gemini-3.8-flash",
+    "analyzed_at": "2027-01-01"
+   },
+   "flashcards": [
+    {
+     "q": "Azərbaycan vətəndaşları bu proqrama müraciət edə bilərmi?",
+     "a": "Xeyr, proqram yalnız ABŞ vətəndaşları, ABŞ milliləri və ya daimi rezidentləri (Green Card) üçün açıqdır."
+    },
+    {
+     "q": "Proqram hansı maliyyə dəstəyini təmin edir?",
+     "a": "7,000 ABŞ dolları məbləğində təqaüd, yaşayış yeri, yemək və 500 dollara qədər yol xərci yardımı təqdim edilir."
+    },
+    {
+     "q": "Müraciət üçün son tarix nə vaxtdır?",
+     "a": "15 yanvar 2027-ci il, saat 23:59."
+    },
+    {
+     "q": "Müraciət hansı platforma üzərindən həyata keçirilir?",
+     "a": "NSF ETAP (Education and Training Application Platform) sistemi vasitəsilə."
+    }
+   ],
+   "analysis": "ai",
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
    "id": "028d528d2f55",
    "source": "finderasmus",
    "url": "https://finderasmus.eu/projects/pilot-training-immersive-games-education-herten",
@@ -31088,6 +31875,87 @@
    "description": "A youth exchange in the Anatolian city of Niğde on soft skills and planning a future career, run by a student Erasmus community. Groups come from North Macedonia, Italy, Romania, Czechia and Türkiye. Six participants…",
    "detail": false,
    "first_seen": "2026-12-27",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "edb0ff67b871",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/natural-farming-practice-pergola",
+   "title": "Natural Farming Practice in Pergola",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Italy",
+   "city": "Pergola",
+   "start_date": "2027-04-05",
+   "end_date": "2027-10-29",
+   "duration_days": 208,
+   "deadline": "2027-01-17",
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Ireland",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "Associazione Kora",
+   "topics": [
+    "Environment & Climate",
+    "Solidarity & Community"
+   ],
+   "description": "Seven months of volunteering on a farm in the Marche hills that follows natural farming principles. Volunteers grow vegetables without tilling, care for fruit trees, build with natural materials, preserve food and help at festivals and seed-saving workshops. Shared rooms, food and 6 EUR pocket…",
+   "detail": true,
+   "first_seen": "2027-01-01",
    "last_seen": "2027-01-01",
    "notified_at": null,
    "reminded": false,
@@ -31462,6 +32330,94 @@
    "status": "open"
   },
   {
+   "id": "e5999cd55120",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/digital-outreach-latvia",
+   "title": "Digital Outreach: From Young People’s Needs to Practice",
+   "type": "training_course",
+   "type_label": "Training Course",
+   "host_country": "Latvia",
+   "city": null,
+   "start_date": "2027-03-15",
+   "end_date": "2027-03-19",
+   "duration_days": 5,
+   "deadline": "2027-01-18",
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "Iceland",
+    "Liechtenstein",
+    "Norway",
+    "North Macedonia",
+    "Serbia",
+    "Türkiye"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": 0,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": 20,
+   "organizer": "Latvian National Agency",
+   "topics": [
+    "Digital & Media",
+    "Inclusion & Diversity"
+   ],
+   "description": "A training course in Latvia for youth workers who want to reach young people online when regular activities do not reach them. Participants listen to what young people need, test apps, platforms and gaming spaces, and design an outreach activity for their own community. Accommodation and food are…",
+   "detail": true,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
    "id": "e5220a3b07b4",
    "source": "finderasmus",
    "url": "https://finderasmus.eu/projects/promoting-disability-rights-with-enil-in-brussels",
@@ -31715,6 +32671,118 @@
    "status": "open"
   },
   {
+   "id": "2a095f30e074",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/in-act-lab-theatre-miraflores-de-la-sierra",
+   "title": "IN-ACT Lab: Theatre and Movement for Inclusive Youth Work",
+   "type": "training_course",
+   "type_label": "Training Course",
+   "host_country": "Spain",
+   "city": "Miraflores de la Sierra",
+   "start_date": "2027-02-21",
+   "end_date": "2027-02-28",
+   "duration_days": 8,
+   "deadline": "2027-01-20",
+   "eligible_countries": [
+    "Spain"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Arts & Creativity",
+    "Inclusion & Diversity"
+   ],
+   "description": "A training course in the mountains near Madrid that uses theatre, movement and play as tools for social inclusion and intercultural dialogue. Applicants should be 23 to 35, have at least a year of experience in youth…",
+   "detail": false,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "cfcfbaea1f6d",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/e-yw-digital-inclusive-europe-sibiu",
+   "title": "E-YW: Empowering Youth Workers for a Digital and Inclusive Europe",
+   "type": "training_course",
+   "type_label": "Training Course",
+   "host_country": "Romania",
+   "city": "Sibiu",
+   "start_date": "2027-05-22",
+   "end_date": "2027-05-29",
+   "duration_days": 8,
+   "deadline": "2027-01-20",
+   "eligible_countries": [
+    "Cyprus"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Digital & Media",
+    "Inclusion & Diversity"
+   ],
+   "description": "A training course in Sibiu for youth workers who want to use digital tools with confidence and make their activities more inclusive. Twenty participants work together from 23 to 28 May, with travel days before and…",
+   "detail": false,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
    "id": "d459898725bb",
    "source": "finderasmus",
    "url": "https://finderasmus.eu/projects/intercultural-mosaic-journey-around-the-world-in-poznan",
@@ -31841,6 +32909,94 @@
    "description": "A winter camp in Craiova where each partner country leads one day of activities, alongside food, games and traditions from every group. Five young people and two youth workers aged 18 or over are wanted from Lithuania.…",
    "detail": false,
    "first_seen": "2026-12-27",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "51985ffaeacc",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/learning-lab-sharing-tools-palermo",
+   "title": "Learning Lab: Sharing Tools and Methodologies",
+   "type": "training_course",
+   "type_label": "Training Course",
+   "host_country": "Italy",
+   "city": "Palermo",
+   "start_date": "2027-03-15",
+   "end_date": "2027-03-20",
+   "duration_days": 6,
+   "deadline": "2027-01-25",
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "Iceland",
+    "Liechtenstein",
+    "Norway",
+    "North Macedonia",
+    "Serbia",
+    "Türkiye"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": 0,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": 21,
+   "organizer": "InformaGiovani Certificate Youthpass",
+   "topics": [
+    "Youth Work & Learning",
+    "Communication & Storytelling"
+   ],
+   "description": "A tool fair in Palermo where youth workers show each other the methods they use and try them out in parallel workshops. Every applicant must bring a ready tool or activity to present to the group. Board, lodging and insurance are covered, travel is reimbursed up to the distance limit, and there is…",
+   "detail": true,
+   "first_seen": "2027-01-01",
    "last_seen": "2027-01-01",
    "notified_at": null,
    "reminded": false,
@@ -32297,6 +33453,90 @@
    "description": "About nine and a half months of European Solidarity Corps volunteering with the foundation For Tomorrow in Blagoevgrad. Volunteers organise daily activities with art, nature and cooperative games for young people with special needs in social services and schools. Accommodation is in a shared flat…",
    "detail": true,
    "first_seen": "2026-12-27",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "aabe308519ee",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/volunteering-with-children-semper-avanti-opole",
+   "title": "Volunteering with Children at Semper Avanti in Opole",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Poland",
+   "city": "Opole",
+   "start_date": "2027-02-14",
+   "end_date": "2028-02-13",
+   "duration_days": 365,
+   "deadline": "2027-01-30",
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "Ukraine"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "Fundacja Semper Avanti Opole",
+   "topics": [
+    "Youth Work & Learning",
+    "Culture & Heritage",
+    "Solidarity & Community"
+   ],
+   "description": "Ten to twelve months of volunteering with primary and middle school children in Opole, including Ukrainian children. Volunteers support teachers, run games and cultural workshops and help children feel at home in a new place. You need good English plus Polish, Russian or Ukrainian. Pocket money, a…",
+   "detail": true,
+   "first_seen": "2027-01-01",
    "last_seen": "2027-01-01",
    "notified_at": null,
    "reminded": false,
@@ -32881,6 +34121,120 @@
    "description": "A residential training course in rural western France on how art, movement and writing can support mental health awareness in youth work. Around 20 participants come mainly from France, Italy and Poland, and people from other EU countries can also apply. Travel must be by train, bus or carpool, as…",
    "detail": true,
    "first_seen": "2026-12-27",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "46458c9f4209",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/hiking-mountain-safety-camp-alexandroupoli",
+   "title": "Hiking & Mountain Safety Camp",
+   "type": "youth_exchange",
+   "type_label": "Youth Exchange",
+   "host_country": "Greece",
+   "city": "Alexandroupoli",
+   "start_date": "2027-05-09",
+   "end_date": "2027-05-18",
+   "duration_days": 10,
+   "deadline": "2027-01-31",
+   "eligible_countries": [
+    "Bulgaria"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Environment & Climate",
+    "Sport & Outdoor",
+    "Health & Food"
+   ],
+   "description": "A youth exchange in north-eastern Greece about planning safe hikes. Participants learn navigation, basic first aid in the mountains and teamwork on the trail together with groups from four countries. Participation fee:…",
+   "detail": false,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "a4fa5e964979",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/truth-human-ai-literacy-viterbo",
+   "title": "TRUTH: Training on Reliable Understanding Through Human-AI Literacy",
+   "type": "training_course",
+   "type_label": "Training Course",
+   "host_country": "Italy",
+   "city": "Viterbo",
+   "start_date": "2027-06-13",
+   "end_date": "2027-06-20",
+   "duration_days": 8,
+   "deadline": "2027-01-31",
+   "eligible_countries": [
+    "Bulgaria"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Digital & Media",
+    "Youth Work & Learning",
+    "Communication & Storytelling"
+   ],
+   "description": "A training course in Viterbo on disinformation, fact-checking, media literacy, artificial intelligence and deepfakes. It is meant for people who work with young people, such as youth workers, educators, trainers and…",
+   "detail": false,
+   "first_seen": "2027-01-01",
    "last_seen": "2027-01-01",
    "notified_at": null,
    "reminded": false,
@@ -33559,6 +34913,67 @@
    "description": "A partnership-building activity in Tunisia by SALTO EuroMed for organisations from Europe and the South Mediterranean that want to run European Solidarity Corps volunteering teams. Participants learn about the format and its inclusive potential, hear good practices and build partnerships. Some…",
    "detail": true,
    "first_seen": "2026-12-10",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "5164e202eb87",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/youth-regeneration-torri-superiore",
+   "title": "Youth (RE)generation",
+   "type": "training_course",
+   "type_label": "Training Course",
+   "host_country": "Italy",
+   "city": "Torri Superiore, Ventimiglia",
+   "start_date": "2027-04-15",
+   "end_date": "2027-04-23",
+   "duration_days": 9,
+   "deadline": "2027-02-08",
+   "eligible_countries": [
+    "Greece",
+    "Italy",
+    "Portugal",
+    "Spain",
+    "Türkiye"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Environment & Climate",
+    "Mental Health & Wellbeing",
+    "Youth Work & Learning"
+   ],
+   "description": "A training course in the ecovillage of Torri Superiore near the French border for people who work with young people. It introduces Processwork and Social Presencing Theatre as ways to deal with conflict, stress and…",
+   "detail": false,
+   "first_seen": "2027-01-01",
    "last_seen": "2027-01-01",
    "notified_at": null,
    "reminded": false,
@@ -50238,6 +51653,984 @@
    "description": "Six months in Zugdidi, Georgia, running youth programmes for children and young people aged 8–25, including at-risk youth. Volunteers raise awareness of domestic violence, facilitate workshops and help develop clubs and creative projects.",
    "detail": true,
    "first_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "b95517c4a768",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/esc-volunteering-caritas-youth-point-tortosa",
+   "title": "Long-Term Volunteering in Tortosa: Càritas or the Youth Point",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Spain",
+   "city": "Tortosa",
+   "start_date": "2027-01-15",
+   "end_date": "2027-10-31",
+   "duration_days": 290,
+   "deadline": null,
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": 2,
+   "organizer": "Obre't'ebre",
+   "topics": [
+    "Inclusion & Diversity",
+    "Solidarity & Community"
+   ],
+   "description": "Two long-term placements in the Catalan town of Tortosa. At Càritas volunteers help in the social dining room, food distribution and solidarity shop, while at the town's Youth Point they support events, school visits and social media and need good Spanish. The dates shown are only the possible…",
+   "detail": true,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "76a5b1fab128",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/volunteering-with-associacio-alba-tarrega",
+   "title": "Volunteering with Associació Alba in Tàrrega",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Spain",
+   "city": "Tàrrega",
+   "start_date": "2027-01-15",
+   "end_date": "2027-11-15",
+   "duration_days": 305,
+   "deadline": null,
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "Associació Alba",
+   "topics": [
+    "Inclusion & Diversity",
+    "Solidarity & Community"
+   ],
+   "description": "Volunteering with an organisation that supports people with disabilities and people in vulnerable situations in a small Catalan town. Volunteers help at mealtimes, join horse therapy, theatre, sports and gardening, accompany people on trips and can run their own project. Stays last from 2 to 12…",
+   "detail": true,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "14040ef5cb04",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/gastro-youth-vienna",
+   "title": "GASTRO-YOUTH: Different Cultures, Shared Tables",
+   "type": "youth_exchange",
+   "type_label": "Youth Exchange",
+   "host_country": "Austria",
+   "city": "Vienna",
+   "start_date": "2027-01-24",
+   "end_date": "2027-02-02",
+   "duration_days": 10,
+   "deadline": null,
+   "eligible_countries": [
+    "Austria",
+    "Türkiye",
+    "Germany",
+    "North Macedonia",
+    "Greece",
+    "Netherlands"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Inclusion & Diversity",
+    "Culture & Heritage"
+   ],
+   "description": "A youth exchange in Vienna where six national teams explore culture and identity through food. Participants cook, tell stories and turn them into shared recipes and digital stories, and no cooking skills are needed.…",
+   "detail": false,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "77e2a87fb262",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/create4inclusion-smyczyna",
+   "title": "Create4Inclusion",
+   "type": "youth_exchange",
+   "type_label": "Youth Exchange",
+   "host_country": "Poland",
+   "city": "Smyczyna",
+   "start_date": "2027-02-01",
+   "end_date": "2027-02-07",
+   "duration_days": 7,
+   "deadline": null,
+   "eligible_countries": [
+    "France"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Arts & Creativity",
+    "Inclusion & Diversity"
+   ],
+   "description": "A youth exchange at a ranch-style hotel in the countryside near Leszno, where 20 young people use creative work to talk about inclusion. Newcomers to European projects are especially welcome. Accommodation, meals and…",
+   "detail": false,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "3b85c2006017",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/short-term-esc-volunteering-tortosa-roquetes",
+   "title": "Short-Term Volunteering in Tortosa and Roquetes",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Spain",
+   "city": "Roquetes",
+   "start_date": "2027-02-01",
+   "end_date": "2027-10-31",
+   "duration_days": 273,
+   "deadline": null,
+   "eligible_countries": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "covered",
+    "travel": "reimbursed",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": 3,
+   "organizer": "Obre't'ebre",
+   "topics": [
+    "Environment & Climate",
+    "Solidarity & Community"
+   ],
+   "description": "Three placements of 59 days plus travel in the Ebre region of Catalonia. Volunteers either help with summer camps and youth exchanges or work in the eco-garden of the Sant Antoni tower, with environmental education and small repairs. The dates shown are only the possible period, so confirm the…",
+   "detail": true,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "f53b3f15c1e1",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/peace-study-session-beaumotte",
+   "title": "P.E.A.C.E. Study Session: Political Education and Active Citizenship",
+   "type": "training_course",
+   "type_label": "Training Course",
+   "host_country": "France",
+   "city": "Beaumotte-Aubertans",
+   "start_date": "2027-02-08",
+   "end_date": "2027-02-14",
+   "duration_days": 7,
+   "deadline": null,
+   "eligible_countries": [
+    "Germany"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Democracy & Citizenship",
+    "Youth Work & Learning"
+   ],
+   "description": "A study session in rural eastern France on how current challenges in Europe affect young people and what volunteering camps and youth work can do about them. Participants analyse their own practice and write a research…",
+   "detail": false,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "cde5aa921f43",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/map-media-awareness-perspective-lisbon",
+   "title": "MAP: Media Awareness Perspective",
+   "type": "youth_exchange",
+   "type_label": "Youth Exchange",
+   "host_country": "Portugal",
+   "city": "Lisbon",
+   "start_date": "2027-02-08",
+   "end_date": "2027-02-11",
+   "duration_days": 4,
+   "deadline": null,
+   "eligible_countries": [
+    "France"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Digital & Media",
+    "Human Rights & Peace",
+    "Communication & Storytelling"
+   ],
+   "description": "A short youth exchange in the centre of Lisbon on media literacy and hate speech online. Groups from five countries analyse what they see on social media and look for ways to answer hate. Hostel, meals and travel up to…",
+   "detail": false,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "0ce69037fc7b",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/sport-inclusion-ankara-2026",
+   "title": "Sport for a Healthy and Inclusive Life, Ankara",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "Türkiye",
+   "city": "Ankara",
+   "start_date": "2027-03-01",
+   "end_date": "2027-04-30",
+   "duration_days": 61,
+   "deadline": null,
+   "eligible_countries": [
+    "Belgium",
+    "Bosnia and Herzegovina",
+    "Croatia",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Georgia",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Lithuania",
+    "Malta",
+    "Moldova",
+    "Netherlands",
+    "North Macedonia",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Serbia",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "Ukraine"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": 18,
+   "age_max": 30,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": "Genç Girişim Eğitim ve Gençlik Derneği",
+   "topics": [
+    "Sport & Outdoor",
+    "Inclusion & Diversity"
+   ],
+   "description": "Two months in Ankara using sport as a tool for healthy and inclusive community life. Volunteers take part in activities matched to their interests and help raise local interest in amateur sports.",
+   "detail": true,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "a8f5e137f54c",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/mixtapestry-rap-spoken-word-reibitz",
+   "title": "MixTapestry: Rap and Spoken Word",
+   "type": "youth_exchange",
+   "type_label": "Youth Exchange",
+   "host_country": "Germany",
+   "city": "Löbnitz-Reibitz",
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-10",
+   "duration_days": 10,
+   "deadline": null,
+   "eligible_countries": [
+    "Germany",
+    "France",
+    "Italy",
+    "Spain"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Arts & Creativity",
+    "Inclusion & Diversity",
+    "Culture & Heritage"
+   ],
+   "description": "A ten-day youth exchange at a country house near Leipzig where 20 young people write, record and perform rap and spoken word in their own languages and in English. Hip hop history, beatmaking and stage practice go…",
+   "detail": false,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "b9a951105a07",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/two-month-volunteering-amsed-strasbourg",
+   "title": "Two-Month Volunteering with AMSED in Strasbourg",
+   "type": "esc_volunteering",
+   "type_label": "Volunteering",
+   "host_country": "France",
+   "city": "Strasbourg",
+   "start_date": "2027-03-01",
+   "end_date": "2027-04-30",
+   "duration_days": 61,
+   "deadline": null,
+   "eligible_countries": [
+    "Lithuania"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Inclusion & Diversity",
+    "Human Rights & Peace",
+    "Solidarity & Community"
+   ],
+   "description": "Two months of volunteering with an association that supports newcomers and young people in Strasbourg's disadvantaged neighbourhoods. Volunteers help with workshops and campaigns on gender equality, fake news and…",
+   "detail": false,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "0a05cbdf5fbe",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/body-image-in-youth-work-qawra",
+   "title": "Body Image in Youth Work",
+   "type": "training_course",
+   "type_label": "Training Course",
+   "host_country": "Malta",
+   "city": "Qawra",
+   "start_date": "2027-03-04",
+   "end_date": "2027-03-10",
+   "duration_days": 7,
+   "deadline": null,
+   "eligible_countries": [
+    "Romania"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Mental Health & Wellbeing",
+    "Inclusion & Diversity",
+    "Health & Food"
+   ],
+   "description": "A training course in Malta for youth workers, youth leaders and educators on how to talk with young people about body image. Sessions cover adolescence, media pressure, signs of distress, self-acceptance and safe,…",
+   "detail": false,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "84d7c9e14d79",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/edufacilitation-5-0-kapraluv-mlyn",
+   "title": "EduFacilitation 5.0: Designing and Leading Workshops",
+   "type": "training_course",
+   "type_label": "Training Course",
+   "host_country": "Czechia",
+   "city": "Ostrov u Macochy",
+   "start_date": "2027-03-19",
+   "end_date": "2027-03-28",
+   "duration_days": 10,
+   "deadline": null,
+   "eligible_countries": [
+    "Belgium",
+    "Czechia",
+    "Estonia",
+    "Hungary",
+    "Latvia",
+    "Portugal",
+    "Romania",
+    "Spain"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Youth Work & Learning",
+    "Communication & Storytelling"
+   ],
+   "description": "A ten-day training course at the Scout environmental centre Kaprálův mlýn near Brno for people who want to design and facilitate their own workshops. Participants practise facilitation, prepare a session and run it for…",
+   "detail": false,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "72ca54390231",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/nature-up-poronin",
+   "title": "Nature Up",
+   "type": "youth_exchange",
+   "type_label": "Youth Exchange",
+   "host_country": "Poland",
+   "city": "Poronin",
+   "start_date": "2027-05-04",
+   "end_date": "2027-05-12",
+   "duration_days": 9,
+   "deadline": null,
+   "eligible_countries": [
+    "Estonia",
+    "Hungary",
+    "Lithuania",
+    "Poland",
+    "Romania",
+    "Slovakia"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Environment & Climate",
+    "Mental Health & Wellbeing"
+   ],
+   "description": "A youth exchange in a mountain village near Zakopane about ecology and everyday sustainable living. The week mixes workshops, outdoor tasks, environmental challenges and study visits, and no previous experience is…",
+   "detail": false,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "2de81e255887",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/getrealup-photography-romania",
+   "title": "GetRealUP: Get Real in Unique Photography",
+   "type": "youth_exchange",
+   "type_label": "Youth Exchange",
+   "host_country": "Romania",
+   "city": "Polovragi",
+   "start_date": "2027-05-28",
+   "end_date": "2027-06-05",
+   "duration_days": 9,
+   "deadline": null,
+   "eligible_countries": [
+    "Cyprus"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Digital & Media",
+    "Arts & Creativity",
+    "Communication & Storytelling"
+   ],
+   "description": "A youth exchange in Romania for teenagers who want to express themselves through photography. Participants take and discuss pictures, look critically at images on social media and tell stories about equality and social…",
+   "detail": false,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "notified_at": null,
+   "reminded": false,
+   "score": {
+    "total": 0,
+    "chance": 0,
+    "fit": 0,
+    "label": "Uyğun deyil",
+    "eligible": false,
+    "factors": [
+     {
+      "k": "gate",
+      "d": 0,
+      "t": "Azerbaijan iştirakçı ölkələr siyahısında yoxdur"
+     }
+    ]
+   },
+   "status": "open"
+  },
+  {
+   "id": "0bfae5e050ae",
+   "source": "finderasmus",
+   "url": "https://finderasmus.eu/projects/united-in-rhythm-pissouri",
+   "title": "United in Rhythm: Traditional Dance and Music",
+   "type": "training_course",
+   "type_label": "Training Course",
+   "host_country": "Cyprus",
+   "city": "Pissouri",
+   "start_date": "2027-06-05",
+   "end_date": "2027-06-15",
+   "duration_days": 11,
+   "deadline": null,
+   "eligible_countries": [
+    "Cyprus",
+    "Portugal",
+    "Poland",
+    "Bulgaria",
+    "Austria",
+    "Greece"
+   ],
+   "eligible_note": null,
+   "az_eligible": "no",
+   "age_min": null,
+   "age_max": null,
+   "costs": {
+    "accommodation_food": "unknown",
+    "travel": "unknown",
+    "travel_limit_eur": null,
+    "fee_eur": null,
+    "fee_note": null
+   },
+   "spots_per_country": null,
+   "spots_total": null,
+   "organizer": null,
+   "topics": [
+    "Arts & Creativity",
+    "Culture & Heritage"
+   ],
+   "description": "An eleven-day training activity in the village of Pissouri that brings together people from six countries around traditional dance and music. Participants learn from each other's traditions and prepare a shared…",
+   "detail": false,
+   "first_seen": "2027-01-01",
    "last_seen": "2027-01-01",
    "notified_at": null,
    "reminded": false,
